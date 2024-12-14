@@ -1,8 +1,6 @@
 ## `FolderBrowser`
 
-This isn't part of Files Toolkit because this encapsulates expected folder views only.
-
-In Files, FolderBrowser instance is associated to TabBarItem.
+In Files, FolderBrowser is instantiated in MainPage and its instance is associated to TabBarItem.
 
 ```c#
 // Instantiating with various types of folders
@@ -11,7 +9,7 @@ browser =     FolderBrowser() { Folder = new WindowsFolder("Shell:ThisPC") }; //
 browser =     FolderBrowser() { Folder = new TagsFolder(tagId) };
 MainPageViewModel.CurrentTabItem.AddPaneAt(browser, index: -1);
 
-// Changing folder from outside
+// Changing folder from outside (i.e. SidebarView.ItemClicked)
 FolderBrowser browser = MainPageViewModel.CurrentTabItem.GetPaneAt(index: -1);
 browser.Folder = e.SelectedFolder;
 ```
