@@ -1,5 +1,3 @@
-# Self-contained shell browser controls
-
 ## `FolderBrowser`
 
 This isn't part of Files Toolkit because this encapsulates expected folder views only.
