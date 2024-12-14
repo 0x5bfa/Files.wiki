@@ -5,9 +5,9 @@ This isn't part of Files Toolkit because this encapsulates expected folder views
 In Files, FolderBrowser instance is associated to TabBarItem.
 
 ```c#
-// Instantiating this, sample 1
+// Instantiating with various types of folders
 var browser = FolderBrowser() { Folder = new HomeFolder() };
-browser =     FolderBrowser() { Folder = new WindowsFolder("Shell:ThisPC") };
+browser =     FolderBrowser() { Folder = new WindowsFolder("Shell:ThisPC") }; // parse-able paths only
 browser =     FolderBrowser() { Folder = new TagsFolder(tagId) };
 MainPageViewModel.CurrentTabItem.AddPaneAt(browser, index: -1);
 
