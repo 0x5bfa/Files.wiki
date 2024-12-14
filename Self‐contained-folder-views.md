@@ -2,9 +2,20 @@
 
 This isn't part of Files Toolkit because this encapsulates expected folder views only.
 
+In Files, FolderBrowser instance is associated to TabBarItem.
+
 ```c#
-[GeneratedDP] public /**/ RootFolder { get; set; } // IFolder
-[GeneratedDP] public /**/ Items { get; } // Getter only
+// Sample: Instantiating this:
+var browser = FolderBrowser() { Folder = new HomeFolder() };
+MainPageViewModel.CurrentTabItem.AddPaneAt(browser, index: -1);
+
+// Sample: Accessing it
+FolderBrowser browser = MainPageViewModel.CurrentTabItem.GetPaneAt(index: -1);
+browser.ViewMode = (FolderViewMode)"Tiles";
+```
+```c#
+[GeneratedDP] public /**/ RootFolder { get; set; }    // IFolder
+[GeneratedDP] public /**/ Items { get; }              // Getter only
 [GeneratedDP] public /**/ ViewMode { get; set; }
 [GeneratedDP] public /**/ SelectedItems { get; set; }
 [GeneratedDP] public /**/ ThumbnailSize { get; set; }
@@ -12,7 +23,7 @@ This isn't part of Files Toolkit because this encapsulates expected folder views
 [GeneratedDP] public /**/ SortById { get; set; }      // i.e. System.Audio.Format
 [GeneratedDP] public /**/ SortDirection { get; set; } // i.e. Ascending
 [GeneratedDP] public /**/ ItemSpacing { get; set; }
-[GeneratedDP] public /**/ FolderViewSettings { get; set; }
+[GeneratedDP] public /**/ FolderViewSettings { get; } // Getter only
 ```
 ```xml
 <FolderBrowser
