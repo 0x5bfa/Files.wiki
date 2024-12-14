@@ -5,13 +5,17 @@ This isn't part of Files Toolkit because this encapsulates expected folder views
 In Files, FolderBrowser instance is associated to TabBarItem.
 
 ```c#
-// Instantiating this
+// Instantiating this, sample 1
 var browser = FolderBrowser() { Folder = new HomeFolder() };
+MainPageViewModel.CurrentTabItem.AddPaneAt(browser, index: -1);
+
+// Instantiating this, sample 2
+var browser = FolderBrowser() { Folder = new WindowsFolder("Shell:ThisPC"); };
 MainPageViewModel.CurrentTabItem.AddPaneAt(browser, index: -1);
 
 // Accessing it
 FolderBrowser browser = MainPageViewModel.CurrentTabItem.GetPaneAt(index: -1);
-browser.ViewMode = (FolderViewMode)"GridView";
+browser.ViewMode = FolderViewMode.GridView;
 ```
 ```c#
 [GDP] public /**/ RootFolder { get; set; }    // IFolder
