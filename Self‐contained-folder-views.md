@@ -11,7 +11,7 @@ MainPageViewModel.CurrentTabItem.AddPaneAt(browser, index: -1);
 
 // Accessing it
 FolderBrowser browser = MainPageViewModel.CurrentTabItem.GetPaneAt(index: -1);
-browser.ViewMode = (FolderViewMode)"Content2";
+browser.ViewMode = (FolderViewMode)"GridView";
 ```
 ```c#
 [GDP] public /**/ RootFolder { get; set; }    // IFolder
