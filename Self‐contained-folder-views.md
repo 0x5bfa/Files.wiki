@@ -7,15 +7,13 @@ In Files, FolderBrowser instance is associated to TabBarItem.
 ```c#
 // Instantiating this, sample 1
 var browser = FolderBrowser() { Folder = new HomeFolder() };
+browser =     FolderBrowser() { Folder = new WindowsFolder("Shell:ThisPC") };
+browser =     FolderBrowser() { Folder = new TagsFolder(tagId) };
 MainPageViewModel.CurrentTabItem.AddPaneAt(browser, index: -1);
 
-// Instantiating this, sample 2
-var browser = FolderBrowser() { Folder = new WindowsFolder("Shell:ThisPC"); };
-MainPageViewModel.CurrentTabItem.AddPaneAt(browser, index: -1);
-
-// Accessing it
+// Changing folder from outside
 FolderBrowser browser = MainPageViewModel.CurrentTabItem.GetPaneAt(index: -1);
-browser.ViewMode = FolderViewMode.GridView;
+browser.Folder = e.SelectedFolder;
 ```
 ```c#
 [GDP] public /**/ RootFolder { get; set; }    // IFolder
