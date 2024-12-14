@@ -5,38 +5,38 @@ This isn't part of Files Toolkit because this encapsulates expected folder views
 In Files, FolderBrowser instance is associated to TabBarItem.
 
 ```c#
-// Sample: Instantiating this:
+// Instantiating this
 var browser = FolderBrowser() { Folder = new HomeFolder() };
 MainPageViewModel.CurrentTabItem.AddPaneAt(browser, index: -1);
 
-// Sample: Accessing it
+// Accessing it
 FolderBrowser browser = MainPageViewModel.CurrentTabItem.GetPaneAt(index: -1);
-browser.ViewMode = (FolderViewMode)"Tiles";
+browser.ViewMode = (FolderViewMode)"Content2";
 ```
 ```c#
-[GeneratedDP] public /**/ RootFolder { get; set; }    // IFolder
-[GeneratedDP] public /**/ Items { get; }              // Getter only
-[GeneratedDP] public /**/ ViewMode { get; set; }
-[GeneratedDP] public /**/ SelectedItems { get; set; }
-[GeneratedDP] public /**/ ThumbnailSize { get; set; }
-[GeneratedDP] public /**/ GroupById { get; set; }     // i.e. System.Audio.Format
-[GeneratedDP] public /**/ SortById { get; set; }      // i.e. System.Audio.Format
-[GeneratedDP] public /**/ SortDirection { get; set; } // i.e. Ascending
-[GeneratedDP] public /**/ ItemSpacing { get; set; }
-[GeneratedDP] public /**/ FolderViewSettings { get; } // Getter only
+[GDP] public /**/ RootFolder { get; set; }    // IFolder
+[GDP] public /**/ Items { get; }              // Getter only
+[GDP] public /**/ FolderViewSettings { get; } // Getter only
+[GDP] public /**/ ViewMode { get; set; }
+[GDP] public /**/ SelectedItems { get; set; }
+[GDP] public /**/ ThumbnailSize { get; set; }
+[GDP] public /**/ GroupById { get; set; }     // i.e. System.Audio.Format
+[GDP] public /**/ SortById { get; set; }      // i.e. System.Audio.Format
+[GDP] public /**/ SortDirection { get; set; } // i.e. Ascending
+[GDP] public /**/ ItemSpacing { get; set; }
 ```
 ```xml
 <FolderBrowser
     RootFolder="..."
     Items="..."
+    FolderViewSettings="..."
     ViewMode="..."
     SelectedItems="..."
     ThumbnailSize="..."
     GroupById="..."
     SortById="..."
     SortDirection="..."
-    ItemSpacing="..."
-    FolderViewSettings="..." />
+    ItemSpacing="..." />
 ```
 ```xml
 <toolkit:SwitchPresenter
@@ -77,6 +77,12 @@ browser.ViewMode = (FolderViewMode)"Tiles";
     </toolkit:Case>
     <toolkit:Case Value="Home">
         <controls:HomeFolderView ... />
+    </toolkit:Case>
+    <toolkit:Case Value="Tiles2">
+        <controls:Tiles2FolderView ... /> <!--  Used in Home  -->
+    </toolkit:Case>
+    <toolkit:Case Value="Content2">
+        <controls:Content2FolderView ... /> <!--  Used in Home  -->
     </toolkit:Case>
 </toolkit:SwitchPresenter>
 ```
@@ -162,14 +168,14 @@ Defines what folder view has to expose. This basically should work as expected j
 
 ```c#
 // Properties
-[GeneratedDP] public /**/ RootFolder { get; set; }
-[GeneratedDP] public /**/ Items { get; set; }
-[GeneratedDP] public /**/ SelectedItems { get; set; }
-[GeneratedDP] public /**/ ThumbnailSize { get; set; }
-[GeneratedDP] public /**/ Spacing { get; set; }
-[GeneratedDP] public /**/ GroupById { get; set; }
-[GeneratedDP] public /**/ SortById { get; set; }
-[GeneratedDP] public /**/ SortDirection { get; set; }
+[GDP] public /**/ RootFolder { get; set; }
+[GDP] public /**/ Items { get; set; }
+[GDP] public /**/ SelectedItems { get; set; }
+[GDP] public /**/ ThumbnailSize { get; set; }
+[GDP] public /**/ Spacing { get; set; }
+[GDP] public /**/ GroupById { get; set; }
+[GDP] public /**/ SortById { get; set; }
+[GDP] public /**/ SortDirection { get; set; }
 
 // Methods
 public bool ScrollTo(IStorable storable);
