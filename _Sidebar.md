@@ -1,6 +1,6 @@
 - Controls
   - [FolderBrowser & FolderView](https://github.com/0x5bfa/Files/wiki/FolderBrowser-&-FolderView)
-  - SidebarView
+  - [SidebarView](https://github.com/0x5bfa/Files/wiki/SidebarView)
   - [Omnibar](https://github.com/0x5bfa/Files/wiki/Omnibar)
   - Toolbar
   - [FilePreviewer](https://github.com/0x5bfa/Files/wiki/FilePreviewer)
@@ -11,8 +11,8 @@
     - DetailsProperties
     - CustomizationProperties
 - Infrastructure
-  - Command manager
-  - Tab manager
+  - [Command manager](https://github.com/0x5bfa/Files/wiki/Command-Manager)
+  - [Tab manager](https://github.com/0x5bfa/Files/wiki/Tab-Manager)
   - Dialog manager
   - Multi-windowing
   - App settings
