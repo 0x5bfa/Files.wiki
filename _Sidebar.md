@@ -1,5 +1,5 @@
 - Controls
-  - FolderBrowser & FolderView
+  - [FolderBrowser & FolderView](https://github.com/0x5bfa/Files/wiki/FolderBrowser-&-FolderView)
   - SidebarView
   - [Omnibar](https://github.com/0x5bfa/Files/wiki/Omnibar)
   - Toolbar
