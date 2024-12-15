@@ -10,17 +10,17 @@ public required partial IFile File { get; set; }
 public virtual partial void OnFilePropertyChanged(IFile oldValue, IFile newValue)
 {
     if (windowsPreviewHandlerExists)
-        UpdatePreviewPresenter(new ShellFilePreviewer());
+        UpdatePreviewPresenter(new ShellFilePreviewer(newValue)); // passes FrameworkElement
     else if (isPdf)
-        UpdatePreviewPresenter(new PdfFilePreviewer());
+        UpdatePreviewPresenter(new PdfFilePreviewer(newValue));
     else if (isHtml)
-        UpdatePreviewPresenter(new HtmlFilePreviewer());
+        UpdatePreviewPresenter(new HtmlFilePreviewer(newValue));
     else if (isImage)
-        UpdatePreviewPresenter(new ImageFilePreviewer());
+        UpdatePreviewPresenter(new ImageFilePreviewer(newValue));
     else if (isMarkdown)
-        UpdatePreviewPresenter(new MarkdownFilePreviewer());
+        UpdatePreviewPresenter(new MarkdownFilePreviewer(newValue));
     else if (isVideo)
-        UpdatePreviewPresenter(new VideoFilePreviewer());
+        UpdatePreviewPresenter(new VideoFilePreviewer(newValue));
 }
 ```
 
