@@ -4,18 +4,23 @@
 public partial class FilePreviewer : Control {}
 ```
 ```c#
-public virtual void OnFilePropertyChanged(IFile oldValue, IFile newValue)
-{
-    if (isPdf)
-    {
-        UpdatePreviewPresenter(new PdfFilePreviewer());
-    }
-    else if (windowsPreviewHandlerExists)
-    {
-        UpdatePreviewPresenter(new ShellFilePreviewer());
-    }
+[GeneratedDependencyProperty]
+public required partial IFile File { get; set; }
 
-// ...
+public virtual partial void OnFilePropertyChanged(IFile oldValue, IFile newValue)
+{
+    if (windowsPreviewHandlerExists)
+        UpdatePreviewPresenter(new ShellFilePreviewer());
+    else if (isPdf)
+        UpdatePreviewPresenter(new PdfFilePreviewer());
+    else if (isHtml)
+        UpdatePreviewPresenter(new HtmlFilePreviewer());
+    else if (isImage)
+        UpdatePreviewPresenter(new ImageFilePreviewer());
+    else if (isMarkdown)
+        UpdatePreviewPresenter(new MarkdownFilePreviewer());
+    else if (isVideo)
+        UpdatePreviewPresenter(new VideoFilePreviewer());
 }
 ```
 
