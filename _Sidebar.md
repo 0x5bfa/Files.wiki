@@ -11,4 +11,8 @@
     - DetailsProperties
     - CustomizationProperties
 - Infrastructure
-  - Rich commands
+  - Command manager
+  - Tab manager
+  - Dialog manager
+  - Multi-windowing
+  - App settings
