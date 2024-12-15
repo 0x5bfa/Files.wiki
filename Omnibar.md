@@ -7,11 +7,6 @@ public partial class Omnibar : Control {}
 ## Usage
 
 ```xml
-```
-
-## Implementation
-
-```xml
 <Omnibar>
 
     <Omnibar.Header>
@@ -21,7 +16,7 @@ public partial class Omnibar : Control {}
         </StackPanel>
     </Omnibar.Header>
 
-    <Omnibar.Input>
+    <Omnibar.InoutBox>
         <OmnibarItem
             Icon=""
             SuggestionItemTemplate="" /> <!--  Path  -->
@@ -33,7 +28,7 @@ public partial class Omnibar : Control {}
             FooterButtons=""
             SuggestionItemTemplate=""
             Tokens="" /> <!--  Search  -->
-    </Omnibar.Input>
+    </Omnibar.InoutBox>
 
     <Omnibar.Footer>
         <StackPanel>
@@ -44,3 +39,15 @@ public partial class Omnibar : Control {}
 </Omnibar>
 ```
 
+## Implementation
+
+```xml
+[GeneratedDependencyProperty]
+public require partial FrameworkElement Header { get; set; }
+
+[GeneratedDependencyProperty]
+public require partial FrameworkElement Footer { get; set; }
+
+[GeneratedDependencyProperty]
+public require partial IList InputBox { get; set; }
+```
