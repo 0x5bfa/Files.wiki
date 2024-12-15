@@ -3,6 +3,15 @@
 ```c#
 public partial class FilePreviewer : Control {}
 ```
+
+## Usage
+
+```xml
+<FilePreviewer File="{x:Bind SelectedItems, Mode=OneWay}" />
+```
+
+## Implementation
+
 ```c#
 [GeneratedDependencyProperty]
 public required partial IFile File { get; set; }
@@ -22,12 +31,6 @@ public virtual partial void OnFilePropertyChanged(IFile oldValue, IFile newValue
     else if (isVideo)
         UpdatePreviewPresenter(new VideoFilePreviewer(newValue));
 }
-```
-
-## Usage
-
-```xml
-<FilePreviewer File="{x:Bind SelectedItems, Mode=OneWay}" />
 ```
 
 ## Extendability
