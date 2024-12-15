@@ -6,7 +6,12 @@ public partial class Omnibar : Control {}
 
 ## Usage
 
-```c#
+```xml
+```
+
+## Implementation
+
+```xml
 <Omnibar>
 
     <Omnibar.Header>
@@ -27,7 +32,3 @@ public partial class Omnibar : Control {}
 </Omnibar>
 ```
 
-## Implementation
-
-```c#
-```
