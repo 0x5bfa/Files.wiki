@@ -41,7 +41,7 @@ public partial class Omnibar : Control {}
 
 ## Implementation
 
-```xml
+```c#
 [GeneratedDependencyProperty]
 public require partial FrameworkElement Header { get; set; }
 
