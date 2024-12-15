@@ -3,7 +3,7 @@
   - SidebarView
   - [Omnibar](https://github.com/0x5bfa/Files/wiki/Omnibar)
   - Toolbar
-  - FilePreviewer
+  - [FilePreviewer](https://github.com/0x5bfa/Files/wiki/FilePreviewer)
   - Properties pages
     - GeneralProperties
     - LibraryProperties
