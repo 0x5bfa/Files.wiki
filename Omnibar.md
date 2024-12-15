@@ -16,7 +16,7 @@ public partial class Omnibar : Control {}
         </StackPanel>
     </Omnibar.Header>
 
-    <Omnibar.InoutBox>
+    <Omnibar.InputBox>
         <OmnibarItem
             Icon=""
             SuggestionItemTemplate="" /> <!--  Path  -->
@@ -28,7 +28,7 @@ public partial class Omnibar : Control {}
             FooterButtons=""
             SuggestionItemTemplate=""
             Tokens="" /> <!--  Search  -->
-    </Omnibar.InoutBox>
+    </Omnibar.InputBox>
 
     <Omnibar.Footer>
         <StackPanel>
