@@ -1,7 +1,7 @@
 - Controls
   - FolderBrowser & FolderView
   - SidebarView
-  - Omnibar
+  - [Omnibar](https://github.com/0x5bfa/Files/wiki/Omnibar)
   - Toolbar
   - FilePreviewer
   - Properties pages
