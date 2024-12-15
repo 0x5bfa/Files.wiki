@@ -1,1 +1,14 @@
-Do not copy.
+- Controls
+  - FolderBrowser & FolderView
+  - SidebarView
+  - Omnibar
+  - Toolbar
+  - FilePreviewer
+  - Properties pages
+    - GeneralProperties
+    - LibraryProperties
+    - SecurityProperties
+    - DetailsProperties
+    - CustomizationProperties
+- Infrastructure
+  - Rich commands
