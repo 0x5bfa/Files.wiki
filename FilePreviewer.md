@@ -3,6 +3,21 @@
 ```c#
 public partial class FilePreviewer : Control {}
 ```
+```c#
+public virtual void OnFilePropertyChanged(IFile oldValue, IFile newValue)
+{
+    if (isPdf)
+    {
+        UpdatePreviewPresenter(new PdfFilePreviewer());
+    }
+    else if (windowsPreviewHandlerExists)
+    {
+        UpdatePreviewPresenter(new ShellFilePreviewer());
+    }
+
+// ...
+}
+```
 
 ## Usage
 
