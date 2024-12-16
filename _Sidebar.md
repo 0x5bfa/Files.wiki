@@ -11,12 +11,12 @@
     - DetailsProperties
     - CustomizationProperties
 - Storage
-  - WindowsStorable
-  - HomeStorable
-  - ArchiveStorable
-  - FtpStorable
-  - SftpStorable
-  - WebDAVStorable
+  - [WindowsStorable](https://github.com/0x5bfa/Files/wiki/WindowsStorable)
+  - [HomeStorable](https://github.com/0x5bfa/Files/wiki/HomeStorable)
+  - [ArchiveStorable](https://github.com/0x5bfa/Files/wiki/ArchiveStorable)
+  - [FtpStorable](https://github.com/0x5bfa/Files/wiki/FtpStorable)
+  - [SftpStorable](https://github.com/0x5bfa/Files/wiki/SftpStorable)
+  - [WebDAVStorable](https://github.com/0x5bfa/Files/wiki/WebDAVStorable)
 - Infrastructure
   - [Command manager](https://github.com/0x5bfa/Files/wiki/Command-Manager)
   - [Tab manager](https://github.com/0x5bfa/Files/wiki/Tab-Manager)
