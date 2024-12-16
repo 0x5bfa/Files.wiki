@@ -2,15 +2,20 @@
   - [FolderBrowser & FolderView](https://github.com/0x5bfa/Files/wiki/FolderBrowser-&-FolderView)
   - [SidebarView](https://github.com/0x5bfa/Files/wiki/SidebarView)
   - [Omnibar](https://github.com/0x5bfa/Files/wiki/Omnibar)
-  - Toolbar
+  - [Toolbar](https://github.com/0x5bfa/Files/wiki/Toolbar)
   - [FilePreviewer](https://github.com/0x5bfa/Files/wiki/FilePreviewer)
+  - [ColorTags](https://github.com/0x5bfa/Files/wiki/ColorTags)
+  - [TerminalView](https://github.com/0x5bfa/Files/wiki/TerminalView)
+  - WhatsNewView
   - Properties pages
     - GeneralProperties
+    - DriveProperties
     - LibraryProperties
     - SecurityProperties
     - DetailsProperties
+    - CompatibilityProperties
     - CustomizationProperties
-- Storage
+- Storage API
   - [WindowsStorable](https://github.com/0x5bfa/Files/wiki/WindowsStorable)
   - [HomeStorable](https://github.com/0x5bfa/Files/wiki/HomeStorable)
   - [ArchiveStorable](https://github.com/0x5bfa/Files/wiki/ArchiveStorable)
@@ -20,6 +25,7 @@
 - Infrastructure
   - [Command manager](https://github.com/0x5bfa/Files/wiki/Command-Manager)
   - [Tab manager](https://github.com/0x5bfa/Files/wiki/Tab-Manager)
-  - Dialog manager
+  - [Dialog manager](https://github.com/0x5bfa/Files/wiki/Dialog-Manager)
   - Multi-windowing
-  - App settings
+  - [App Settings](https://github.com/0x5bfa/Files/wiki/App-Settings)
+  - [Operation Server](https://github.com/0x5bfa/Files/wiki/Operation-Server)
