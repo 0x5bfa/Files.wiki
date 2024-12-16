@@ -10,6 +10,13 @@
     - SecurityProperties
     - DetailsProperties
     - CustomizationProperties
+- Storage
+  - WindowsStorable
+  - HomeStorable
+  - ArchiveStorable
+  - FtpStorable
+  - SftpStorable
+  - WebDAVStorable
 - Infrastructure
   - [Command manager](https://github.com/0x5bfa/Files/wiki/Command-Manager)
   - [Tab manager](https://github.com/0x5bfa/Files/wiki/Tab-Manager)
