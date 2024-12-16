@@ -6,6 +6,8 @@ public partial class Omnibar : Control {}
 
 ## Usage
 
+When the Path input box is active and then unfocused, path breadcrumb will be shown.
+
 ```xml
 <Omnibar>
 
@@ -16,19 +18,22 @@ public partial class Omnibar : Control {}
         </StackPanel>
     </Omnibar.Header>
 
-    <Omnibar.InputBox>
-        <OmnibarItem
+    <Omnibar.InputBoxes>
+        <OmnibarInputBox
             Icon=""
-            SuggestionItemTemplate="" /> <!--  Path  -->
-        <OmnibarItem
+            SuggestionItemTemplate=""
+            Text="" /> <!--  Path  -->
+        <OmnibarInputBox
             Icon=""
-            SuggestionItemTemplate="" /> <!--  Palette  -->
-        <OmnibarItem
+            SuggestionItemTemplate=""
+            Text="" /> <!--  Palette  -->
+        <OmnibarInputBox
             Icon=""
             FooterButtons=""
             SuggestionItemTemplate=""
+            Text=""
             Tokens="" /> <!--  Search  -->
-    </Omnibar.InputBox>
+    </Omnibar.InputBoxes>
 
     <Omnibar.Footer>
         <StackPanel>
@@ -49,5 +54,11 @@ public require partial FrameworkElement Header { get; set; }
 public require partial FrameworkElement Footer { get; set; }
 
 [GeneratedDependencyProperty]
-public require partial IList InputBox { get; set; }
+public require partial IList InputBoxes { get; set; }
+
+[GeneratedDependencyProperty]
+public require partial OmnibarInputBox CurrentInputBox { get; set; }
+
+[GeneratedDependencyProperty]
+public require partial bool IsInputMode { get; set; }
 ```
