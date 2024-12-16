@@ -25,9 +25,13 @@ public partial class SidebarView : Control {}
     </SidebarView.FooterItems>
 
     <SidebarView.Content>
-        ...
+        <Grid>
+            <Toolbar />
+            <!--  One or two FolderBrowser here  -->
+            <DetailsPane />
+            <TerminalView />
+        </Grid>
     </SidebarView.Content>
 
 </SidebarView>
 ```
-
