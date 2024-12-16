@@ -7,16 +7,16 @@ public partial class FilePreviewer : Control {}
 ## Usage
 
 ```xml
-<FilePreviewer File="{x:Bind SelectedItems, Mode=OneWay}" />
+<FilePreviewer Files="{x:Bind SelectedItems, Mode=OneWay}" />
 ```
 
 ## Implementation
 
 ```c#
 [GeneratedDependencyProperty]
-public required partial IFile File { get; set; }
+public required partial IList<IFile> Files { get; set; }
 
-public virtual partial void OnFilePropertyChanged(IFile oldValue, IFile newValue)
+public virtual partial void OnFilePropertyChanged(IList<IFile> oldValue, IList<IFile> newValue)
 {
     if (windowsPreviewHandlerExists)
         UpdatePreviewPresenter(new ShellFilePreviewer(newValue)); // passes FrameworkElement
