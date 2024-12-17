@@ -20,27 +20,30 @@ When the Path input box is active and then unfocused, path breadcrumb will be sh
     </Omnibar.Header>
 
     <Omnibar.InputBoxes>
+        <!--  Path  -->
         <OmnibarInputBox
             x:Name="PathInputBox"
             UnfocusedIcon=""
             InactiveIcon=""
-            FocusedIcon=""
+            ActiveIcon=""
             SuggestionItemTemplate="" Text="">
             <BreadcrumbBar ItemsSource="" HideFirstItem="" />
-        </OmnibarInputBox> <!--  Path  -->
+        </OmnibarInputBox>
+        <!--  Palette  -->
         <OmnibarInputBox
             UnfocusedFallbackTarget="{x:Bind PathInputBox, Mode=OneWay}"
             InactiveIcon=""
             FocusedIcon=""
             SuggestionItemTemplate=""
-            Text="" /> <!--  Palette  -->
+            Text="" />
+        <!--  Search  -->
         <OmnibarInputBox
             InactiveIcon=""
             FocusedIcon=""
             FooterButtons=""
             SuggestionItemTemplate=""
             Text=""
-            Tokens="" /> <!--  Search  -->
+            Tokens="" />
     </Omnibar.InputBoxes>
 
     <Omnibar.Footer>
