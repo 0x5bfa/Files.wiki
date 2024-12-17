@@ -19,10 +19,9 @@ When the Path input box is active and then unfocused, path breadcrumb will be sh
     </Omnibar.Header>
 
     <Omnibar.InputBoxes>
-        <OmnibarInputBox
-            Icon=""
-            SuggestionItemTemplate=""
-            Text="" /> <!--  Path  -->
+        <OmnibarInputBox UnfocusedIcon="" InactiveIcon="" FocusedIcon="" SuggestionItemTemplate="" Text=""> <!--  Path  -->
+            <BreadcrumbBar ItemsSource="" HideFirstItem="" />
+        </OmnibarInputBox> 
         <OmnibarInputBox
             Icon=""
             SuggestionItemTemplate=""
