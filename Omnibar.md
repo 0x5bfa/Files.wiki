@@ -2,6 +2,7 @@
 
 ```c#
 public partial class Omnibar : Control {}
+public partial class OmnibarInputBox : Control {}
 ```
 
 ## Usage
@@ -19,15 +20,23 @@ When the Path input box is active and then unfocused, path breadcrumb will be sh
     </Omnibar.Header>
 
     <Omnibar.InputBoxes>
-        <OmnibarInputBox UnfocusedIcon="" InactiveIcon="" FocusedIcon="" SuggestionItemTemplate="" Text=""> <!--  Path  -->
-            <BreadcrumbBar ItemsSource="" HideFirstItem="" />
-        </OmnibarInputBox> 
         <OmnibarInputBox
-            Icon=""
+            x:Name="PathInputBox"
+            UnfocusedIcon=""
+            InactiveIcon=""
+            FocusedIcon=""
+            SuggestionItemTemplate="" Text="">
+            <BreadcrumbBar ItemsSource="" HideFirstItem="" />
+        </OmnibarInputBox> <!--  Path  -->
+        <OmnibarInputBox
+            UnfocusedFallbackTarget="{x:Bind PathInputBox, Mode=OneWay}"
+            InactiveIcon=""
+            FocusedIcon=""
             SuggestionItemTemplate=""
             Text="" /> <!--  Palette  -->
         <OmnibarInputBox
-            Icon=""
+            InactiveIcon=""
+            FocusedIcon=""
             FooterButtons=""
             SuggestionItemTemplate=""
             Text=""
@@ -45,6 +54,8 @@ When the Path input box is active and then unfocused, path breadcrumb will be sh
 
 ## Implementation
 
+**Omnibar**
+
 ```c#
 [GeneratedDependencyProperty]
 public require partial FrameworkElement Header { get; set; }
@@ -60,4 +71,9 @@ public require partial OmnibarInputBox CurrentInputBox { get; set; }
 
 [GeneratedDependencyProperty]
 public require partial bool IsInputMode { get; set; }
+```
+
+**OmnibarInputBox**
+
+```c#
 ```
