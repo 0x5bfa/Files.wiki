@@ -25,7 +25,7 @@ App.GetCurrentWindow().SaveOpenTabs();
 
 ```c#
 // Add a new pane
-App.GetCurrentWindow().GetCurrentTab().AddPane(tab, new WindowsFolder("C:\\Windows"));
+App.GetCurrentWindow().GetCurrentTab().AddPane(new WindowsFolder("C:\\Windows"));
 ```
 ```c#
 // Get the current pane
