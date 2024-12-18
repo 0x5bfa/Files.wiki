@@ -17,6 +17,10 @@ App.GetCurrentWindow().AddNewTab(new WindowsFolder("C:\\Windows"), moveToNewTab:
 App.GetCurrentWindow().GetCurrentTab();
 ```
 ```c#
+// Close all tabs
+App.GetCurrentWindow().CloseAllTabs();
+```
+```c#
 // Save the open tabs to local
 App.GetCurrentWindow().SaveOpenTabs();
 ```
