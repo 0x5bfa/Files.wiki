@@ -1,3 +1,7 @@
+## Definition
+
+## Usage
+
 In Files, FolderBrowser is instantiated in MainPage and its instance is associated to TabBarItem.
 
 ```c#
@@ -24,18 +28,9 @@ browser.Folder = e.SelectedFolder;
 [GDP] public /**/ ItemSpacing { get; set; }
 ```
 ```xml
-<FolderBrowser
-    RootFolder="..."
-    Items="..."
-    FolderViewSettings="..."
-    ViewMode="..."
-    SelectedItems="..."
-    ThumbnailSize="..."
-    GroupById="..."
-    SortById="..."
-    SortDirection="..."
-    ItemSpacing="..." />
-```
+
+## Implementation
+
 ```xml
 <toolkit:SwitchPresenter
     TargetType="controls:FolderViewMode"
