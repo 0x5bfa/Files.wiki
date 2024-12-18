@@ -1,31 +1,26 @@
-## Add a new tab
+## Tab
 
 ```c#
+// Add a new pane
 NavigationManager.AddNewTab(new WindowsFolder("C:\\Windows"), moveToNewTab: true);
 ```
-
-## Get a tab
-
 ```c#
+// Get the current tab
 NavigationManager.GetCurrentTab();
 ```
 ```c#
-NavigationManager.TryGetTab(index: 0);
-```
-
-## Save open tabs
-
-```c#
+// Save the open tabs to local
 NavigationManager.SaveOpenTabs();
 ```
 
-## Open a new pane
+## Pane
 
 ```c#
+// Add a new pane
 NavigationManager.AddPane(tab, new WindowsFolder("C:\\Windows"));
 ```
 
-## Open a file
+## Misc
 
 ```c#
 NavigationManager.OpenFileExternally();
