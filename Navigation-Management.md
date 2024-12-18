@@ -36,7 +36,7 @@ App.GetCurrentWindow().GetCurrentTab().GetCurrentPane();
 
 ```c#
 var pane = App.GetCurrentWindow().GetCurrentTab().GetCurrentPane();
-pane.Get
+pane.GetBrowserCommandManager();
 ```
 
 ## Misc
