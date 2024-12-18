@@ -1,20 +1,31 @@
-## Tab management
-
-### Add a new tab
+## Add a new tab
 
 ```c#
 NavigationManager.AddNewTab(new WindowsFolder("C:\\Windows"), moveToNewTab: true);
 ```
 
-### Save open tabs
+## Get a tab
+
+```c#
+NavigationManager.GetCurrentTab();
+```
+```c#
+NavigationManager.TryGetTab(index: 0);
+```
+
+## Save open tabs
 
 ```c#
 NavigationManager.SaveOpenTabs();
 ```
 
-## File management
+## Open a new pane
 
-### Open a file
+```c#
+NavigationManager.AddPane(tab, new WindowsFolder("C:\\Windows"));
+```
+
+## Open a file
 
 ```c#
 NavigationManager.OpenFileExternally();
