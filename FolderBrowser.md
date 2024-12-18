@@ -1,5 +1,3 @@
-## `FolderBrowser`
-
 In Files, FolderBrowser is instantiated in MainPage and its instance is associated to TabBarItem.
 
 ```c#
