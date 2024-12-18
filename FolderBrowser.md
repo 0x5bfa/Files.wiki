@@ -90,9 +90,14 @@ browser.Folder = e.SelectedFolder;
 This is not a enum but a string struct that can compared between its instances since user of these controls can add their own view modes.
 
 ```c#
-public readonly struct FolderViewMode : IEquatable<FolderViewMode>
+public readonly partial struct FolderViewMode : IEquatable<FolderViewMode>
 {
     string _value;
+
+    public static FolderViewMode DetailsView = (FolderViewMode)"DetailsView";
+    public static FolderViewMode GridView = (FolderViewMode)"GridView";
+    public static FolderViewMode ListView = (FolderViewMode)"ListView";
+    public static FolderViewMode ContentView = (FolderViewMode)"ContentView";
 
     // Operator overloads
 }
