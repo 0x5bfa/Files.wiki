@@ -1,6 +1,7 @@
 - Controls
   - [FolderBrowser](https://github.com/0x5bfa/Files/wiki/FolderBrowser)
   - [FolderView](https://github.com/0x5bfa/Files/wiki/FolderView)
+  - [DataGrid](https://github.com/0x5bfa/Files/wiki/DataGrid)
   - [SidebarView](https://github.com/0x5bfa/Files/wiki/SidebarView)
   - [Omnibar](https://github.com/0x5bfa/Files/wiki/Omnibar)
   - [Toolbar](https://github.com/0x5bfa/Files/wiki/Toolbar)
