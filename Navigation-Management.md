@@ -1,0 +1,46 @@
+## Window
+
+```c#
+// Get the current focused window
+[MethodImpl(MethodImplOptions.AggressiveInlining)]
+GetCurrentWindow();
+```
+
+## Tab
+
+```c#
+// Add a new pane
+App.GetCurrentWindow().AddNewTab(new WindowsFolder("C:\\Windows"), moveToNewTab: true);
+```
+```c#
+// Get the current tab
+App.GetCurrentWindow().GetCurrentTab();
+```
+```c#
+// Save the open tabs to local
+App.GetCurrentWindow().SaveOpenTabs();
+```
+
+## Pane
+
+```c#
+// Add a new pane
+App.GetCurrentWindow().GetCurrentTab().AddPane(tab, new WindowsFolder("C:\\Windows"));
+```
+```c#
+// Get the current pane
+App.GetCurrentWindow().GetCurrentTab().GetCurrentPane();
+```
+
+## Shared UI objects
+
+```c#
+var pane = App.GetCurrentWindow().GetCurrentTab().GetCurrentPane();
+pane.Get
+```
+
+## Misc
+
+```c#
+NavigationManager.OpenFileExternally();
+```
