@@ -22,7 +22,11 @@ App.GetCurrentWindow().CloseAllTabs();
 ```
 ```c#
 // Save the open tabs to local
-App.GetCurrentWindow().SaveOpenTabs();
+App.GetCurrentWindow().SaveTabs();
+```
+```c#
+// Save the open tabs to local
+App.GetCurrentWindow().RestoreTabs();
 ```
 
 ## Pane
