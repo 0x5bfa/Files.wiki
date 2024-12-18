@@ -1,4 +1,0 @@
-## Manage tabs
-
-
-## Save tabs
