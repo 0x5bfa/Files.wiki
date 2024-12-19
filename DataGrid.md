@@ -14,6 +14,11 @@ public partial class DataGrid : Control {}
 
 ## Implementation
 
-```c#
-[GDP] public partial /**/ UserCanReorderColumns { get; set; }
-```
+- Alternate row brush
+- (Frozen column/row)
+- Auto generation of columns
+- Ability to resize
+- Ability to reorder
+- Ability to sort
+- Ability to group
+- Ability to select a cell
