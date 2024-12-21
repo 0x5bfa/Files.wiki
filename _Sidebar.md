@@ -18,6 +18,7 @@
     - CompatibilityProperties
     - CustomizationProperties
 - Storage API
+  - [Storage Manager](https://github.com/0x5bfa/Files/wiki/Storage-Manager)
   - [WindowsStorable](https://github.com/0x5bfa/Files/wiki/WindowsStorable)
   - [HomeStorable](https://github.com/0x5bfa/Files/wiki/HomeStorable)
   - [ArchiveStorable](https://github.com/0x5bfa/Files/wiki/ArchiveStorable)
