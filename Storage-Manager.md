@@ -6,9 +6,14 @@ If you don't know what type to target to convert, this is helpful. If no suitabl
 public IStorable ToStorable(this path);
 ```
 
-## Cnvrrting IStorable to various kinds of paths.
+## Cnverting IStorable to various kinds of paths.
 
 ```c#
 // WindowsStorableHelper
-string ToPath(this IWindowsStorable, WindowsStorablePathConversionType type);
+string ToPath(
+    this IWindowsStorable,
+    WindowsStorablePathConversionType type);
+
+path.ToPath(PathConversionType.Relative || PathConversionType.Parseable);
+
 ```
