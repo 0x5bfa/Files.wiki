@@ -79,6 +79,7 @@ When the Path input box is active and then unfocused, path breadcrumb will be sh
 **OmnibarInputBox**
 
 ```c#
+[GDP] public require partial FrameworkElement Content { get; set; } // Shown when unfocused, if set.
 [GDP] public require partial FrameworkElement Footer { get; set; }
 [GDP] public require partial FrameworkElement ActiveIcon { get; set; }
 [GDP] public require partial FrameworkElement InactiveIcon { get; set; }
