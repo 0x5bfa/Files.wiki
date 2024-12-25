@@ -25,25 +25,28 @@ When the Path input box is active and then unfocused, path breadcrumb will be sh
             ActiveIcon="Path filled accented"
             InactiveIcon="Path"
             SuggestionItemTemplate=""
-            Text="">
-            <BreadcrumbBar ItemsSource="{x:Bind ViewModel.Breadcrumbs, Mode=OneWay}" />
+            Text="{x:Bind ViewModel.PathText, Mode=TwoWay}">
+            <BreadcrumbBar ItemsSource="{x:Bind ViewModel.Breadcrumbs, Mode=TwoWay}" />
         </OmnibarInputBox>
         <!--  Palette  -->
         <OmnibarInputBox
             ActiveIcon="Palette accented"
             InactiveIcon="Palette"
             SuggestionItemTemplate=""
-            Text="">
-            <BreadcrumbBar ItemsSource="{x:Bind ViewModel.Breadcrumbs, Mode=OneWay}" />
+            Text="{x:Bind ViewModel.PaletteText, Mode=TwoWay}">
+            <BreadcrumbBar ItemsSource="{x:Bind ViewModel.Breadcrumbs, Mode=TwoWay}" />
         </OmnibarInputBox>
         <!--  Search  -->
         <OmnibarInputBox
             ActiveIcon="Search filled accented"
             InactiveIcon="Search"
-            FooterButtons="Search options"
             SuggestionItemTemplate=""
-            Text=""
-            Tokens="" />
+            Text="{x:Bind ViewModel.SearchText, Mode=TwoWay}"
+            Tokens="{x:Bind ViewModel.SearchTokens, Mode=TwoWay}">
+            <OmnibarInputBox.Footer>
+                <Button .../> <!--  Search Options  -->
+            </OmnibarInputBox.Footer>
+        </OmnibarInputBox>
     </Omnibar.InputBoxes>
 
     <Omnibar.Footer>
