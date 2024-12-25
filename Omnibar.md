@@ -10,54 +10,54 @@ public partial class OmnibarInputBox : Control {}
 When the Path input box is active and then unfocused, path breadcrumb will be shown.
 
 ```xml
-<Omnibar>
+<controls:Omnibar>
 
-    <Omnibar.Header>
+    <controls:Omnibar.Header>
         <StackPanel>
             <Button ... /> <!--  Backward  -->
             <Button ... /> <!--  Forward  -->
             <Button ... /> <!--  Up  -->
             <Button ... /> <!--  Refresh  -->
         </StackPanel>
-    </Omnibar.Header>
+    </controls:Omnibar.Header>
 
-    <Omnibar.InputBoxes>
+    <controls:Omnibar.InputBoxes>
         <!--  Path  -->
-        <OmnibarInputBox
+        <controls:OmnibarInputBox
             ActiveIcon="Path filled accented"
             InactiveIcon="Path"
             SuggestionItemTemplate=""
             Text="{x:Bind ViewModel.PathText, Mode=TwoWay}">
-            <BreadcrumbBar ItemsSource="{x:Bind ViewModel.Breadcrumbs, Mode=TwoWay}" />
-        </OmnibarInputBox>
+            <controls:BreadcrumbBar ItemsSource="{x:Bind ViewModel.Breadcrumbs, Mode=TwoWay}" />
+        </controls:OmnibarInputBox>
         <!--  Palette  -->
-        <OmnibarInputBox
+        <controls:OmnibarInputBox
             ActiveIcon="Palette accented"
             InactiveIcon="Palette"
             SuggestionItemTemplate=""
             Text="{x:Bind ViewModel.PaletteText, Mode=TwoWay}">
-            <BreadcrumbBar ItemsSource="{x:Bind ViewModel.Breadcrumbs, Mode=TwoWay}" />
-        </OmnibarInputBox>
+            <controls:BreadcrumbBar ItemsSource="{x:Bind ViewModel.Breadcrumbs, Mode=TwoWay}" />
+        </controls:OmnibarInputBox>
         <!--  Search  -->
-        <OmnibarInputBox
+        <controls:OmnibarInputBox
             ActiveIcon="Search filled accented"
             InactiveIcon="Search"
             SuggestionItemTemplate=""
             Text="{x:Bind ViewModel.SearchText, Mode=TwoWay}"
             Tokens="{x:Bind ViewModel.SearchTokens, Mode=TwoWay}">
-            <OmnibarInputBox.Footer>
-                <Button .../> <!--  Search Options  -->
-            </OmnibarInputBox.Footer>
-        </OmnibarInputBox>
-    </Omnibar.InputBoxes>
+            <controls:OmnibarInputBox.Footer>
+                <Button ... /> <!--  Search Options  -->
+            </controls:OmnibarInputBox.Footer>
+        </controls:OmnibarInputBox>
+    </controls:Omnibar.InputBoxes>
 
-    <Omnibar.Footer>
+    <controls:Omnibar.Footer>
         <StackPanel>
             <Button ... /> <!--  Status Center  -->
         </StackPanel>
-    </Omnibar.Footer>
+    </controls:Omnibar.Footer>
 
-</Omnibar>
+</controls:Omnibar>
 ```
 
 ## Implementation
