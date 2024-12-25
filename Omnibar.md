@@ -22,21 +22,20 @@ When the Path input box is active and then unfocused, path breadcrumb will be sh
     <Omnibar.InputBoxes>
         <!--  Path  -->
         <OmnibarInputBox
-            x:Name="PathInputBox"
             ActiveIcon="Path filled accented"
             InactiveIcon="Path"
-            UnfocusedIcon="The root folder's thumbnail icon"
             SuggestionItemTemplate=""
             Text="">
-            <BreadcrumbBar ItemsSource="" HideFirstItem="" />
+            <BreadcrumbBar ItemsSource="{x:Bind ViewModel.Breadcrumbs, Mode=OneWay}" />
         </OmnibarInputBox>
         <!--  Palette  -->
         <OmnibarInputBox
-            UnfocusedInputBoxFallbackTarget="{x:Bind PathInputBox, Mode=OneWay}"
             ActiveIcon="Palette accented"
             InactiveIcon="Palette"
             SuggestionItemTemplate=""
-            Text="" />
+            Text="">
+            <BreadcrumbBar ItemsSource="{x:Bind ViewModel.Breadcrumbs, Mode=OneWay}" />
+        </OmnibarInputBox>
         <!--  Search  -->
         <OmnibarInputBox
             ActiveIcon="Search filled accented"
