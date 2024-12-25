@@ -25,11 +25,23 @@ When the Path input box is active and then unfocused, path breadcrumb will be sh
 
         <!--  Path  -->
         <controls:OmnibarInputBox
-            ActiveIcon=""
-            InactiveIcon=""
             SuggestionItemTemplate=""
             Text="{x:Bind ViewModel.PathText, Mode=TwoWay}">
+
+            <controls:OmnibarInputBox.ActiveIcon>
+                <controls:ThemedIcon Style="{StaticResource App.ThemedIcons.Path}" />
+            </controls:OmnibarInputBox.ActiveIcon>
+            <controls:OmnibarInputBox.InactiveIcon>
+                <controls:ThemedIcon Style="{StaticResource App.ThemedIcons.Path}" IsFilled="True" />
+            </controls:OmnibarInputBox.InactiveIcon>
+
+            <controls:OmnibarInputBox.SuggestionItemTemplate>
+                <DataTemplate x:DataType="item:OmnibarSuggestionItem">
+                </DataTemplate>
+            </controls:OmnibarInputBox.SuggestionItemTemplate>
+
             <controls:BreadcrumbBar ItemsSource="{x:Bind ViewModel.Breadcrumbs, Mode=TwoWay}" />
+
         </controls:OmnibarInputBox>
 
         <!--  Palette  -->
