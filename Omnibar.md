@@ -16,6 +16,8 @@ When the Path input box is active and then unfocused, path breadcrumb will be sh
         <StackPanel>
             <Button ... /> <!--  Backward  -->
             <Button ... /> <!--  Forward  -->
+            <Button ... /> <!--  Up  -->
+            <Button ... /> <!--  Refresh  -->
         </StackPanel>
     </Omnibar.Header>
 
