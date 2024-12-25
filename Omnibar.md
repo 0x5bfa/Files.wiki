@@ -72,7 +72,7 @@ When the Path input box is active and then unfocused, path breadcrumb will be sh
 [GDP] public require partial FrameworkElement Header { get; set; }
 [GDP] public require partial FrameworkElement Footer { get; set; }
 [GDP] public require partial IList<OmnibarInputBox> InputBoxes { get; set; }
-[GDP] public require partial bool IsActive { get; set; }
+[GDP] public require partial bool AnyIsActive { get; set; }
 [GDP] public require partial OmnibarInputBox ActiveInputBox { get; set; }
 ```
 
@@ -80,6 +80,7 @@ When the Path input box is active and then unfocused, path breadcrumb will be sh
 
 ```c#
 [GDP] public require partial FrameworkElement Content { get; set; } // Shown when unfocused, if set.
+[GDP] public require partial bool IsActive { get; set; }
 [GDP] public require partial FrameworkElement Footer { get; set; }
 [GDP] public require partial FrameworkElement ActiveIcon { get; set; }
 [GDP] public require partial FrameworkElement InactiveIcon { get; set; }
