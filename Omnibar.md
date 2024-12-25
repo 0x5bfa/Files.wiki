@@ -22,6 +22,7 @@ When the Path input box is active and then unfocused, path breadcrumb will be sh
     </controls:Omnibar.Header>
 
     <controls:Omnibar.InputBoxes>
+
         <!--  Path  -->
         <controls:OmnibarInputBox
             ActiveIcon="Path filled accented"
@@ -30,6 +31,7 @@ When the Path input box is active and then unfocused, path breadcrumb will be sh
             Text="{x:Bind ViewModel.PathText, Mode=TwoWay}">
             <controls:BreadcrumbBar ItemsSource="{x:Bind ViewModel.Breadcrumbs, Mode=TwoWay}" />
         </controls:OmnibarInputBox>
+
         <!--  Palette  -->
         <controls:OmnibarInputBox
             ActiveIcon="Palette accented"
@@ -38,6 +40,7 @@ When the Path input box is active and then unfocused, path breadcrumb will be sh
             Text="{x:Bind ViewModel.PaletteText, Mode=TwoWay}">
             <controls:BreadcrumbBar ItemsSource="{x:Bind ViewModel.Breadcrumbs, Mode=TwoWay}" />
         </controls:OmnibarInputBox>
+
         <!--  Search  -->
         <controls:OmnibarInputBox
             ActiveIcon="Search filled accented"
@@ -49,6 +52,7 @@ When the Path input box is active and then unfocused, path breadcrumb will be sh
                 <Button ... /> <!--  Search Options  -->
             </controls:OmnibarInputBox.Footer>
         </controls:OmnibarInputBox>
+
     </controls:Omnibar.InputBoxes>
 
     <controls:Omnibar.Footer>
@@ -65,23 +69,20 @@ When the Path input box is active and then unfocused, path breadcrumb will be sh
 **Omnibar**
 
 ```c#
-[GeneratedDependencyProperty]
-public require partial FrameworkElement Header { get; set; }
-
-[GeneratedDependencyProperty]
-public require partial FrameworkElement Footer { get; set; }
-
-[GeneratedDependencyProperty]
-public require partial IList InputBoxes { get; set; }
-
-[GeneratedDependencyProperty]
-public require partial OmnibarInputBox CurrentInputBox { get; set; }
-
-[GeneratedDependencyProperty]
-public require partial bool IsInputMode { get; set; }
+[GDP] public require partial FrameworkElement Header { get; set; }
+[GDP] public require partial FrameworkElement Footer { get; set; }
+[GDP] public require partial IList<OmnibarInputBox> InputBoxes { get; set; }
+[GDP] public require partial bool IsActive { get; set; }
+[GDP] public require partial OmnibarInputBox ActiveInputBox { get; set; }
 ```
 
 **OmnibarInputBox**
 
 ```c#
+[GDP] public require partial FrameworkElement Footer { get; set; }
+[GDP] public require partial FrameworkElement ActiveIcon { get; set; }
+[GDP] public require partial FrameworkElement InactiveIcon { get; set; }
+[GDP] public require partial DataTemplate SuggestionItemTemplate { get; set; }
+[GDP] public require partial string Text { get; set; }
+[GDP] public require partial IList<RichToken> Tokens { get; set; }
 ```
