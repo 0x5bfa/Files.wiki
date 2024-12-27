@@ -10,6 +10,7 @@
     - [TreeFolderView](https://github.com/0x5bfa/Files/wiki/TreeFolderView)
     - [GalleryFolderView](https://github.com/0x5bfa/Files/wiki/GalleryFolderView)
     - [HomeFolderView](https://github.com/0x5bfa/Files/wiki/HomeFolderView)
+  - [RectanglurSelectionVisual](https://github.com/0x5bfa/Files/wiki/RectanglurSelectionVisual)
   - [DataGrid](https://github.com/0x5bfa/Files/wiki/DataGrid)
   - [SidebarView](https://github.com/0x5bfa/Files/wiki/SidebarView)
   - [Omnibar](https://github.com/0x5bfa/Files/wiki/Omnibar)
