@@ -1,4 +1,12 @@
-Defines what folder view has to expose. This basically should work as expected just by passing an IFolder object.
+## Definition
+
+
+
+## Usage
+
+
+
+## Implementation
 
 ```xml
 <!--  Default template  -->
