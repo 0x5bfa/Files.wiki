@@ -50,7 +50,11 @@ When the Path input box is active and then unfocused, path breadcrumb will be sh
             IconOnUnfocused=""
             SuggestionItemTemplate=""
             Text="{x:Bind ViewModel.PaletteText, Mode=TwoWay}">
-            <controls:BreadcrumbBar ItemsSource="{x:Bind ViewModel.Breadcrumbs, Mode=TwoWay}" />
+
+            <controls:OmnibarInputBox.ContentOnUnfocused>
+                <controls:BreadcrumbBar ItemsSource="{x:Bind ViewModel.Breadcrumbs, Mode=TwoWay}" />
+            </controls:OmnibarInputBox.ContentOnUnfocused>
+
         </controls:OmnibarInputBox>
 
         <!--  Search  -->
