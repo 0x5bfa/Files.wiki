@@ -14,6 +14,9 @@ public partial class FilePreviewPresenter : Control {}
 
 ```c#
 [GDP] public required partial object ItemsSource { get; set; }
+[GDP] public          partial bool   IsPreviewing { get; }
+
+public event EventHandler IsPreviewing;
 
 public virtual partial void OnFilePropertyChanged(object oldValue, object newValue)
 {
@@ -36,7 +39,10 @@ public virtual partial void OnFilePropertyChanged(object oldValue, object newVal
         _ => null,
     };
 
-    UpdatePreviewPresenter(presenter);
+    if (presenter is not null)
+        IsPreviewing = UpdatePreviewPresenter(presenter);
+
+    IsPreviewing?.Invoke(this, new() { IsPreviewing = IsPreviewing });
 }
 ```
 
