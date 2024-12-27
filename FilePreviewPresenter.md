@@ -3,6 +3,9 @@
 ```c#
 public partial class FilePreviewPresenter : Control {}
 ```
+```c#
+public interface IFilePreviewPresenterPrimitive : FrameworkElement {}
+```
 
 ## Usage
 
@@ -12,6 +15,11 @@ public partial class FilePreviewPresenter : Control {}
 
 ## Implementation
 
+```xml
+<DataTemplate TargetType="controls:FilePreviewPresenter">
+    <ContentPresenter /> <!--  Presenter  -->
+</DataTemplate>
+```
 ```c#
 [GDP] public required partial object ItemsSource { get; set; }
 [GDP] public          partial bool   IsPreviewing { get; }
@@ -43,6 +51,12 @@ public virtual partial void OnFilePropertyChanged(object oldValue, object newVal
         IsPreviewing = UpdatePreviewPresenter(presenter);
 
     IsPreviewing?.Invoke(this, new() { IsPreviewing = IsPreviewing });
+}
+```
+```c#
+public FrameworkElement? static IFilePreviewPresenterPrimitive.TryCreate(IEnumerable<IStorable> storables)
+{
+    return null;
 }
 ```
 
