@@ -8,7 +8,7 @@ public partial class HomeFolderView : IFolderView {}
 
 This view supports different inner view per group.
 
-Group|View mode
+Group name|Default view mode
 ---|---
 Quick access|CardFolderView
 Drives|CardFolderView
