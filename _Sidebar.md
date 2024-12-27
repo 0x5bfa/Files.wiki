@@ -1,15 +1,15 @@
 - Controls
   - [FolderBrowser](https://github.com/0x5bfa/Files/wiki/FolderBrowser)
   - [FolderView](https://github.com/0x5bfa/Files/wiki/FolderView)
-    - DetailsFolderView
-    - GridFolderView
-    - ListFolderView
-    - TilesFolderView
-    - ContentFolderView
-    - ColumnsFolderView
-    - TreeFolderView
-    - GalleryFolderView
-    - HomeFolderView
+    - [DetailsFolderView](https://github.com/0x5bfa/Files/wiki/DetailsFolderView)
+    - [GridFolderView](https://github.com/0x5bfa/Files/wiki/GridFolderView)
+    - [ListFolderView](https://github.com/0x5bfa/Files/wiki/ListFolderView)
+    - [TilesFolderView](https://github.com/0x5bfa/Files/wiki/TilesFolderView)
+    - [ContentFolderView](https://github.com/0x5bfa/Files/wiki/ContentFolderView)
+    - [ColumnsFolderView](https://github.com/0x5bfa/Files/wiki/ColumnsFolderView)
+    - [TreeFolderView](https://github.com/0x5bfa/Files/wiki/TreeFolderView)
+    - [GalleryFolderView](https://github.com/0x5bfa/Files/wiki/GalleryFolderView)
+    - [HomeFolderView](https://github.com/0x5bfa/Files/wiki/HomeFolderView)
   - [DataGrid](https://github.com/0x5bfa/Files/wiki/DataGrid)
   - [SidebarView](https://github.com/0x5bfa/Files/wiki/SidebarView)
   - [Omnibar](https://github.com/0x5bfa/Files/wiki/Omnibar)
