@@ -6,6 +6,15 @@ This is specifically designed and implemented for Files App Home page and corres
 public partial class HomeFolderView : IFolderView {}
 ```
 
+This view supports different inner view per group.
+
+Group|View mode
+---|---
+Quick access|CardFolderView
+Drives|CardFolderView
+Network drives|CardFolderView
+Recent files|DetailsFolderView
+
 ## Usage
 
 ```c#
