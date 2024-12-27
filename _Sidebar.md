@@ -1,6 +1,15 @@
 - Controls
   - [FolderBrowser](https://github.com/0x5bfa/Files/wiki/FolderBrowser)
   - [FolderView](https://github.com/0x5bfa/Files/wiki/FolderView)
+    - DetailsFolderView
+    - GridFolderView
+    - ListFolderView
+    - TilesFolderView
+    - ContentFolderView
+    - ColumnsFolderView
+    - TreeFolderView
+    - GalleryFolderView
+    - HomeFolderView
   - [DataGrid](https://github.com/0x5bfa/Files/wiki/DataGrid)
   - [SidebarView](https://github.com/0x5bfa/Files/wiki/SidebarView)
   - [Omnibar](https://github.com/0x5bfa/Files/wiki/Omnibar)
