@@ -1,10 +1,14 @@
 ## Definition
 
-
+```c#
+public partial interface IFolderView : Control {}
+```
 
 ## Usage
 
+```c#
 
+```
 
 ## Implementation
 
@@ -60,50 +64,3 @@ public event ItemClicked;
 public event ItemMiddleClicked;
 public event ItemRightClicked;
 ```
-
-## `DetailsFolderView : IDetailsFolderView`
-
-```c#
-// Events
-public event VisibleColumnAdded;
-```
-
-## `GridFolderView : IGridFolderView`
-
-_None_
-
-## `ListFolderView : IGridFolderView`
-
-_None_
-
-## `TilesFolderView : IGridFolderView`
-
-_None_
-
-## `ContentFolderView : IGridFolderView`
-
-_None_
-
-## `ColumnsFolderView : IColumnsFolderView`
-
-```c#
-// Properties
-public IReadonlyCollection<IColumnFolderView> Columns { get; set; }
-
-// Events
-public event NewColumnAdded;
-```
-
-## `TreeFolderView : ITreeFolderView`
-
-```c#
-// Events
-public event FolderExpanded;
-public event FolderCollapsed;
-```
-
-## `GalleryFolderView : IGalleryFolderView`
-
-_None_
-
-## `HomeFolderView : HomeFolderView`
