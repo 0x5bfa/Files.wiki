@@ -33,4 +33,7 @@ public HomeFolderView()
 
 ```c#
 [GDP] public /**/ IEnumerable<ItemsControl> Targets { get; set; }
+[GDP] public /**/ Brush RectanglurBorderBrush { get; set; }
+[GDP] public /**/ Brush RectanglurBackgroundBrush { get; set; }
+[GDP] public /**/ BackgroundOpacity { get; set; }
 ```
