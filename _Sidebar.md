@@ -5,8 +5,9 @@
   - [SidebarView](https://github.com/0x5bfa/Files/wiki/SidebarView)
   - [Omnibar](https://github.com/0x5bfa/Files/wiki/Omnibar)
   - [Toolbar](https://github.com/0x5bfa/Files/wiki/Toolbar)
-  - [FilePreviewer](https://github.com/0x5bfa/Files/wiki/FilePreviewer)
+  - [FilePreviewPresenter](https://github.com/0x5bfa/Files/wiki/FilePreviewPresenter)
   - [ColorTags](https://github.com/0x5bfa/Files/wiki/ColorTags)
+  - [RichTokens](https://github.com/0x5bfa/Files/wiki/RichTokens)
   - [TerminalView](https://github.com/0x5bfa/Files/wiki/TerminalView)
   - WhatsNewView
   - Properties pages
@@ -18,7 +19,6 @@
     - CompatibilityProperties
     - CustomizationProperties
 - Storage API
-  - [Storage Manager](https://github.com/0x5bfa/Files/wiki/Storage-Manager)
   - [WindowsStorable](https://github.com/0x5bfa/Files/wiki/WindowsStorable)
   - [HomeStorable](https://github.com/0x5bfa/Files/wiki/HomeStorable)
   - [ArchiveStorable](https://github.com/0x5bfa/Files/wiki/ArchiveStorable)
@@ -26,9 +26,10 @@
   - [SftpStorable](https://github.com/0x5bfa/Files/wiki/SftpStorable)
   - [WebDAVStorable](https://github.com/0x5bfa/Files/wiki/WebDAVStorable)
 - Infrastructure
+  - [Storage manager](https://github.com/0x5bfa/Files/wiki/Storage-Manager)
   - [Command manager](https://github.com/0x5bfa/Files/wiki/Command-Manager)
   - [Tab manager](https://github.com/0x5bfa/Files/wiki/Tab-Manager)
   - [Dialog manager](https://github.com/0x5bfa/Files/wiki/Dialog-Manager)
   - Multi-windowing
-  - [App Settings](https://github.com/0x5bfa/Files/wiki/App-Settings)
-  - [Operation Server](https://github.com/0x5bfa/Files/wiki/Operation-Server)
+  - [App settings](https://github.com/0x5bfa/Files/wiki/App-Settings)
+  - [Operation server](https://github.com/0x5bfa/Files/wiki/Operation-Server)
