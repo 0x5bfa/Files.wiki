@@ -27,14 +27,14 @@ public virtual partial void OnFilePropertyChanged(object oldValue, object newVal
 
     IFilePreviewPresenterPrimitive? presenter = type switch
     {
-        PreviewPresenterType.Combined where CombinedFilePreview.TryCreate(newValue, out presenter) => presenter,
-        PreviewPresenterType.PDF where PdfFilePreview.TryCreate(newValue, out presenter) => presenter,
-        PreviewPresenterType.HTML where HtmlFilePreview.TryCreate(newValue, out presenter) => presenter,
-        PreviewPresenterType.Image where ImageFilePreview.TryCreate(newValue, out presenter) => presenter,
-        PreviewPresenterType.Video where VideoFilePreview.TryCreate(newValue, out presenter) => presenter,
-        PreviewPresenterType.Markdown where MarkdownFilePreview.TryCreate(newValue, out presenter) => presenter,
+        PreviewPresenterType.Combined when CombinedFilePreview.TryCreate(newValue, out presenter) => presenter,
+        PreviewPresenterType.PDF when PdfFilePreview.TryCreate(newValue, out presenter) => presenter,
+        PreviewPresenterType.HTML when HtmlFilePreview.TryCreate(newValue, out presenter) => presenter,
+        PreviewPresenterType.Image when ImageFilePreview.TryCreate(newValue, out presenter) => presenter,
+        PreviewPresenterType.Video when VideoFilePreview.TryCreate(newValue, out presenter) => presenter,
+        PreviewPresenterType.Markdown when MarkdownFilePreview.TryCreate(newValue, out presenter) => presenter,
 #if WINDOWS
-        _ where ShellFilePreview.TryCreate(newValue, out presenter) => presenter,
+        _ when ShellFilePreview.TryCreate(newValue, out presenter) => presenter,
 #endif
         _ => null,
     };
