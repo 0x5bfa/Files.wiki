@@ -1,6 +1,10 @@
 ## Definition
 
+This represents a dynamic rectangle that is resized and supports multiple ItemsControl instances to dynamically select items as mouse cursor moves.
 
+```c#
+public partial class RectabglurSelectionVisual : Canvas {}
+```
 
 ## Usage
 
