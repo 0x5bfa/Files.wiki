@@ -24,7 +24,8 @@ public interface IFilePreviewPresenterPrimitive : FrameworkElement {}
 [GDP] public required partial object ItemsSource { get; set; }
 [GDP] public          partial bool   IsPreviewing { get; }
 
-public event EventHandler IsPreviewing;
+public event EventHandler IsPresenterRendered;
+public event EventHandler IsPresenterRenderingFailed;
 
 public virtual partial void OnFilePropertyChanged(object oldValue, object newValue)
 {
@@ -47,10 +48,15 @@ public virtual partial void OnFilePropertyChanged(object oldValue, object newVal
         _ => null,
     };
 
-    if (presenter is not null)
-        IsPreviewing = UpdatePreviewPresenter(presenter);
-
-    IsPreviewing?.Invoke(this, new() { IsPreviewing = IsPreviewing });
+    if (presenter is null)
+    {
+        IsPresenterRenderingFailed?.Invoke(this, null);
+    }
+    else
+    {
+        UpdatePreviewPresenter(presenter);
+        IsPresenterRendered?.Invoke(this, null);
+    }
 }
 ```
 ```c#
@@ -67,9 +73,10 @@ If you want to use your own custom previewer for a certain file type, you can ov
 ```c#
 public override void OnItemsSourcePropertyChanged(object oldValue, object newValue)
 {
-    if (...)
+    if (isAdobeIllustratorFile && this.TryCreatePresenterForAIFile(storables, out var presenter))
     {
-        UpdatePreviewPresenter(new YourPreviewer());
+        UpdatePreviewPresenter(presenter);
+        IsPresenterRendered?.Invoke(this, null);
         return;
     }
 
