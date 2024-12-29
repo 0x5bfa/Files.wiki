@@ -28,13 +28,19 @@
     - DetailsProperties
     - CompatibilityProperties
     - CustomizationProperties
-- Storage API
-  - [WindowsStorable](https://github.com/0x5bfa/Files/wiki/WindowsStorable)
-  - [HomeStorable](https://github.com/0x5bfa/Files/wiki/HomeStorable)
-  - [ArchiveStorable](https://github.com/0x5bfa/Files/wiki/ArchiveStorable)
-  - [FtpStorable](https://github.com/0x5bfa/Files/wiki/FtpStorable)
-  - [SftpStorable](https://github.com/0x5bfa/Files/wiki/SftpStorable)
-  - [WebDAVStorable](https://github.com/0x5bfa/Files/wiki/WebDAVStorable)
+- Files Toolkit API
+  - API
+    - [PreviewHandlerManager](https://github.com/0x5bfa/Files/wiki/PreviewHandlerManager)
+    - [FileDialog](https://github.com/0x5bfa/Files/wiki/FileDialog)
+    - [JumpListManager](https://github.com/0x5bfa/Files/wiki/JumpListManager)
+    - [StorageSecurityManager](https://github.com/0x5bfa/Files/wiki/StorageSecurityManager)
+  - Storage API
+    - [WindowsStorable](https://github.com/0x5bfa/Files/wiki/WindowsStorable)
+    - [HomeStorable](https://github.com/0x5bfa/Files/wiki/HomeStorable)
+    - [ArchiveStorable](https://github.com/0x5bfa/Files/wiki/ArchiveStorable)
+    - [FtpStorable](https://github.com/0x5bfa/Files/wiki/FtpStorable)
+    - [SftpStorable](https://github.com/0x5bfa/Files/wiki/SftpStorable)
+    - [WebDAVStorable](https://github.com/0x5bfa/Files/wiki/WebDAVStorable)
 - Infrastructure
   - [Storage manager](https://github.com/0x5bfa/Files/wiki/Storage-Manager)
   - [Command manager](https://github.com/0x5bfa/Files/wiki/Command-Manager)
