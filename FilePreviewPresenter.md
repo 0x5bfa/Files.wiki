@@ -19,7 +19,7 @@ public partial class FilePreviewPresenter : Control {}
 ```
 ```c#
 [GDP] public required partial object ItemsSource { get; set; }
-[GDP] public          partial bool   IsPreviewing { get; }
+[GDP] public          partial bool   IsPresenterRendered { get; }
 
 public event EventHandler IsPresenterRendered;
 public event EventHandler IsPresenterRenderingFailed;
@@ -31,7 +31,7 @@ public virtual partial void OnFilePropertyChanged(object oldValue, object newVal
 
     var type = this.GetPreviewPresenterType(storables);
 
-    IFilePreviewPresenterPrimitive? presenter = type switch
+    FrameworkElement? presenter = type switch
     {
         PreviewPresenterType.Combined when this.TryCreatePresenterForCombinedFiles(newValue, out presenter) => presenter,
         PreviewPresenterType.PDF when this.TryCreatePresenterForPdfFile(newValue, out presenter) => presenter,
