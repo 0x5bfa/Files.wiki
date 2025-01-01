@@ -7,8 +7,6 @@ public partial class OmnibarInputBox : Control {}
 
 ## Usage
 
-When the Path input box is active and then unfocused, path breadcrumb will be shown.
-
 ```xml
 <controls:Omnibar CurrentActiveMode="{x:Bind ViewModel.CurrentActiveMode, Mode=OneWay}">
 
