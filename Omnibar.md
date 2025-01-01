@@ -10,7 +10,7 @@ public partial class OmnibarInputBox : Control {}
 When the Path input box is active and then unfocused, path breadcrumb will be shown.
 
 ```xml
-<controls:Omnibar>
+<controls:Omnibar CurrentActiveMode="{x:Bind ViewModel.CurrentActiveMode, Mode=OneWay}">
 
     <controls:Omnibar.Header>
         <StackPanel>
@@ -26,42 +26,42 @@ When the Path input box is active and then unfocused, path breadcrumb will be sh
         <!--  Path  -->
         <controls:OmnibarMode Text="{x:Bind ViewModel.PathText, Mode=TwoWay}">
 
-            <controls:OmnibarMode.IconOnFocused>
+            <controls:OmnibarMode.IconOnActive>
                 <controls:ThemedIcon Style="{StaticResource App.ThemedIcons.Path}" IsFilled="True" />
-            </controls:OmnibarMode.IconOnFocused>
-            <controls:OmnibarMode.IconOnUnfocused>
+            </controls:OmnibarMode.IconOnActive>
+            <controls:OmnibarMode.IconOnInactive>
                 <controls:ThemedIcon Style="{StaticResource App.ThemedIcons.Path}" />
-            </controls:OmnibarMode.IconOnUnfocused>
+            </controls:OmnibarMode.IconOnInactive>
             <controls:OmnibarMode.SuggestionItemTemplate>
                 <DataTemplate x:DataType="item:OmnibarSuggestionItem">
                     ...
                 </DataTemplate>
             </controls:OmnibarMode.SuggestionItemTemplate>
 
-            <controls:OmnibarMode.ContentOnUnfocused>
+            <controls:OmnibarMode.ContentOnInactive>
                 <controls:BreadcrumbBar ItemsSource="{x:Bind ViewModel.Breadcrumbs, Mode=TwoWay}" />
-            </controls:OmnibarMode.ContentOnUnfocused>
+            </controls:OmnibarMode.ContentOnInActive>
 
         </controls:OmnibarMode>
 
         <!--  Palette  -->
         <controls:OmnibarMode Text="{x:Bind ViewModel.PaletteText, Mode=TwoWay}">
 
-            <controls:OmnibarMode.IconOnFocused>
+            <controls:OmnibarMode.IconOnActive>
                 <controls:ThemedIcon Style="{StaticResource App.ThemedIcons.Palette}" IsFilled="True" />
-            </controls:OmnibarMode.IconOnFocused>
-            <controls:OmnibarMode.IconOnUnfocused>
+            </controls:OmnibarMode.IconOnActive>
+            <controls:OmnibarMode.IconOnInactive>
                 <controls:ThemedIcon Style="{StaticResource App.ThemedIcons.Palette}" />
-            </controls:OmnibarMode.IconOnUnfocused>
+            </controls:OmnibarMode.IconOnInactive>
             <controls:OmnibarMode.SuggestionItemTemplate>
                 <DataTemplate x:DataType="item:OmnibarSuggestionItem">
                     ...
                 </DataTemplate>
             </controls:OmnibarMode.SuggestionItemTemplate>
 
-            <controls:OmnibarMode.ContentOnUnfocused>
+            <controls:OmnibarMode.ContentOnInactive>
                 <controls:BreadcrumbBar ItemsSource="{x:Bind ViewModel.Breadcrumbs, Mode=TwoWay}" />
-            </controls:OmnibarMode.ContentOnUnfocused>
+            </controls:OmnibarMode.ContentOnInactive>
 
         </controls:OmnibarMode>
 
@@ -70,12 +70,12 @@ When the Path input box is active and then unfocused, path breadcrumb will be sh
             Text="{x:Bind ViewModel.SearchText, Mode=TwoWay}"
             Tokens="{x:Bind ViewModel.SearchTokens, Mode=TwoWay}">
 
-            <controls:OmnibarMode.IconOnFocused>
+            <controls:OmnibarMode.IconOnActive>
                 <controls:ThemedIcon Style="{StaticResource App.ThemedIcons.Search}" IsFilled="True" />
-            </controls:OmnibarMode.IconOnFocused>
-            <controls:OmnibarMode.IconOnUnfocused>
+            </controls:OmnibarMode.IconOnActive>
+            <controls:OmnibarMode.IconOnInactive>
                 <controls:ThemedIcon Style="{StaticResource App.ThemedIcons.Search}" />
-            </controls:OmnibarMode.IconOnUnfocused>
+            </controls:OmnibarMode.IconOnInactive>
             <controls:OmnibarMode.SuggestionItemTemplate>
                 <DataTemplate x:DataType="item:OmnibarSuggestionItem">
                     ...
