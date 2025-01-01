@@ -21,56 +21,56 @@ When the Path input box is active and then unfocused, path breadcrumb will be sh
         </StackPanel>
     </controls:Omnibar.Header>
 
-    <controls:Omnibar.InputBoxes>
+    <controls:Omnibar.Modes>
 
         <!--  Path  -->
-        <controls:OmnibarInputBox Text="{x:Bind ViewModel.PathText, Mode=TwoWay}">
+        <controls:OmnibarMode Text="{x:Bind ViewModel.PathText, Mode=TwoWay}">
 
-            <controls:OmnibarInputBox.IconOnFocused>
+            <controls:OmnibarMode.IconOnFocused>
                 <controls:ThemedIcon Style="{StaticResource App.ThemedIcons.Path}" IsFilled="True" />
-            </controls:OmnibarInputBox.IconOnFocused>
-            <controls:OmnibarInputBox.IconOnUnfocused>
+            </controls:OmnibarMode.IconOnFocused>
+            <controls:OmnibarMode.IconOnUnfocused>
                 <controls:ThemedIcon Style="{StaticResource App.ThemedIcons.Path}" />
-            </controls:OmnibarInputBox.IconOnUnfocused>
-            <controls:OmnibarInputBox.SuggestionItemTemplate>
+            </controls:OmnibarMode.IconOnUnfocused>
+            <controls:OmnibarMode.SuggestionItemTemplate>
                 <DataTemplate x:DataType="item:OmnibarSuggestionItem">
                     ...
                 </DataTemplate>
-            </controls:OmnibarInputBox.SuggestionItemTemplate>
+            </controls:OmnibarMode.SuggestionItemTemplate>
 
-            <controls:OmnibarInputBox.ContentOnUnfocused>
+            <controls:OmnibarMode.ContentOnUnfocused>
                 <controls:BreadcrumbBar ItemsSource="{x:Bind ViewModel.Breadcrumbs, Mode=TwoWay}" />
-            </controls:OmnibarInputBox.ContentOnUnfocused>
+            </controls:OmnibarMode.ContentOnUnfocused>
 
-        </controls:OmnibarInputBox>
+        </controls:OmnibarMode>
 
         <!--  Palette  -->
-        <controls:OmnibarInputBox
+        <controls:OmnibarMode
             IconOnFocused=""
             IconOnUnfocused=""
             SuggestionItemTemplate=""
             Text="{x:Bind ViewModel.PaletteText, Mode=TwoWay}">
 
-            <controls:OmnibarInputBox.ContentOnUnfocused>
+            <controls:OmnibarMode.ContentOnUnfocused>
                 <controls:BreadcrumbBar ItemsSource="{x:Bind ViewModel.Breadcrumbs, Mode=TwoWay}" />
-            </controls:OmnibarInputBox.ContentOnUnfocused>
+            </controls:OmnibarMode.ContentOnUnfocused>
 
-        </controls:OmnibarInputBox>
+        </controls:OmnibarMode>
 
         <!--  Search  -->
-        <controls:OmnibarInputBox
+        <controls:OmnibarMode
             ContentOnUnfocused=""
             IconOnFocused=""
             IconOnUnfocused=""
             SuggestionItemTemplate=""
             Text="{x:Bind ViewModel.SearchText, Mode=TwoWay}"
             Tokens="{x:Bind ViewModel.SearchTokens, Mode=TwoWay}">
-            <controls:OmnibarInputBox.Footer>
+            <controls:OmnibarMode.Footer>
                 <Button ... /> <!--  Search Options  -->
-            </controls:OmnibarInputBox.Footer>
-        </controls:OmnibarInputBox>
+            </controls:OmnibarMode.Footer>
+        </controls:OmnibarMode>
 
-    </controls:Omnibar.InputBoxes>
+    </controls:Omnibar.Modes>
 
     <controls:Omnibar.Footer>
         <StackPanel>
