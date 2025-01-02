@@ -8,7 +8,7 @@ public partial class OmnibarInputBox : Control {}
 ## Usage
 
 ```xml
-<controls:Omnibar CurrentActiveMode="{x:Bind ViewModel.CurrentActiveMode, Mode=OneWay}">
+<controls:Omnibar ActiveMode="{x:Bind ViewModel.CurrentActiveMode, Mode=OneWay}">
 
     <controls:Omnibar.Header>
         <StackPanel>
@@ -36,10 +36,6 @@ public partial class OmnibarInputBox : Control {}
                 </DataTemplate>
             </controls:OmnibarMode.SuggestionItemTemplate>
 
-            <controls:OmnibarMode.ContentOnInactive>
-                <controls:BreadcrumbBar ItemsSource="{x:Bind ViewModel.Breadcrumbs, Mode=TwoWay}" />
-            </controls:OmnibarMode.ContentOnInActive>
-
         </controls:OmnibarMode>
 
         <!--  Palette  -->
@@ -57,14 +53,11 @@ public partial class OmnibarInputBox : Control {}
                 </DataTemplate>
             </controls:OmnibarMode.SuggestionItemTemplate>
 
-            <controls:OmnibarMode.ContentOnInactive>
-                <controls:BreadcrumbBar ItemsSource="{x:Bind ViewModel.Breadcrumbs, Mode=TwoWay}" />
-            </controls:OmnibarMode.ContentOnInactive>
-
         </controls:OmnibarMode>
 
         <!--  Search  -->
         <controls:OmnibarMode
+            KeepInactiveOnUnfocused="True"
             Text="{x:Bind ViewModel.SearchText, Mode=TwoWay}"
             Tokens="{x:Bind ViewModel.SearchTokens, Mode=TwoWay}">
 
@@ -88,6 +81,10 @@ public partial class OmnibarInputBox : Control {}
 
     </controls:Omnibar.Modes>
 
+    <controls:Omnibar.ContentOnInactive>
+        <controls:BreadcrumbBar ItemsSource="{x:Bind ViewModel.Breadcrumbs, Mode=TwoWay}" />
+    </controls:Omnibar.ContentOnInactive>
+
     <controls:Omnibar.Footer>
         <StackPanel>
             <Button ... /> <!--  Status Center  -->
@@ -104,19 +101,19 @@ public partial class OmnibarInputBox : Control {}
 ```c#
 [GDP] public require partial FrameworkElement Header { get; set; }
 [GDP] public require partial FrameworkElement Footer { get; set; }
-[GDP] public require partial IList<OmnibarInputBox> InputBoxes { get; set; }
-[GDP] public require partial bool AnyIsActive { get; set; }
-[GDP] public require partial OmnibarInputBox ActiveInputBox { get; set; }
+[GDP] public require partial IList<OmnibarMode> Modes { get; set; }
+[GDP] public require partial OmnibarMode? ActiveMode { get; set; }
+[GDP] public require partial FrameworkElement ContentOnInactive { get; set; }
 ```
 
 **OmnibarInputBox**
 
 ```c#
-[GDP] public require partial FrameworkElement Content { get; set; } // Shown when unfocused, if set.
+[GDP] public require partial bool KeepInactiveOnUnfocused { get; set; }
 [GDP] public require partial bool IsActive { get; set; }
 [GDP] public require partial FrameworkElement Footer { get; set; }
-[GDP] public require partial FrameworkElement ActiveIcon { get; set; }
-[GDP] public require partial FrameworkElement InactiveIcon { get; set; }
+[GDP] public require partial FrameworkElement IconOnActive { get; set; }
+[GDP] public require partial FrameworkElement IconOnInactive { get; set; }
 [GDP] public require partial DataTemplate SuggestionItemTemplate { get; set; }
 [GDP] public require partial string Text { get; set; }
 [GDP] public require partial IList<RichToken> Tokens { get; set; }
