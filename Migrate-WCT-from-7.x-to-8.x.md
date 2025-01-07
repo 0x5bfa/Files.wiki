@@ -1,6 +1,6 @@
 # Migrate WCT from 7.x to 8.x
 
-❌✅🧪♻️⚠️
+Bla bla bla.
 
 ## Compatibility
 
@@ -19,3 +19,9 @@ DockPanel|?|?
 DropShadowPanel|♻️ Superseded|Superseded by our own Attached Shadows in the Extensions and Media package.
 Expander|♻️ Superseded by WinUI|
 Eyedropper|?|?
+
+❌: Discontinued
+✅: Already ported
+🧪: Experimenting a new
+♻️: Superseded
+⚠️: Not yet ported
