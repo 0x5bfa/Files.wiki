@@ -88,7 +88,6 @@ BoolToObjectConverter|✅|
 BoolToVisibilityConverter|✅|
 CollectionVisibilityConverter|✅|
 ColorToDisplayNameConverter|✅|
-ConverterTools|✅|
 DoubleToObjectConverter|✅|
 DoubleToVisibilityConverter|✅|
 EmptyCollectionToObjectConverter|✅|
