@@ -4,6 +4,12 @@ Bla bla bla.
 
 ## Compatibility
 
+### Animations
+
+Name|Status|Remarks
+---|:-:|---
+Activity|✅|
+
 ### Controls
 
 Name|Status|Remarks
@@ -20,6 +26,7 @@ DropShadowPanel|❌|Superseded by our own Attached Shadows in the Extensions and
 Expander|❌|Superseded by Microsoft.UI.Xaml.Controls.Expander in WinUI.
 Eyedropper|⚠️|
 GridSplitter|✅|Ported to [GridSplitter](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/sizers/gridsplitter) in 8.0.
+HamburgerMenu|❌|Superseded by NavigationView in WinUI.
 HeaderedContentControl|✅|Ported to [HeaderedContentControl](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/headeredcontrols/headeredcontentcontrol) in 8.0.
 HeaderedItemsControl|✅|Ported to [HeaderedItemsControl](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/headeredcontrols/headereditemscontrol) in 8.0.
 HeaderedTextBlock|❌|Superseded by HeaderedContentControl.
@@ -31,18 +38,24 @@ InfiniteCanvas|⚠️|
 LayoutTransformControl|✅|Ported to [LayoutTransformControl](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/layouttransformcontrol/) in 8.0.
 Loading|⚠️|
 MarkdownTextBlock|♻️<br/>🧪|Since the parser of markdown was our own implementation and it was hard for us to maintain, we decided to discontinue the support of this control from 7.x. One of the community members has implemented a new MarkdownTextBlock that utilizes Markdig parser in Labs.
+Menu|❌|Superseded by Menu bar in WinUI.
 ListDetailsView|⚠️|
 MetadataControl|✅|Ported to [MetadataControl](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/metadatacontrol/) in 8.0.
 OrbitView|⚠️|
+PullToRefreshListView|❌|Superseded by RefreshContainer in WinUI.
 RadialGauge|✅|Ported to [RadialGauge](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/radialgauge/) in 8.0. in 8.0.
+RadialProgressBar|❌|Superseded by ProgressBar in WinUI.
 RangeSelector|✅|Ported to [RangeSelector](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/rangeselector/) in 8.0.
 RemoteDevicePicker|⚠️|
 RichSuggestBox|✅|Ported to [RichSuggestBox](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/richsuggestbox/) in 8.0.
 RotatorTile|⚠️|
+ScrollHeader|❌|Superseded by FadeHeaderBehavior, QuickReturnHeaderBehavior, or StickyHeaderBehavior.
+SlidableListItem|❌|Superseded by SwipeControl in WinUI.
 StaggeredLayout|✅|Ported to StaggeredLayout in 8.0.
 StaggeredPanel|✅|Ported to StaggeredPanel in 8.0.
 SwitchPresenter|♻️|Superseded by a new implementation, namely SwitchPresenter v2.
 TabbedCommandBar|✅|Ported to [TabbedCommandBar](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/tabbedcommandbar/) in 8.1.
+TabView|❌|Superseded by TabView in WinUI.
 TextToolbar|⚠️|
 TileControl|⚠️|
 TokenizingTextBox|✅|Ported to [TokenizingTextBox](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/tokenizingtextbox/) in 8.0.
