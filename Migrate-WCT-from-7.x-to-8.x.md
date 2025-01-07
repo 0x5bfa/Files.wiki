@@ -14,7 +14,7 @@ CameraPreview|✅|Ported to [CameraPreview](https://learn.microsoft.com/en-us/do
 Carousel|⚠️|
 ColorPicker|✅|Ported to [ColorPicker](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/colorpicker/) in 8.1.
 ConstrainedBox|⚠️|
-DataGrid|❌|Since the loc of this control reached approximately 30k, we're working on a lightweight control,DataTable, in WCT Labs.
+DataGrid|❌, 🧪|Since the loc of this control reached approximately 30k, we're working on a lightweight control, DataTable, in WCT Labs.
 DockPanel|✅|
 DropShadowPanel|❌|Superseded by our own Attached Shadows in the Extensions and Media package.
 Expander|❌|Superseded by Microsoft.UI.Xaml.Controls.Expander in WinUI.
@@ -30,7 +30,7 @@ InAppNotification|❌|Superseded by the StackedNotificationsBehavior in our Beha
 InfiniteCanvas|⚠️|
 LayoutTransformControl|✅|Ported to [LayoutTransformControl](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/layouttransformcontrol/) in 8.0.
 Loading|⚠️|
-MarkdownTextBlock|♻️|Since the parser of markdown was our own implementation and it was hard for us to maintain, we decided to discontinue the support of this control from 7.x. One of the community members has implemented a new MarkdownTextBlock that utilizes Markdig parser in Labs.
+MarkdownTextBlock|♻️, 🧪|Since the parser of markdown was our own implementation and it was hard for us to maintain, we decided to discontinue the support of this control from 7.x. One of the community members has implemented a new MarkdownTextBlock that utilizes Markdig parser in Labs.
 ListDetailsView|⚠️|
 MetadataControl|✅|Ported to [MetadataControl](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/metadatacontrol/) in 8.0.
 OrbitView|⚠️|
