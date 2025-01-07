@@ -50,7 +50,7 @@ Menu|❌|Superseded by Menu bar in WinUI.
 ListDetailsView|⚠️|
 MetadataControl|✅|Ported to [MetadataControl](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/metadatacontrol/) in 8.0.
 OrbitView|⚠️|
-PropertySizer
+PropertySizer|⚡️|Newly introduced to 8.0.
 PullToRefreshListView|❌|Superseded by RefreshContainer in WinUI.
 RadialGauge|✅|Ported to [RadialGauge](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/radialgauge/) in 8.0. in 8.0.
 RadialProgressBar|❌|Superseded by ProgressBar in WinUI.
