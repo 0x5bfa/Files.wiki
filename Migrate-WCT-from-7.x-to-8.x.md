@@ -8,7 +8,7 @@ Bla bla bla.
 
 Name|Status|Remarks
 ---|:-:|---
-Activity|✅|
+Lottie API|✅|Ported to Lottie in 8.0.
 
 ### Controls
 
@@ -19,7 +19,7 @@ BladeView|⚠️|For more info, visit [the tracking ticket](https://github.com/C
 CameraPreview|✅|Ported to [CameraPreview](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/camerapreview/) in 8.0.
 Carousel|⚠️|
 ColorPicker|✅|Ported to [ColorPicker](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/colorpicker/) in 8.1.
-ConstrainedBox|⚠️|
+ConstrainedBox|✅|Ported to [ConstrainedBox](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/constrainedbox) in 8.0.
 DataGrid|❌<br/>🧪|Since the loc of this control reached approximately 30k, we're working on a lightweight control, DataTable, in WCT Labs.
 DockPanel|✅|
 DropShadowPanel|❌|Superseded by our own Attached Shadows in the Extensions and Media package.
