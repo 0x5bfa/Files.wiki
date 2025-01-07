@@ -90,7 +90,8 @@ DoubleToVisibilityConverter|✅|
 EmptyCollectionToObjectConverter|✅|
 EmptyObjectToObjectConverter|✅|
 EmptyStringToObjectConverte|✅|
-FileSizeToFriendlyStringConverte|✅|
+FileSizeToFriendlyStringConverter|✅|
+FormatStringConverter|❌|
 ResourceNameToResourceStringConverter|✅|
 StringFormatConverter|✅|
 StringVisibilityConverter|✅|
