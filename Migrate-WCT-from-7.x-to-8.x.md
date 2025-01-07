@@ -25,7 +25,7 @@ Lottie API|✅|Ported to [the new Lottie package](https://www.nuget.org/packages
 
 Name|Status|Remarks
 ---|:-:|---
-AdaptiveGridView|❌|Superseded by [UniformGridLayout](https://learn.microsoft.com/en-us/windows/apps/design/controls/items-repeater#uniformgridlayout) for ItemsRepeater in WinUI.
+AdaptiveGridView|❌|Superseded by [UniformGridLayout](https://learn.microsoft.com/en-us/windows/apps/design/controls/items-repeater#uniformgridlayout) for [ItemsRepeater](https://learn.microsoft.com/en-us/windows/apps/design/controls/items-repeater) in WinUI.
 BladeView|⚠️|For more info, visit [the tracking ticket](https://github.com/CommunityToolkit/Windows/issues/89).
 CameraPreview|✅|Ported to [CameraPreview](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/camerapreview/) in 8.0.
 Carousel|⚠️|
@@ -33,12 +33,12 @@ ColorPicker|✅|Ported to [ColorPicker](https://learn.microsoft.com/en-us/dotnet
 ConstrainedBox|✅|Ported to [ConstrainedBox](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/constrainedbox) in 8.0.
 ContentSizer|⚡️|Newly introduced to 8.0.
 DataGrid|❌|Since the loc of this control reached approximately 30k, we're working on a lightweight control, DataTable, in WCT Labs.
-DockPanel|✅|
-DropShadowPanel|❌|Superseded by our own Attached Shadows in the Extensions and Media package.
-Expander|❌|Superseded by Microsoft.UI.Xaml.Controls.Expander in WinUI.
+DockPanel|✅|Ported to [DockPanel](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/dockpanel) in 8.0.
+DropShadowPanel|❌|Superseded by AttachedCardShadow or AttachedDropShadow.
+Expander|❌|Superseded by [Expander](https://learn.microsoft.com/en-us/windows/apps/design/controls/expander) in WinUI.
 Eyedropper|⚠️|
 GridSplitter|♻️|Ported to [GridSplitter](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/sizers/gridsplitter) in 8.0.
-HamburgerMenu|❌|Superseded by NavigationView in WinUI.
+HamburgerMenu|❌|Superseded by [NavigationView](https://learn.microsoft.com/en-us/windows/apps/design/controls/navigationview) in WinUI.
 HeaderedContentControl|✅|Ported to [HeaderedContentControl](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/headeredcontrols/headeredcontentcontrol) in 8.0.
 HeaderedItemsControl|✅|Ported to [HeaderedItemsControl](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/headeredcontrols/headereditemscontrol) in 8.0.
 HeaderedTextBlock|❌|Superseded by HeaderedContentControl.
@@ -66,18 +66,18 @@ ScrollHeader|❌|Superseded by FadeHeaderBehavior, QuickReturnHeaderBehavior, or
 Segmented|⚡️|Newly introduced to 8.0.
 SettingsCard|⚡️|Newly introduced to 8.0.
 SettingsExpander|⚡️|Newly introduced to 8.0.
-SlidableListItem|❌|Superseded by SwipeControl in WinUI.
-StaggeredLayout|✅|Ported to StaggeredLayout in 8.0.
-StaggeredPanel|✅|Ported to StaggeredPanel in 8.0.
-SwitchPresenter|♻️|Superseded by a new implementation, namely SwitchPresenter v2.
+SlidableListItem|❌|Superseded by [SwipeControl](https://learn.microsoft.com/en-us/windows/apps/design/controls/swipe) in WinUI.
+StaggeredLayout|✅|Ported to [StaggeredLayout](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/staggeredlayout) in 8.0.
+StaggeredPanel|✅|Ported to [StaggeredPanel](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/staggeredpanel) in 8.0.
+SwitchPresenter|♻️|Superseded by a new implementation, namely [SwitchPresenter](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/switchpresenter) v2.
 TabbedCommandBar|✅|Ported to [TabbedCommandBar](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/tabbedcommandbar/) in 8.1.
-TabView|❌|Superseded by TabView in WinUI.
+TabView|❌|Superseded by [TabView](https://learn.microsoft.com/en-us/windows/apps/design/controls/tab-view) in WinUI.
 TextToolbar|⚠️|
 TileControl|⚠️|
 TokenizingTextBox|✅|Ported to [TokenizingTextBox](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/tokenizingtextbox/) in 8.0.
-UniformGrid|✅|Ported to UniformGrid in 8.0.
-WrapLayout|✅|Ported to WrapLayout in 8.0.
-WrapPanel|✅|Ported to WrapPanel in 8.0.
+UniformGrid|✅|Ported to [UniformGrid](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/uniformgrid) in 8.0.
+WrapLayout|✅|Ported to [WrapLayout](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/wraplayout) in 8.0.
+WrapPanel|✅|Ported to [WrapPanel](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/wrappanel) in 8.0.
 
 ## Converters
 
