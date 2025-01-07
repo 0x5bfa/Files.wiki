@@ -4,6 +4,13 @@ Bla bla bla.
 
 ## Compatibility
 
+❌: Discontinued
+✅: Already ported
+🧪: Experimenting
+⚡️: Newly introduced
+♻️: Internal implementation has been changed
+⚠️: Not yet ported
+
 ### Animations
 
 Name|Status|Remarks
@@ -68,9 +75,25 @@ UniformGrid|✅|Ported to UniformGrid in 8.0.
 WrapLayout|✅|Ported to WrapLayout in 8.0.
 WrapPanel|✅|Ported to WrapPanel in 8.0.
 
-❌: Discontinued
-✅: Already ported
-🧪: Experimenting
-⚡️: Newly added
-♻️: Internal implementation was changed
-⚠️: Not yet ported
+## Converters
+
+Name|Status|Remarks
+---|:-:|---
+BoolNegationConverter|✅|
+BoolToObjectConverter|✅|
+BoolToVisibilityConverter|✅|
+CollectionVisibilityConverter|✅|
+ColorToDisplayNameConverter|✅|
+ConverterTools|✅|
+DoubleToObjectConverter|✅|
+DoubleToVisibilityConverter|✅|
+EmptyCollectionToObjectConverter|✅|
+EmptyObjectToObjectConverter|✅|
+EmptyStringToObjectConverte|✅|
+FileSizeToFriendlyStringConverte|✅|
+ResourceNameToResourceStringConverter|✅|
+StringFormatConverter|✅|
+StringVisibilityConverter|✅|
+TaskResultConverter|✅|
+TypeToObjectConverter|✅|
+VisibilityToBoolConverte|✅|
