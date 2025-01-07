@@ -18,7 +18,7 @@ Name|Status|Remarks
 AnimationBuilder|✅|
 AnimationSet|✅|
 ImplicitAnimationSet|✅|
-Lottie API|✅|Ported to Lottie in 8.0.
+Lottie API|✅|Ported to [the new Lottie package](https://www.nuget.org/packages/CommunityToolkit.WinUI.Lottie) in 8.0.
 ...||
 
 ### Controls
