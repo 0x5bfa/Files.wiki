@@ -50,7 +50,7 @@ InfiniteCanvas|⚠️|
 LayoutTransformControl|✅|Ported to [LayoutTransformControl](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/layouttransformcontrol/) in 8.0.
 Loading|⚠️|
 MarkdownTextBlock|♻️|Since the parser of markdown was our own implementation and it was hard for us to maintain, we decided to discontinue the support of this control from 7.x. One of the community members has implemented a new MarkdownTextBlock that utilizes Markdig parser in Labs.
-Menu|❌|Superseded by Menu bar in WinUI.
+Menu|❌|Superseded by [MenuBar](https://learn.microsoft.com/en-us/windows/apps/design/controls/menus) in WinUI.
 ListDetailsView|⚠️|
 MetadataControl|✅|Ported to [MetadataControl](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/metadatacontrol/) in 8.0.
 OrbitView|⚠️|
