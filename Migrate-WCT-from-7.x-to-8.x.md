@@ -25,7 +25,7 @@ DockPanel|✅|
 DropShadowPanel|❌|Superseded by our own Attached Shadows in the Extensions and Media package.
 Expander|❌|Superseded by Microsoft.UI.Xaml.Controls.Expander in WinUI.
 Eyedropper|⚠️|
-GridSplitter|✅|Ported to [GridSplitter](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/sizers/gridsplitter) in 8.0.
+GridSplitter|♻️|Ported to [GridSplitter](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/sizers/gridsplitter) in 8.0.
 HamburgerMenu|❌|Superseded by NavigationView in WinUI.
 HeaderedContentControl|✅|Ported to [HeaderedContentControl](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/headeredcontrols/headeredcontentcontrol) in 8.0.
 HeaderedItemsControl|✅|Ported to [HeaderedItemsControl](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/headeredcontrols/headereditemscontrol) in 8.0.
