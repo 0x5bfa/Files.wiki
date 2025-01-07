@@ -20,6 +20,7 @@ CameraPreview|✅|Ported to [CameraPreview](https://learn.microsoft.com/en-us/do
 Carousel|⚠️|
 ColorPicker|✅|Ported to [ColorPicker](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/colorpicker/) in 8.1.
 ConstrainedBox|✅|Ported to [ConstrainedBox](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/primitives/constrainedbox) in 8.0.
+ContentSizer|⚡️|Newly introduced to 8.0.
 DataGrid|❌<br/>🧪|Since the loc of this control reached approximately 30k, we're working on a lightweight control, DataTable, in WCT Labs.
 DockPanel|✅|
 DropShadowPanel|❌|Superseded by our own Attached Shadows in the Extensions and Media package.
@@ -42,6 +43,7 @@ Menu|❌|Superseded by Menu bar in WinUI.
 ListDetailsView|⚠️|
 MetadataControl|✅|Ported to [MetadataControl](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/metadatacontrol/) in 8.0.
 OrbitView|⚠️|
+PropertySizer
 PullToRefreshListView|❌|Superseded by RefreshContainer in WinUI.
 RadialGauge|✅|Ported to [RadialGauge](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/radialgauge/) in 8.0. in 8.0.
 RadialProgressBar|❌|Superseded by ProgressBar in WinUI.
@@ -50,6 +52,9 @@ RemoteDevicePicker|⚠️|
 RichSuggestBox|✅|Ported to [RichSuggestBox](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/windows/richsuggestbox/) in 8.0.
 RotatorTile|⚠️|
 ScrollHeader|❌|Superseded by FadeHeaderBehavior, QuickReturnHeaderBehavior, or StickyHeaderBehavior.
+Segmented|⚡️|Newly introduced to 8.0.
+SettingsCard|⚡️|Newly introduced to 8.0.
+SettingsExpander|⚡️|Newly introduced to 8.0.
 SlidableListItem|❌|Superseded by SwipeControl in WinUI.
 StaggeredLayout|✅|Ported to StaggeredLayout in 8.0.
 StaggeredPanel|✅|Ported to StaggeredPanel in 8.0.
