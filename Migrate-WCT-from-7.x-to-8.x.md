@@ -15,7 +15,11 @@ Bla bla bla.
 
 Name|Status|Remarks
 ---|:-:|---
+AnimationBuilder|✅|
+AnimationSet|✅|
+ImplicitAnimationSet|✅|
 Lottie API|✅|Ported to Lottie in 8.0.
+...||
 
 ### Controls
 
