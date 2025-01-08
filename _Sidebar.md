@@ -29,18 +29,19 @@
     - CompatibilityProperties
     - CustomizationProperties
 - Files Toolkit API
-  - API
-    - [PreviewHandlerManager](https://github.com/0x5bfa/Files/wiki/PreviewHandlerManager)
-    - [FileDialog](https://github.com/0x5bfa/Files/wiki/FileDialog)
-    - [JumpListManager](https://github.com/0x5bfa/Files/wiki/JumpListManager)
-    - [StorageSecurityManager](https://github.com/0x5bfa/Files/wiki/StorageSecurityManager)
   - Storage API
     - [WindowsStorable](https://github.com/0x5bfa/Files/wiki/WindowsStorable)
+      - WindowsStorableBulkOperation
+      - WindowsStorableHelper
+    - [ArchiveStorable](https://github.com/0x5bfa/Files/wiki/ArchiveStorable) (zip, 7zip, gz, etc)
+      - ArchiveHelper
     - [HomeStorable](https://github.com/0x5bfa/Files/wiki/HomeStorable)
-    - [ArchiveStorable](https://github.com/0x5bfa/Files/wiki/ArchiveStorable)
     - [FtpStorable](https://github.com/0x5bfa/Files/wiki/FtpStorable)
+      - FtpHelper
     - [SftpStorable](https://github.com/0x5bfa/Files/wiki/SftpStorable)
+      - SftpHelpsr
     - [WebDAVStorable](https://github.com/0x5bfa/Files/wiki/WebDAVStorable)
+      - WebDAVHelper
 - Infrastructure
   - [Storage manager](https://github.com/0x5bfa/Files/wiki/Storage-Manager)
   - [Command manager](https://github.com/0x5bfa/Files/wiki/Command-Manager)
