@@ -1,7 +1,7 @@
 ## Trigger the context menu
 
 
-![](https://i.sstatic.net/r7Z0N.png)
+![Image](https://i.sstatic.net/r7Z0N.png)
 
 1. Register your app with `RegisterDragDrop`.
 2. In the `IDropTarget.Drop` method:
@@ -22,3 +22,6 @@ void InvokeDragAndDropRMenu(IDropTarget* pDropTarget, IDataObject* pData, DWORD 
     hr = pFolderDropTarget.Get()->Drop(pFolderDropTarget, pData, PInvoke.MK_RBUTTON, point, pdwEffect);
 }
 ```
+
+## Enumerate the context menu items
+
