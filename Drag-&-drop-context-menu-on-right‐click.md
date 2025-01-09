@@ -13,30 +13,12 @@
 ```c#
 void InvokeDragAndDropRMenu(IDropTarget* pDropTarget, IDataObject* pData, DWORD dwKeys, POINTL point, DWORD* pdwEffect)
 {
-    IShellFolder* pShellFolder = null;
-    IDropTarget* pFolderDropTarget = null;
-    POINTL pt = default
+    ComPtr<IShellFolder> pShellFolder = default;
+    ComPtr<IDropTarget> pFolderDropTarget = default;
 
-    hr = GetShellFolder(hWnd, dragDropPath, pShellFolder.GetAddressOf());
-
-    hr = pShellFolder.Get()->CreateViewObject(
-        pShellFolder,
-        hWnd,
-        &IID_IDropTarget,
-        pFolderDropTarget.GetAddressOf());
-
-    hr = pFolderDropTarget.Get()->DragEnter(
-        pFolderDropTarget,
-        pData,
-        PInvoke.MK_RBUTTON,
-        pt,
-        pdwEffect);
-
-    hr = pFolderDropTarget.Get()->Drop(
-        pFolderDropTarget,
-        pData,
-        PInvoke.MK_RBUTTON,
-        pt,
-        pdwEffect);
+    hr = GetShellFolder(pszPath, pShellFolder.GetAddressOf());
+    hr = pShellFolder.Get()->CreateViewObject(pShellFolder, &IID_IDropTarget, pFolderDropTarget.GetAddressOf());
+    hr = pFolderDropTarget.Get()->DragEnter(pFolderDropTarget, pData, PInvoke.MK_RBUTTON, point, pdwEffect);
+    hr = pFolderDropTarget.Get()->Drop(pFolderDropTarget, pData, PInvoke.MK_RBUTTON, point, pdwEffect);
 }
 ```
