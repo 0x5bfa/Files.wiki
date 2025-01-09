@@ -23,7 +23,9 @@ void InvokeDragAndDropRMenu(IDropTarget* pDropTarget, IDataObject* pData, DWORD 
 }
 ```
 
-## Enumerate the context menu items
+## Mechanism
+
+
 
 ## References
 
