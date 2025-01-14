@@ -1,4 +1,6 @@
-## Instantiation
+## Using AQS, NQS or SQL
+
+### Instantiation
 
 ```c#
 HRESULT hr = default;
@@ -10,3 +12,7 @@ hr = pSearchManager.CoCreateInstance<SearchManager>(/* CLSCTX.CLSCTX_LOCAL_SERVE
 hr = pSearchManager.Get()->GetCatalog(L"SystemIndex", pSearchCatalogManager.GetAddressOf());
 hr = pSearchCatalogManager.Get()->GetQueryHelper(pSearchQueryHelper.GetAddressOf());
 ```
+
+## Using `ms-search` protocol
+
+### 
