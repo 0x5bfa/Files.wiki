@@ -8,9 +8,9 @@ This is the steps your application has to do to query:
 3. Execute query through `OLE DB`
 
 > [!NOTE]
-> `ISearchDesktop` has been deprecated since Windows XP. The successor is `ISearchQueryHelper`.
+> `ISearchDesktop` of WDS 2.x has been deprecated since Windows XP. The successor is `ISearchQueryHelper`.
 
-## Instantiate ISearchQueryHelper
+## 1. Instantiate ISearchQueryHelper
 
 ```c#
 HRESULT hr = default;
