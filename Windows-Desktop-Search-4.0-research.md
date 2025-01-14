@@ -1,4 +1,4 @@
-## The goal
+# The goal
 
 Here, we're going to query storage objects with various query syntaxes in C# but more native-like, like how File Explorer executes file search.
 
@@ -10,7 +10,7 @@ This is the steps your application has to do to query:
 > [!NOTE]
 > `ISearchDesktop` has been deprecated since Windows XP. The successor is `ISearchQueryHelper`.
 
-### Instantiate ISearchQueryHelper
+## Instantiate ISearchQueryHelper
 
 ```c#
 HRESULT hr = default;
