@@ -33,7 +33,6 @@ pSearchQueryHelper.Get()->GenerateSQLFromUserQuery(...);
 ### 3. Connect to `OLE DB`
 
 ```c#
-// Use official C# package instead of the raw COM interfaces.
 using System.Data.OleDb;
 
 using var connection = new OleDbConnection(connectionString);
