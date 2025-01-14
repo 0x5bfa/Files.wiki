@@ -33,5 +33,17 @@ pSearchQueryHelper.Get()->GenerateSQLFromUserQuery(...);
 ### 3. Connect to `OLE DB`
 
 ```c#
+// Use official C# package instead of the raw COM interfaces.
+using System.Data.OleDb;
 
+using var connection = new OleDbConnection(connectionString);
+connection.Open();
+
+using car command = new OleDbCommand(sqlString, connection);
+
+while (WDSResults.Read())
+{
+    // col 0 is our path in display format
+    Console.WriteLine("{0}", WDSResults.GetString(0));
+}
 ```
