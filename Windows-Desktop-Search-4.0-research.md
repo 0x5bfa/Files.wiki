@@ -1,3 +1,7 @@
+## The goal
+
+Here, we're going to query storage objects with various query syntaxes in C# but more native-like, like how File Explorer executes file search.
+
 ## Using AQS, NQS or SQL
 
 ### Instantiation
