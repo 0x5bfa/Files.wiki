@@ -38,11 +38,12 @@ using System.Data.OleDb;
 using var connection = new OleDbConnection(connectionString);
 connection.Open();
 
-using car command = new OleDbCommand(sqlString, connection);
+using var command = new OleDbCommand(sqlString, connection);
+using var results = command.ExecuteReader();
 
-while (WDSResults.Read())
+while (results.Read())
 {
-    // col 0 is our path in display format
+    // Column 0 is path in display format
     Console.WriteLine("{0}", WDSResults.GetString(0));
 }
 ```
