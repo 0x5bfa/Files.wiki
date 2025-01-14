@@ -2,9 +2,15 @@
 
 Here, we're going to query storage objects with various query syntaxes in C# but more native-like, like how File Explorer executes file search.
 
-## Using AQS, NQS or SQL
+This is the steps your application has to do to query:
+1. Instantiate `ISearchQueryHelper` to get connection string
+2. Convert AQS to SQL if necessary
+3. Execute query through `OLE DB`
 
-### Instantiation
+> [!NOTE]
+> `ISearchDesktop` has been deprecated since Windows XP. The successor is `ISearchQueryHelper`.
+
+### Instantiate ISearchQueryHelper
 
 ```c#
 HRESULT hr = default;
