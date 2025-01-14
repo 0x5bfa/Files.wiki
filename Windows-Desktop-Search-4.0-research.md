@@ -4,7 +4,9 @@
 HRESULT hr = default;
 ComPtr<ISearchManager> pSearchManager = default;
 ComPtr<ISearchCatalogManager> pSearchCatalogManager = default;
+ComPtr<ISearchQueryHelper> pSearchQueryHelper = default;
 
 hr = pSearchManager.CoCreateInstance<SearchManager>(/* CLSCTX.CLSCTX_LOCAL_SERVER */);
-hr = pSearchManager->GetCatalog(L"SystemIndex", pSearchCatalogManager.GetAddressOf());
+hr = pSearchManager.Get()->GetCatalog(L"SystemIndex", pSearchCatalogManager.GetAddressOf());
+hr = pSearchCatalogManager.Get()->GetQueryHelper(pSearchQueryHelper.GetAddressOf());
 ```
