@@ -1,16 +1,17 @@
-# The goal
+## The goal
 
 Here, we're going to query storage objects with various query syntaxes in C# but more native-like, like how File Explorer executes file search.
 
 This is the steps your application has to do to query:
 1. Instantiate `ISearchQueryHelper` to get connection string
 2. Convert AQS to SQL if necessary
-3. Execute query through `OLE DB`
+3. Connect to `OLE DB`
+4. Execute query through `OLE DB`
 
 > [!NOTE]
 > `ISearchDesktop` of WDS 2.x has been deprecated since Windows XP. The successor is `ISearchQueryHelper`.
 
-## 1. Instantiate ISearchQueryHelper
+### 1. Instantiate ISearchQueryHelper
 
 ```c#
 HRESULT hr = default;
@@ -23,6 +24,14 @@ hr = pSearchManager.Get()->GetCatalog(L"SystemIndex", pSearchCatalogManager.GetA
 hr = pSearchCatalogManager.Get()->GetQueryHelper(pSearchQueryHelper.GetAddressOf());
 ```
 
-## Using `ms-search` protocol
+### 2. Convert AQS to SQL
 
-### 
+```c#
+pSearchQueryHelper.Get()->GenerateSQLFromUserQuery(...);
+```
+
+### 3. Connect to `OLE DB`
+
+```c#
+
+```
