@@ -6,7 +6,7 @@ Interface|Accessibility|Remarks
 ---|---|---
 `IDesktopSearch`|Windows XP onwards (WDS 2.x)|Deprecated.
 `ISearchQueryHelper` + OLE DB|Windows XP onwards (WDS 3.x)|Deprecated.
-`ISearchQueryHelper` + ADO (ActiveX Data Objects)|Windows XP onwards (WDS 3.x)|Legacy.
+`ISearchQueryHelper` + ADO (ActiveX Data Objects)|Windows XP onwards (WDS 3.x)|Deprecated.
 `ISearchFolderItemFactory`|Windows 7 onwards (Shell API)|Preferred.
 
 We're going to query storage objects with various query syntaxes in C# but more native-like using `ISearchFolderItemFactory`, like how File Explorer executes file search.
