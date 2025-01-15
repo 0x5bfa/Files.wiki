@@ -1,6 +1,6 @@
 ## Overview
 
-There're 4 ways to execute querying storage objects:
+There're 5 ways to execute querying storage objects:
 
 Interface|Accessibility|Remarks
 ---|---|---
@@ -8,6 +8,7 @@ Interface|Accessibility|Remarks
 `ISearchQueryHelper` + OLE DB|Windows XP onwards (WDS 3.x)|Deprecated.
 `ISearchQueryHelper` + ADO (ActiveX Data Objects)|Windows XP onwards (WDS 3.x)|Deprecated.
 `ISearchFolderItemFactory`|Windows 7 onwards (Shell API)|Preferred.
+`Windows.Storage.Search`|Windows 10 (Build 10240) onwards (WinRT API)|Preferred.
 
 We're going to query storage objects with various query syntaxes in C# but more native-like using `ISearchFolderItemFactory`, like how File Explorer executes file search.
 
