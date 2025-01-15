@@ -41,9 +41,18 @@ pSearchFolderItemFactory.Get()->SetCondition(pCondition.Get());
 
 ```c#
 ComPtr<IShellItem> pSearchResultsFolder = default;
+ComPtr<IEnumIDList> pEnumIDList = default;
+ComPtr<ITEMIDLIST> pSearchResultsChildPidl = default;
+ComPtr<IShellItem> pSearchResultaChildItem = default;
 
 pSearchFolderItemFactory.Get()->GetShellItem(IID_IID.IShellItem, pSearchResultsFolder.GetAddressOf());
 
+pSearchResultsFolder.Get()->EnumObjects(null, 0, pEnumIDList.GetAddressOf());
 
+while (pEnumIDList.Next(1, pSearchResultsChild.GetAddressOf(), null))
+{
+    // Enumerate children
+    PInvoke.SHCreateItemWithParent(null, pSearchResultsFolder, IID.IID_IShellItem, pSearchResultaChildItem.GetAddressOf());
+}
 ```
 
