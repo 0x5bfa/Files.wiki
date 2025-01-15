@@ -14,12 +14,24 @@ We're going to query storage objects with various query syntaxes in C# but more 
 ## Initialization
 
 ```c#
-ComPtr<IShellItemArray> pSearchScope = ...; // Already represents a valid folder, `FOLDERID_DocumentsLibrary`, for example.
+ComPtr<IShellItemArray> pSearchScope = ...; // Represents `FOLDERID_DocumentsLibrary`, for example.
 
 ComPtr<ISearchFolderItemFactory> pSearchFolderItemFactory = default;
 pSearchFolderItemFactory.CoCreateInstance(CLSCTX.CLSCTX_INPROC_SERVER);
 
 pSearchFolderItemFactory.Get()->SetScope(pSearchScope.Get());
 pSearchFolderItemFactory.Get()->SetDisplayName("Search Results");
-
 ```
+
+## Get ICondition from AQS or NQS string
+
+```c#
+ComPtr<IQueryParserManager> pQueryParserManager = default;
+ComPtr<IQueryParser> pQueryParser = default;
+ComPtr<ICondition> pCondition = default;
+
+pQueryParserManager.CoCreateInstance(CLSCTX.CLSCTX_INPROC_SERVER);
+pQueryParserManager.Get()->CreateLoadedParser("SystemIndex", LOCALE_USER_DEFAULT, IID.IID_IQueryParser, pQueryParser.GetAddressOf());
+pQueryParser.Get()->Parse(L"name:example AND size:>100", null, pCondition.GetAddressOf());
+```
+
