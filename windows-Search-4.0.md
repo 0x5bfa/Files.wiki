@@ -23,7 +23,7 @@ pSearchFolderItemFactory.Get()->SetScope(pSearchScope.Get());
 pSearchFolderItemFactory.Get()->SetDisplayName("Search Results");
 ```
 
-## Get ICondition from AQS or NQS string
+## Set query object from AQS or NQS string
 
 ```c#
 ComPtr<IQueryParserManager> pQueryParserManager = default;
@@ -33,5 +33,17 @@ ComPtr<ICondition> pCondition = default;
 pQueryParserManager.CoCreateInstance(CLSCTX.CLSCTX_INPROC_SERVER);
 pQueryParserManager.Get()->CreateLoadedParser("SystemIndex", LOCALE_USER_DEFAULT, IID.IID_IQueryParser, pQueryParser.GetAddressOf());
 pQueryParser.Get()->Parse(L"name:example AND size:>100", null, pCondition.GetAddressOf());
+
+pSearchFolderItemFactory.Get()->SetCondition(pCondition.Get());
+```
+
+## Enumerate results
+
+```c#
+ComPtr<IShellItem> pSearchResultsFolder = default;
+
+pSearchFolderItemFactory.Get()->GetShellItem(IID_IID.IShellItem, pSearchResultsFolder.GetAddressOf());
+
+
 ```
 
