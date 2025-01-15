@@ -45,7 +45,7 @@ ComPtr<IEnumIDList> pEnumIDList = default;
 ComPtr<ITEMIDLIST> pSearchResultsChildPidl = default;
 ComPtr<IShellItem> pSearchResultaChildItem = default;
 
-pSearchFolderItemFactory.Get()->GetShellItem(IID_IID.IShellItem, pSearchResultsFolder.GetAddressOf());
+pSearchFolderItemFactory.Get()->GetShellItem(IID.IID_IShellItem, pSearchResultsFolder.GetAddressOf());
 
 pSearchResultsFolder.Get()->EnumObjects(null, 0, pEnumIDList.GetAddressOf());
 
