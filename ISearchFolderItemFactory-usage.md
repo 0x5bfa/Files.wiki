@@ -65,20 +65,20 @@ while (pEnumIDList.Next(1, pSearchResultsChild.GetAddressOf(), null))
 
 Definition|Symbol|Description
 ---|---|---
-COP_EQUAL||The value of the property and the value of the constant must be equal.
-COP_NOTEQUAL||The value of the property and the value of the constant must not be equal.
-COP_LESSTHAN||The value of the property must be less than the value of the constant.
-COP_GREATERTHAN||The value of the property must be greater than the value of the constant.
-COP_LESSTHANOREQUAL||The value of the property must be less than or equal to the value of the constant.
-COP_GREATERTHANOREQUAL||The value of the property must be greater than or equal to the value of the constant.
-COP_VALUE_STARTSWITH||The value of the property must begin with the value of the constant.
-COP_VALUE_ENDSWITH||The value of the property must end with the value of the constant.
-COP_VALUE_CONTAINS||The value of the property must contain the value of the constant.
-COP_VALUE_NOTCONTAINS||The value of the property must not contain the value of the constant.
-COP_DOSWILDCARDS||The value of the property must match the value of the constant, where '?' matches any single character and '*' matches any sequence of characters.
-COP_WORD_EQUAL||The value of the property must contain a word that is the value of the constant.
-COP_WORD_STARTSWITH||The value of the property must contain a word that begins with the value of the constant.
-COP_APPLICATION_SPECIFIC||The application is free to interpret this in any suitable way.
+COP_EQUAL|`=`|The value of the property and the value of the constant must be equal.
+COP_NOTEQUAL|`≠`, `-`, `<>`, `NOT`, `- -`|The value of the property and the value of the constant must not be equal.
+COP_LESSTHAN|`<`|The value of the property must be less than the value of the constant.
+COP_GREATERTHAN|`>`|The value of the property must be greater than the value of the constant.
+COP_LESSTHANOREQUAL|`<=`|The value of the property must be less than or equal to the value of the constant.
+COP_GREATERTHANOREQUAL|`>=`|The value of the property must be greater than or equal to the value of the constant.
+COP_VALUE_STARTSWITH|`~<`|The value of the property must begin with the value of the constant.
+COP_VALUE_ENDSWITH|`~>`|The value of the property must end with the value of the constant.
+COP_VALUE_CONTAINS|`~=`, `~~`|The value of the property must contain the value of the constant.
+COP_VALUE_NOTCONTAINS|`~!`|The value of the property must not contain the value of the constant.
+COP_DOSWILDCARDS|`~`|The value of the property must match the value of the constant, where '?' matches any single character and '*' matches any sequence of characters.
+COP_WORD_EQUAL|`$=`, `$$`|The value of the property must contain a word that is the value of the constant.
+COP_WORD_STARTSWITH|`$<`|The value of the property must contain a word that begins with the value of the constant.
+COP_APPLICATION_SPECIFIC|N/A|The application is free to interpret this in any suitable way.
 
 
 ### Value types
