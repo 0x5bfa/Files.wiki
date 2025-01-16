@@ -63,6 +63,10 @@ while (pEnumIDList.Next(1, pSearchResultsChild.GetAddressOf(), null))
 
 ### Operators
 
+Definition|Symbol|Description
+---|---|---
+COP_EQUAL||
+
 ### Value types
 
 ### Scopes
