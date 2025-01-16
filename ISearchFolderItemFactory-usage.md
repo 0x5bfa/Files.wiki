@@ -85,13 +85,13 @@ COP_APPLICATION_SPECIFIC|N/A|The application is free to interpret this in any su
 Name|Example|Description
 ---|---|---
 string|`auto`, `"auto"`
-integer||
-floating point number||
-boolean||
-empty square brackets||
-absolute date||
-relative date||
-span||
+integer|`5678`|
+floating point number|`5678.1234`|
+boolean|`System.StructuredQueryType.Boolean#True`|
+empty square brackets|`[]`|
+absolute date|`1/26/2010`, `10/15/2002 19:00`|
+relative date|`System.StructuredQueryType.DateTime#Today`|
+span|`5kb..10kb`|
 
 
 ### Scopes
