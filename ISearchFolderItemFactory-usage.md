@@ -57,3 +57,12 @@ while (pEnumIDList.Next(1, pSearchResultsChild.GetAddressOf(), null))
 }
 ```
 
+## AQS
+
+### Parameters
+
+### Operators
+
+### Value types
+
+### Scopes
