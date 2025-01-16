@@ -80,7 +80,18 @@ COP_WORD_EQUAL|`$=`, `$$`|The value of the property must contain a word that is 
 COP_WORD_STARTSWITH|`$<`|The value of the property must contain a word that begins with the value of the constant.
 COP_APPLICATION_SPECIFIC|N/A|The application is free to interpret this in any suitable way.
 
-
 ### Value types
+
+Name|Example|Description
+---|---|---
+string|`auto`, `"auto"`
+integer||
+floating point number||
+boolean||
+empty square brackets||
+absolute date||
+relative date||
+span||
+
 
 ### Scopes
