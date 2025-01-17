@@ -51,10 +51,7 @@ public sealed partial class AppSettings
 ## Architecture
 
 ```c#
-[GeneratedAppSettingsProperty(
-    DefaultValue = true,
-    DoNotNotify = false,
-    DependsOn = [ nameof(...), ... ])]
+[GeneratedAppSettingsProperty(DefaultValue = true, DoNotNotify = false)]
 public partial bool SaveLastOpenedSessions { get; set; }
 
 // Generated code:
