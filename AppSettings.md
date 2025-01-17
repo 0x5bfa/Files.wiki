@@ -30,20 +30,20 @@ if (AppSettings.SaveLastOpenedSessions)
 // AppSettings.Layout.cs
 public sealed partial class AppSettings
 {
-    [GeneratedAppSettings(DefaultValue = false)]
+    [GeneratedAppSettingsProperty(DefaultValue = false)]
     public partial bool SyncFolderPreferencesAcrossDirectories { get; set; }
 
-    [GeneratedAppSettings(DefaultValue = FolderLayoutModes.Adaptive)]
+    [GeneratedAppSettingsProperty(DefaultValue = FolderLayoutModes.Adaptive)]
     public partial FolderLayoutModes DefaultLayoutMode { get; set; }
 }
 
 // AppSettings.Appearance.cs
 public sealed partial class AppSettings
 {
-    [GeneratedAppSettings(DefaultValue = Math.Min(Math.Max(Get(255d), Constants.UI.MinimumSidebarWidth), 500d))]
+    [GeneratedAppSettingsProperty(DefaultValue = Math.Min(Math.Max(Get(255d), Constants.UI.MinimumSidebarWidth), 500d))]
     public partial double SidebarWidth { get; set; }
 
-    [GeneratedAppSettings(DefaultValue = true)]
+    [GeneratedAppSettingsProperty(DefaultValue = true)]
     public partial bool IsSidebarOpen { get; set; }
 }
 ```
@@ -52,7 +52,7 @@ public sealed partial class AppSettings
 
 ```c#
 [AttributeUsage(AttributeTargets.Property, AllowMultiple = false, Inherited = false)]
-public sealed class GeneratedDependencyPropertyAttribute : Attribute {}
+public sealed class GeneratedAppSettingsPropertyAttribute : Attribute {}
 ```
 
 ```c#
