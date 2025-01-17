@@ -1,4 +1,8 @@
-## Cresting a new command
+## Overview
+
+## Usage
+
+### Cresting a new command
 
 ```c#
 [RichCommand]
@@ -24,7 +28,7 @@ namespace global::Files.App.Data
 }
 ```
 
-## Copy/Move action (example 1)
+### Copy/Move action (example 1)
 
 ```c#
 var folderView = App.GetCurrentTab().GetCurrentPane().FolderView;
@@ -46,4 +50,12 @@ selectedItems.ParallelForEachAsync(async item =>
         item.SetCutMode(true);
     }
 });
+```
+
+## Source generator
+
+### RichCommandAttribute
+
+```c#
+
 ```
