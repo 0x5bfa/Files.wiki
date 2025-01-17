@@ -14,7 +14,7 @@ public sealed partial AppSettings {}
 
 ```c#
 // Sets up the watcher to the json file and gets a handle of it with shareable access, etc.
-AppSettings.Initialize();
+AppSettings.Initialize("The full path to the json");
 ```
 
 ### Get or set a setting
