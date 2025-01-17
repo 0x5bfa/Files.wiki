@@ -34,7 +34,7 @@ public sealed partial AppSettings
     public partial bool SyncFolderPreferencesAcrossDirectories { get; set; }
 
     [GeneratedAppSettings(DefaultValue = FolderLayoutModes.Adaptive)]
-    public partial FolderLayoutModes DefaultLayoutMode
+    public partial FolderLayoutModes DefaultLayoutMode { get; set; }
 }
 ```
 
