@@ -1,52 +1,40 @@
-- Controls
-  - [FolderBrowser](https://github.com/0x5bfa/Files/wiki/FolderBrowser)
-  - [FolderView](https://github.com/0x5bfa/Files/wiki/FolderView)
-    - [DetailsFolderView](https://github.com/0x5bfa/Files/wiki/DetailsFolderView)
-    - [GridFolderView](https://github.com/0x5bfa/Files/wiki/GridFolderView)
-    - [ListFolderView](https://github.com/0x5bfa/Files/wiki/ListFolderView)
-    - [TilesFolderView](https://github.com/0x5bfa/Files/wiki/TilesFolderView)
-    - [ContentFolderView](https://github.com/0x5bfa/Files/wiki/ContentFolderView)
-    - [ColumnsFolderView](https://github.com/0x5bfa/Files/wiki/ColumnsFolderView)
-    - [TreeFolderView](https://github.com/0x5bfa/Files/wiki/TreeFolderView)
-    - [GalleryFolderView](https://github.com/0x5bfa/Files/wiki/GalleryFolderView)
-    - [HomeFolderView](https://github.com/0x5bfa/Files/wiki/HomeFolderView)
-  - [RectanglurSelectionVisual](https://github.com/0x5bfa/Files/wiki/RectanglurSelectionVisual)
-  - [DataGrid](https://github.com/0x5bfa/Files/wiki/DataGrid)
-  - [SidebarView](https://github.com/0x5bfa/Files/wiki/SidebarView)
-  - [Omnibar](https://github.com/0x5bfa/Files/wiki/Omnibar)
-  - [Toolbar](https://github.com/0x5bfa/Files/wiki/Toolbar)
-  - [FilePreviewPresenter](https://github.com/0x5bfa/Files/wiki/FilePreviewPresenter)
-  - [ColorTags](https://github.com/0x5bfa/Files/wiki/ColorTags)
-  - [RichTokens](https://github.com/0x5bfa/Files/wiki/RichTokens)
-  - [TerminalView](https://github.com/0x5bfa/Files/wiki/TerminalView)
-  - WhatsNewView
-  - Properties pages
-    - GeneralProperties
-    - DriveProperties
-    - LibraryProperties
-    - SecurityProperties
-    - DetailsProperties
-    - CompatibilityProperties
-    - CustomizationProperties
-- Files Toolkit API
-  - Storage API
-    - [WindowsStorable](https://github.com/0x5bfa/Files/wiki/WindowsStorable)
-      - WindowsStorableBulkOperation
-      - WindowsStorableHelper
-    - [ArchiveStorable](https://github.com/0x5bfa/Files/wiki/ArchiveStorable) (zip, 7zip, gz, etc)
-      - ArchiveHelper
-    - [HomeStorable](https://github.com/0x5bfa/Files/wiki/HomeStorable)
-    - [FtpStorable](https://github.com/0x5bfa/Files/wiki/FtpStorable)
-      - FtpHelper
-    - [SftpStorable](https://github.com/0x5bfa/Files/wiki/SftpStorable)
-      - SftpHelpsr
-    - [WebDAVStorable](https://github.com/0x5bfa/Files/wiki/WebDAVStorable)
-      - WebDAVHelper
-- Infrastructure
-  - [Storage manager](https://github.com/0x5bfa/Files/wiki/Storage-Manager)
-  - [Command manager](https://github.com/0x5bfa/Files/wiki/Command-Manager)
-  - [Tab manager](https://github.com/0x5bfa/Files/wiki/Tab-Manager)
-  - [Dialog manager](https://github.com/0x5bfa/Files/wiki/Dialog-Manager)
-  - Multi-windowing
-  - [App settings](https://github.com/0x5bfa/Files/wiki/App-Settings)
-  - [Operation server](https://github.com/0x5bfa/Files/wiki/Operation-Server)
+<details>
+<summary>Controls</summary>
+<ul>
+  <li>FolderBrowser</li>
+  <li>DetailsFolderView</li>
+  <li>GridFolderView</li>
+  <li>ListFolderView</li>
+  <li>TilesFolderView</li>
+  <li>ContentFolderView</li>
+  <li>ColumnsFolderView</li>
+  <li>TreeFolderView</li>
+  <li>GalleryFolderView</li>
+  <li>HomeFolderView</li>
+  <li>RectanglurSelectionVisual</li>
+  <li>DataGrid</li>
+  <li>SidebarView</li>
+  <li>Omnibar</li>
+  <li>Toolbar</li>
+  <li>FilePreviewPresenter</li>
+  <li>ColorTags</li>
+  <li>RichTokens</li>
+  <li>TerminalView</li>
+</ul>
+</details>
+<details>
+<summary>API/Infrastructure</summary>
+<ul>
+  <li>WindowsStorable</li>
+  <li>ArchiveStorable</li>
+  <li>HomeStorable</li>
+  <li>FtpStorable</li>
+  <li>SftpStorable</li>
+  <li>WebDAVStorable</li>
+  <li>CommandManager</li>
+  <li>MultitaskingManager</li>
+  <li>DialogManager</li>
+  <li>AppSettings</li>
+  <li>OperationServer</li>
+</ul>
+</details>
