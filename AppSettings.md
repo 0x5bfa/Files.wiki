@@ -1,6 +1,7 @@
 ## Overview
 
-Current settings manager is configured as multiple services that share the same json context object. We rather should have a static class that can be initialized whenever we want.
+Current settings manager is separated into multiple services that share the same json context object is configured in DI container.
+We rather should have a static class that can be initialized whenever we want and get/set settings values from/to a centralized static manager 
 
 ## Definition
 
