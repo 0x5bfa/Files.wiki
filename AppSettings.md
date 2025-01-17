@@ -20,8 +20,8 @@ AppSettings.Initialize();
 ### Get or set a setting
 
 ```c#
-// If not initialized, this would throws an InvalidOperationException or a custom exception if necessary.
-AppSettings.SaveLastOpenedSessions;
+if (AppSettings.SaveLastOpenedSessions)
+    AppSettings.SaveLastOpenedSessions = false;
 ```
 
 ### Create a setting
