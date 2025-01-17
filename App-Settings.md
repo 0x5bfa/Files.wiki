@@ -8,15 +8,20 @@ Current settings manager is configured as multiple services that share the same 
 public sealed partial AppSettings {}
 ```
 
-## Initialization
+## Usage
+
+### Initialization
 
 ```c#
+// Sets up the watcher to the json file and gets a handle of it with shareable access, etc.
 AppSettings.Initialize();
+```
 
-public bool Initialize()
-{
-    // Set up the watcher to the json file, get a handle of it with shareable access.
-}
+### Get a setting
+
+```c#
+// If not initialized, this would throws an InvalidOperationException or a custom exception if necessary.
+AppSettings.SaveLastOpenedSessions;
 ```
 
 ## Architecture
