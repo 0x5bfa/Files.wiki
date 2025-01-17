@@ -57,5 +57,11 @@ selectedItems.ParallelForEachAsync(async item =>
 ### RichCommandAttribute
 
 ```c#
+[AttributeUsage(AttributeTargets.Class, AllowMultiple = false, Inherited = false)]
+public sealed class RichCommandAttribute : Attribute {}
+```
 
+```c#
+// CommandManager.g.cs
+...
 ```
