@@ -23,7 +23,7 @@
 </ul>
 </details>
 <details>
-<summary>API/Infrastructure</summary>
+<summary>API</summary>
 <ul>
   <li>WindowsStorable</li>
   <li>ArchiveStorable</li>
@@ -31,6 +31,10 @@
   <li>FtpStorable</li>
   <li>SftpStorable</li>
   <li>WebDAVStorable</li>
+</ul>
+</details>
+<summary>Infrastructure</summary>
+<ul>
   <li>CommandManager</li>
   <li>MultitaskingManager</li>
   <li>DialogManager</li>
