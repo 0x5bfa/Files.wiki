@@ -38,3 +38,5 @@
   <li>OperationServer</li>
 </ul>
 </details>
+
+Copyright © 2025 0x5BFA. All rights reserved.
