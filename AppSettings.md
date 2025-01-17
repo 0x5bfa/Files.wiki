@@ -17,11 +17,22 @@ public sealed partial AppSettings {}
 AppSettings.Initialize();
 ```
 
-### Get a setting
+### Get or set a setting
 
 ```c#
 // If not initialized, this would throws an InvalidOperationException or a custom exception if necessary.
 AppSettings.SaveLastOpenedSessions;
+```
+
+### Create a setting
+
+```c#
+// AppSettings.Layout.cs
+public sealed partial AppSettings
+{
+    [GeneratedAppSettings(DefaultValue = false)]
+    public partial bool SyncFolderPreferencesAcrossDirectories { get; set; }
+}
 ```
 
 ## Architecture
