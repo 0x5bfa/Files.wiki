@@ -5,7 +5,7 @@ Current settings manager is configured as multiple services that share the same 
 ## Definition
 
 ```c#
-public sealed partial AppSettings {}
+public sealed partial class AppSettings {}
 ```
 
 ## Usage
@@ -28,13 +28,23 @@ if (AppSettings.SaveLastOpenedSessions)
 
 ```c#
 // AppSettings.Layout.cs
-public sealed partial AppSettings
+public sealed partial class AppSettings
 {
     [GeneratedAppSettings(DefaultValue = false)]
     public partial bool SyncFolderPreferencesAcrossDirectories { get; set; }
 
     [GeneratedAppSettings(DefaultValue = FolderLayoutModes.Adaptive)]
     public partial FolderLayoutModes DefaultLayoutMode { get; set; }
+}
+
+// AppSettings.Appearance.cs
+public sealed partial class AppSettings
+{
+    [GeneratedAppSettings(DefaultValue = Math.Min(Math.Max(Get(255d), Constants.UI.MinimumSidebarWidth), 500d))]
+    public partial double SidebarWidth { get; set; }
+
+    [GeneratedAppSettings(DefaultValue = true)]
+    public partial bool IsSidebarOpen { get; set; }
 }
 ```
 
