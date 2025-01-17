@@ -64,3 +64,11 @@ public partial bool SaveLastOpenedSessions
     set => Set(value);
 }
 ```
+
+## JSON validation
+
+We would use this event when we try to get a setting for the first time after the cold launch and it'd possibly be before the UI is fully initialized; therefore, we have to wait until the all UI elements in MainPage then display an error dialog that tells user that the settings json file has been reset.
+
+```c#
+public event EventHandler<JsonSerializationException> JsonDeserializationFailed;
+```
