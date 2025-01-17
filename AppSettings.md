@@ -48,13 +48,15 @@ public sealed partial class AppSettings
 }
 ```
 
-## Architecture
+## Source generator
 
 ```c#
-[GeneratedAppSettingsProperty(DefaultValue = true, DoNotNotify = false)]
-public partial bool SaveLastOpenedSessions { get; set; }
+[AttributeUsage(AttributeTargets.Property, AllowMultiple = false, Inherited = false)]
+public sealed class GeneratedDependencyPropertyAttribute : Attribute {}
+```
 
-// Generated code:
+```c#
+// AppSettings.General.g.cs
 public partial bool SaveLastOpenedSessions
 {
     get => Get(true);
