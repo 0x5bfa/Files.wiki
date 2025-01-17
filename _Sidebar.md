@@ -33,6 +33,7 @@
   <li>WebDAVStorable</li>
 </ul>
 </details>
+<details>
 <summary>Infrastructure</summary>
 <ul>
   <li>CommandManager</li>
