@@ -59,7 +59,21 @@ while (pEnumIDList.Next(1, pSearchResultsChild.GetAddressOf(), null))
 
 ## AQS
 
+### Leaf types
+
+Name|Syntax|Description
+---|---|---
+CT_AND_CONDITION|`AND`|Indicates that the values of the subterms are combined by "AND".
+CT_OR_CONDITION|`OR`|Indicates that the values of the subterms are combined by "OR".
+CT_NOT_CONDITION|`NOT`|Indicates a "NOT" comparison of subterms.
+CT_LEAF_CONDITION|N/A|Indicates that the node is a comparison between a property and a constant value using a CONDITION_OPERATION.
+
 ### Parameters
+
+> [!CRITICAL]
+> Needs thorough research, how the locale issue can be resolved?
+
+Canonical or mnemonic names of properties on Windows Property System.
 
 ### Operators
 
@@ -92,14 +106,5 @@ empty square brackets|`[]`|
 absolute date|`1/26/2010`, `10/15/2002 19:00`|
 relative date|`System.StructuredQueryType.DateTime#Today`|
 span|`5kb..10kb`|
-
-### Conditions
-
-Name|Syntax|Description
----|---|---
-CT_AND_CONDITION|`AND`|Indicates that the values of the subterms are combined by "AND".
-CT_OR_CONDITION|`OR`|Indicates that the values of the subterms are combined by "OR".
-CT_NOT_CONDITION|`NOT`|Indicates a "NOT" comparison of subterms.
-CT_LEAF_CONDITION|N/A|Indicates that the node is a comparison between a property and a constant value using a CONDITION_OPERATION.
 
 ### Scopes
