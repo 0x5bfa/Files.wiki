@@ -49,11 +49,13 @@ namespace global::Files.App.Data
     internal partial class CommandManager
     {
         public IRichCommand NavigateBack { get; } = new ActionCommand(CommandCodes.NavigateBack, new NavigateBackAction());
+...
     }
 
-    internal partial struct CommandCodes
+    internal enum CommandCodes
     {
-        internal CommandCodes NavigateBack = "NavigateBack";
+        NavigateBack,
+...
     }
 }
 ```
