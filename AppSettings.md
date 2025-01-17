@@ -27,7 +27,10 @@ AppSettings.SaveLastOpenedSessions;
 ## Architecture
 
 ```c#
-[GeneratedAppSettingsProperty(DefaultValue = true, DoNotNotify = false, DependsOn = typeof(...))]
+[GeneratedAppSettingsProperty(
+    DefaultValue = true,
+    DoNotNotify = false,
+    DependsOn = [ nameof(...), ... ])]
 public partial bool SaveLastOpenedSessions { get; set; }
 
 // Generated code:
