@@ -25,7 +25,10 @@ if (CommandManager.NavigateBack.CanExecute)
 
 ```c#
 [RichCommand]
-internal class NavigateBackAction : IAction {}
+internal class NavigateBackAction : IAction
+{
+    public static CommandExecutionContext ExecutableContexts = CommandExecutionContext.Browser;
+}
 ```
 
 ## Source generator
