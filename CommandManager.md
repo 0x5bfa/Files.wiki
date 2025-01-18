@@ -6,6 +6,12 @@
 
 ```c#
 CommandManager.Initialize(CommandExecutionContext.Browser);
+
+CommandManager.Initialize(CommandExecutionContext.Sidebar);
+
+CommandManager.Initialize(CommandExecutionContext.Home); // Temporary
+
+CommandManager.Initialize(CommandExecutionContext.Tabs);
 ```
 
 ### Execute a command
