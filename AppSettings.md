@@ -11,11 +11,14 @@ public sealed partial class AppSettings {}
 
 ## Usage
 
-### Initialization
+### Initialization & Disposal
 
 ```c#
 // Sets up the watcher to the json file and gets a handle of it with shareable access, etc.
 AppSettings.Initialize("The full path to the json");
+
+// Free the watcher and the handle for the json file at the main process termination, etc.
+AppSettings.Dispose();
 ```
 
 ### Get or set a setting
