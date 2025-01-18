@@ -17,8 +17,17 @@ CommandManager.Initialize(CommandExecutionContext.Tabs);
 ### Execute a command
 
 ```c#
-if (CommandManager.NavigateBack.CanExecute)
+// Sync
+if (CommandManager.NavigateBack.CanExecute())
     CommandManager.NavigateBack.Execute();
+
+// Asynchronous
+if (async CommandManager.NavigateBack.CanExecuteAsync())
+    async CommandManager.NavigateBack.ExecuteAsync();
+
+// Sync with parameter
+if (CommandManager.NavigateBack.CanExecute(parameter))
+    CommandManager.NavigateBack.Execute(parameter);
 ```
 
 ### Cresting a new command
