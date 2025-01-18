@@ -2,13 +2,13 @@
 
 ## Usage
 
-## Initialization
+### Initialization
 
 ```c#
 CommandManager.Initialize(CommandExecutionContext.Browser);
 ```
 
-## Execute a command
+### Execute a command
 
 ```c#
 if (CommandManager.NavigateBack.CanExecute)
