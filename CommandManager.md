@@ -2,6 +2,19 @@
 
 ## Usage
 
+## Initialization
+
+```c#
+CommandManager.Initialize(CommandExecutionContext.Browser);
+```
+
+## Execute a command
+
+```c#
+if (CommandManager.NavigateBack.CanExecute)
+    CommandManager.NavigateBack.Execute();
+```
+
 ### Cresting a new command
 
 ```c#
