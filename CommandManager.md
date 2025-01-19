@@ -34,10 +34,23 @@ if (CommandManager.NavigateBack.CanExecute(parameter))
 
 ```c#
 [RichCommand]
-internal class NavigateBackAction : IAction
+internal class DeleteAction : IAction
 {
     // Only can executes with the Browser context
-    public static CommandExecutionContext ExecutableContexts = CommandExecutionContext.Browser;
+    public static CommandExecutionContexts ExecutableContexts = CommandExecutionContexts.Browser;
+
+    public string Title => "";
+
+    public string Description => "";
+
+    public HotKey DefaultHotKey => new(...);
+
+    public Task<bool> CanExecuteAsync()
+    {
+        // Verify the executability
+
+        return Task.FromResult(...);
+    }
 
     public Task ExecuteAsync(CommandExecutionContexts context, object? parameter)
     {
@@ -64,8 +77,24 @@ namespace global::Files.App.Data
 {
     internal partial class CommandManager
     {
+        private readonly FrozenDictionary<CommandCodes, IRichCommand> commands;
+        private readonly FrozenDictionary<CommandCodes, IRichCommand> modifiableCommands;
+
         public IRichCommand NavigateBack { get; } = new ActionCommand(CommandCodes.NavigateBack, new NavigateBackAction());
 ...
+
+        public bool Initialize(CommandExecutionContexts context)
+        {
+..
+
+            commands =
+            [
+            [CommandCodes.NavigateBack] = new NavigateBackAction(),
+...
+            ];
+
+...
+        }
     }
 
     internal enum CommandCodes
@@ -75,3 +104,12 @@ namespace global::Files.App.Data
     }
 }
 ```
+
+## Modifiable command
+
+```c#
+public void AppendModifiableCommands()
+{
+    modifiableCommands = [ ... ];
+}
+```c#
