@@ -5,13 +5,13 @@
 ### Initialization
 
 ```c#
-CommandManager.Initialize(CommandExecutionContext.Browser);
+CommandManager.Initialize(CommandExecutionContexts.Browser);
 
-CommandManager.Initialize(CommandExecutionContext.Sidebar);
+CommandManager.Initialize(CommandExecutionContexts.Sidebar);
 
-CommandManager.Initialize(CommandExecutionContext.Home); // Temporary
+CommandManager.Initialize(CommandExecutionContexts.Home); // Temporary
 
-CommandManager.Initialize(CommandExecutionContext.Tabs);
+CommandManager.Initialize(CommandExecutionContexts.Tabs);
 ```
 
 ### Execute a command
@@ -21,7 +21,7 @@ CommandManager.Initialize(CommandExecutionContext.Tabs);
 if (CommandManager.NavigateBack.CanExecute())
     CommandManager.NavigateBack.Execute();
 
-// Asynchronous
+// Async
 if (async CommandManager.NavigateBack.CanExecuteAsync())
     async CommandManager.NavigateBack.ExecuteAsync();
 
@@ -36,7 +36,16 @@ if (CommandManager.NavigateBack.CanExecute(parameter))
 [RichCommand]
 internal class NavigateBackAction : IAction
 {
+    // Only can executes with the Browser context
     public static CommandExecutionContext ExecutableContexts = CommandExecutionContext.Browser;
+
+    public Task ExecuteAsync(CommandExecutionContexts context, object? parameter)
+    {
+        if (!ExecutableContexts.HasFlag(context)
+            return throw new InvalidOperarionException($"This command cannot be executed with the given context: {context}");
+
+        // Execute...
+    }
 }
 ```
 
