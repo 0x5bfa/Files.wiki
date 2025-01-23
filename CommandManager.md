@@ -5,13 +5,47 @@
 ### Initialization
 
 ```c#
+// FolderBrowser would initialize 
 CommandManager.Initialize(CommandExecutionContexts.Browser);
 
+// MainPageViewModel would initialize
 CommandManager.Initialize(CommandExecutionContexts.Sidebar);
 
-CommandManager.Initialize(CommandExecutionContexts.Home); // Temporary
+// [TEMPORARY] HomePageViewModel would initialize, ultimately, this would not be needed
+CommandManager.Initialize(CommandExecutionContexts.Home);
 
+// MainPageViewModel would initialize
 CommandManager.Initialize(CommandExecutionContexts.Tabs);
+```
+
+### Using a manager
+
+Here's an example for Browser contextual command manager.
+
+```c#
+// Possibly in MainPageViewModel
+public CurrentFolderBrowser
+{
+    get => field;
+    set => SetProperty(ref _CurrentFolderBrowser, value);
+}
+```
+
+```xml
+<controls:Omnibar>
+    <controls:Omnibar.Header>
+        <!--  Back button, for example  -->
+        <Button
+            Command="{x:Bind ViewModel.CurrentFolderBrowser.CommandManager.NavigateBack, Mode=OneWay}" />
+    </controls:Omnibar.Header>
+</controls:Omnibar>
+
+
+// Omnibar would use this through DP.
+
+
+MainPageViewModel.CurrentFolderBrowser.CommandManager
+
 ```
 
 ### Execute a command
