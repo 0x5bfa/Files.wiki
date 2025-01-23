@@ -71,6 +71,14 @@ public sealed partial class AppSettings
 }
 ```
 
+### Import or export the JSON file
+
+```c#
+AppSettings.Import(new WindowsStorable(...));
+
+AppSettings.Export(new WindowsStorable(...));
+```
+
 ## Source generator
 
 ```c#
