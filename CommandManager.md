@@ -49,6 +49,14 @@ Some user controls would want to get the whole command manager as below:
 <uc:DetailsPane
     FolderViewCommandManager="..."
     ... />
+
+<uc:Toolbar
+    FolderViewCommandManager="..."
+    ... />
+
+<uc:StatusBar
+    FolderViewCommandManager="..."
+    ... />
 ```
 
 ### Execute a command
