@@ -11,14 +11,33 @@ public sealed partial class AppSettings {}
 
 ## Usage
 
-### Initialization & Disposal
+### Initialize
 
 ```c#
-// Sets up the watcher to the json file and gets a handle of it with shareable access, etc.
-AppSettings.Initialize(Path.Combine(ApplicationData.Current.LocalFolder.Path, "debug.log"));
+// AppLifecycleHelper.InitializeAsync()
+AppSettings.InitializeAsync(new WindowsStorable("The path of the json file."));
+```
 
-// Free the watcher and the handle for the json file at the main process termination, etc.
-AppSettings.Dispose();
+```c#
+public bool InitializeAsync(IFile settingsFile)
+{
+    // 1. Deserialize and validate the json
+
+    // 2. Set up the file watcher for the json file
+
+    return true;
+}
+```
+
+### Uninitialize
+
+```c#
+// AppLifecycleHelper.UninitializeAsync()
+AppSettings.UninitializeAsync(); // Calls DisposeAsync
+```
+
+```c#
+
 ```
 
 ### Get or set a setting
