@@ -67,10 +67,6 @@ Some user controls would want to get the whole command manager as below:
 if (CommandManager.NavigateBack.CanExecute())
     CommandManager.NavigateBack.Execute();
 
-// Async
-if (async CommandManager.NavigateBack.CanExecuteAsync())
-    async CommandManager.NavigateBack.ExecuteAsync();
-
 // Sync with parameter
 if (CommandManager.NavigateBack.CanExecute(parameter))
     CommandManager.NavigateBack.Execute(parameter);
@@ -131,11 +127,11 @@ namespace global::Files.App.Data
 
         public bool Initialize(CommandExecutionContexts context)
         {
-..
+...
 
             commands =
             [
-            [CommandCodes.NavigateBack] = new NavigateBackAction(),
+                [CommandCodes.NavigateBack] = new NavigateBackAction(),
 ...
             ];
 
@@ -158,4 +154,4 @@ public void AppendModifiableCommands()
 {
     modifiableCommands = [ ... ];
 }
-```c#
+```
