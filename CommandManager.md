@@ -31,21 +31,24 @@ public CurrentFolderBrowser
 }
 ```
 
+Using this for Omnibar, for example
 ```xml
 <controls:Omnibar>
     <controls:Omnibar.Header>
         <!--  Back button, for example  -->
         <Button
-            Command="{x:Bind ViewModel.CurrentFolderBrowser.CommandManager.NavigateBack, Mode=OneWay}" />
+            Command="{x:Bind ViewModel.CurrentFolderBrowser.CommandManager.NavigateBack, Mode=OneWay}"
+            ... />
     </controls:Omnibar.Header>
 </controls:Omnibar>
+```
 
+Some user controls would want to get the whole command manager as below:
 
-// Omnibar would use this through DP.
-
-
-MainPageViewModel.CurrentFolderBrowser.CommandManager
-
+```xml
+<uc:DetailsPane
+    FolderViewCommandManager="..."
+    ... />
 ```
 
 ### Execute a command
