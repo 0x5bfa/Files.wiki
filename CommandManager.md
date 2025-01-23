@@ -31,7 +31,8 @@ public CurrentFolderBrowser
 }
 ```
 
-Using this for Omnibar, for example
+Using this for Omnibar, for example. But there's a fairly possibility that we'd wrap this into a user control for the sake of the simplicity of the MainPage XAML code.
+
 ```xml
 <controls:Omnibar>
     <controls:Omnibar.Header>
