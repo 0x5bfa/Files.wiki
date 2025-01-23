@@ -2,4 +2,4 @@
 
 - Tab change/add/close management
 - Pane management and arrangement
-- Retaining current folder browser based of current focused tab and pane
+- Retaining current folder browser based on current focused tab and pane
