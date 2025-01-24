@@ -2,7 +2,7 @@
 
 ## Usage
 
-### Initialization
+### Initializing an instance
 
 ```c#
 // FolderBrowser would initialize 
@@ -18,7 +18,7 @@ CommandManager.Initialize(CommandExecutionContexts.Home);
 CommandManager.Initialize(CommandExecutionContexts.Tabs);
 ```
 
-### Using a manager
+### Using manager
 
 Here's an example for Browser contextual command manager.
 
@@ -60,7 +60,7 @@ Some user controls would want to get the whole command manager (as in CurrentFol
     ... />
 ```
 
-### Execute a command
+### Executing command
 
 ```c#
 // Sync
@@ -72,7 +72,7 @@ if (CommandManager.NavigateBack.CanExecute(parameter))
     CommandManager.NavigateBack.Execute(parameter);
 ```
 
-### Cresting a new command
+### Creating command
 
 ```c#
 [RichCommand]
