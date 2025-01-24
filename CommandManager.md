@@ -24,7 +24,7 @@ Here's an example for Browser contextual command manager.
 
 ```c#
 // Possibly in MainPageViewModel
-public FolderView CurrentFolderBrowser
+public FolderBrowser CurrentFolderBrowser
 {
     get => field;
     set => SetProperty(ref _CurrentFolderBrowser, value);
@@ -44,7 +44,7 @@ Using this for Omnibar, for example. But there's a fairly possibility that we'd 
 </controls:Omnibar>
 ```
 
-Some user controls would want to get the whole command manager (as in CurrentFolderView.CommandManager) as below:
+Some user controls would want to get the whole command manager (as in CurrentFolderBrowser.CommandManager) as below:
 
 ```xml
 <uc:DetailsPane
