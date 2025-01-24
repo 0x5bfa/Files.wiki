@@ -48,15 +48,15 @@ Some user controls would want to get the whole command manager (as in CurrentFol
 
 ```xml
 <uc:DetailsPane
-    FolderBrowser="{x:Bind ViewModel.CurrentFolderBrowser.CommandManager.NavigateBack, Mode=OneWay}"
+    FolderBrowser="{x:Bind ViewModel.CurrentFolderBrowser, Mode=OneWay}"
     ... />
 
 <uc:Toolbar
-    FolderBrowser="{x:Bind ViewModel.CurrentFolderBrowser.CommandManager.NavigateBack, Mode=OneWay}"
+    FolderBrowser="{x:Bind ViewModel.CurrentFolderBrowser, Mode=OneWay}"
     ... />
 
 <uc:StatusBar
-    FolderBrowser="{x:Bind ViewModel.CurrentFolderBrowser.CommandManager.NavigateBack, Mode=OneWay}"
+    FolderBrowser="{x:Bind ViewModel.CurrentFolderBrowser, Mode=OneWay}"
     ... />
 ```
 
