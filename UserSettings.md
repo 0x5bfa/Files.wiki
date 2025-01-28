@@ -29,7 +29,10 @@ public static partial class UserSettings : IDisposable
         }
         else
         {
-            
+            if (base.SetValue(key, defaultValue))
+                _cache.TryAdd(key, defaultValue);
+
+            return defaultValue;
         }
     }
 
