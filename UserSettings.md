@@ -27,6 +27,10 @@ public static partial class UserSettings : IDisposable
                 ? jsonElement.Deserialize<TValue>();
                 : (TValue?)obj;
         }
+        else
+        {
+            
+        }
     }
 
     private virtual bool Set<TValue>(TValue? value, [CallerMemberName] string propertyName = "") {}
