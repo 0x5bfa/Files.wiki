@@ -21,7 +21,7 @@ public static partial class UserSettings : IDisposable
     {
         if (String.IsNullOrWhiteSpace(propertyName)) return defaultValue;
 
-        _cache ??= GetDeserialized();
+        _cache ??= GetJsonDeserialized();
 
         if (_cache.TryGetValue(key, out var cachedValue))
         {
@@ -46,7 +46,7 @@ public static partial class UserSettings : IDisposable
 
         if (_settingsCache.TryAdd(key, value))
         {
-            return SaveSettings(_cache);
+            return SaveJsonDeserialized(_cache);
         }
         else
         {
@@ -58,11 +58,21 @@ public static partial class UserSettings : IDisposable
                 return false;
 
             _cache[key] = value;
-            return SaveSettings(_cache);
+            return SaveJsonDeserialized(_cache);
         }
     }
 
-    private bool Save(IDictionary<string, object?> data)
+    private IDictionary<string, object?> GetJsonDeserialized()
+    {
+        string jsonString = string.Empty;
+
+        if (jsonFile is IReadableStorable readable)
+            jsonString = readable.Read();
+
+        JsonSerializer.Deserialize<ConcurrentDictionary<string, object?>?>(jsonString) ? [];
+    }
+
+    private bool SaveJsonDeserialized(IDictionary<string, object?> data)
     {
         var jsonString = JsonSerializer.Serialize(obj, new() { WriteIndented = true });
 
