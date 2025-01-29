@@ -7,11 +7,25 @@ namespace Files.App.Helpers;
 
 public static partial class UserSettings : IDisposable
 {
+    // Fields
+
     private IDictionary<string, object?>? _cache;
 
-    private IFile? jsonFile;
+    private IFile? _jsonFile;
 
-    public async Task<bool> InitializeAsync() {}
+    // Events
+
+    public event JsonSerializeFailed;
+
+    // Methods
+
+    public async Task<bool> InitializeAsync()
+    {
+        _jsonFile = new WindowsFile("...");
+
+        if (_jsonFile is MutableStorable mutableFile)
+            mutableFile.FileUpdated += ...;
+    }
 
     public async Task<bool> ImportJsonAsync() {}
 
