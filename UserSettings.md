@@ -1,11 +1,15 @@
 ## UserSettings.Base.cs
 
 ```c#
+using System.Text.Json;
+
 namespace Files.App.Helpers;
 
 public static partial class UserSettings : IDisposable
 {
     private IDictionary<string, object?>? _cache;
+
+    private IFile? jsonFile;
 
     public async Task<bool> InitializeAsync() {}
 
@@ -56,6 +60,13 @@ public static partial class UserSettings : IDisposable
             _cache[key] = value;
             return SaveSettings(_cache);
         }
+    }
+
+    private bool Save(IDictionary<string, object?> data)
+    {
+        var jsonString = JsonSerializer.Serialize(obj, new() { WriteIndented = true });
+
+        return jsonFile is IWritableStorable writable ? writable.Write(jsonString) : false;
     }
 
     public async Task DisposeAsync() {}
