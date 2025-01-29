@@ -7,8 +7,6 @@ public static partial class UserSettings : IDisposable
 {
     private IDictionary<string, object?>? _cache;
 
-    private UserSettings() {}
-
     public async Task<bool> InitializeAsync() {}
 
     public async Task<bool> ImportJsonAsync() {}
@@ -36,7 +34,25 @@ public static partial class UserSettings : IDisposable
         }
     }
 
-    private virtual bool Set<TValue>(TValue? value, [CallerMemberName] string propertyName = "") {}
+    private bool Set<TValue>(TValue? value, [CallerMemberName] string propertyName = "")
+    {
+        if (String.IsNullOrWhiteSpace(propertyName)) return defaultValue;
+
+        _cache ??= GetDeserialized();
+
+        if (_settingsCache.TryAdd(key, newValue))
+        {
+            return SaveSettings(_settingsCache);
+        }
+        else
+        {
+            bool isDifferent = _settingsCache[key] is IEnumerable newEnumerable && value is IEnumerable oldEnumerable
+                ? !enumerableValue.Cast<object>().SequenceEqual(enumerableNewValue.Cast<object>())
+                : value != (object?)newValue;
+
+            return UpdateValueInCache(_settingsCache[key]);
+        }
+    }
 
     public async Task DisposeAsync() {}
 }
