@@ -46,11 +46,15 @@ public static partial class UserSettings : IDisposable
         }
         else
         {
-            bool isDifferent = _settingsCache[key] is IEnumerable newEnumerable && value is IEnumerable oldEnumerable
+            bool isDifferent = _cache[key] is IEnumerable newEnumerable && value is IEnumerable oldEnumerable
                 ? !enumerableValue.Cast<object>().SequenceEqual(enumerableNewValue.Cast<object>())
                 : value != (object?)newValue;
 
-            return UpdateValueInCache(_settingsCache[key]);
+            if (!isDifferent)
+                return false;
+
+            _cache[key] = value;
+            return SaveSettings(_settingsCache);
         }
     }
 
