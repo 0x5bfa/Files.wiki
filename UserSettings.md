@@ -34,27 +34,27 @@ public static partial class UserSettings : IDisposable
         }
     }
 
-    private bool Set<TValue>(TValue? value, [CallerMemberName] string propertyName = "")
+    private bool Set<TValue>(TValue? value, [CallerMemberName] string key = "")
     {
-        if (String.IsNullOrWhiteSpace(propertyName)) return defaultValue;
+        if (String.IsNullOrWhiteSpace(key)) return false;
 
         _cache ??= GetDeserialized();
 
-        if (_settingsCache.TryAdd(key, newValue))
+        if (_settingsCache.TryAdd(key, value))
         {
-            return SaveSettings(_settingsCache);
+            return SaveSettings(_cache);
         }
         else
         {
-            bool isDifferent = _cache[key] is IEnumerable newEnumerable && value is IEnumerable oldEnumerable
-                ? !enumerableValue.Cast<object>().SequenceEqual(enumerableNewValue.Cast<object>())
+            bool isDifferent = _cache[key] is IEnumerable oldEnumerable && value is IEnumerable newEnumerable
+                ? !oldEnumerable.Cast<object>().SequenceEqual(newEnumerable.Cast<object>())
                 : value != (object?)newValue;
 
             if (!isDifferent)
                 return false;
 
             _cache[key] = value;
-            return SaveSettings(_settingsCache);
+            return SaveSettings(_cache);
         }
     }
 
