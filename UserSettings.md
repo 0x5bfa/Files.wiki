@@ -45,8 +45,12 @@ public static partial class UserSettings : IDisposable
         }
         else
         {
-            if (base.SetValue(key, defaultValue))
-                _cache.TryAdd(key, defaultValue);
+            _cache = GetJsonDeserialized();
+
+            if (!_cache.TryAdd(key, defaultValue))
+                _cache[key] = defaultValue;
+
+            SaveJsonDeserialized(_cache);
 
             return defaultValue;
         }
@@ -56,7 +60,7 @@ public static partial class UserSettings : IDisposable
     {
         if (String.IsNullOrWhiteSpace(key)) return false;
 
-        _cache ??= GetDeserialized();
+        _cache ??= GetJsonDeserialized();
 
         if (_settingsCache.TryAdd(key, value))
         {
