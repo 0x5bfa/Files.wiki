@@ -1,14 +1,16 @@
 ## Overview
 
 ```c#
-public abstract class BaseJsonSettings : IDisposable, INotifyPropertyChanged
+public abstract class BaseJsonSettings : IDisposable, INotifyPropertyChanged {}
 
 public static partial class AppSettings : BaseJsonSettings {}
 
 public static partial class UserSettings : BaseJsonSettings {}
 ```
 
-## BaseJsonSettings
+## Classes
+
+### BaseJsonSettings
 
 <details>
 <summary>Code sample</summary>
@@ -140,7 +142,7 @@ public abstract class BaseJsonSettings : IDisposable, INotifyPropertyChanged
 
 </details>
 
-## UserSettings.Appearance.cs
+### UserSettings.Appearance.cs
 
 ```c#
 using Files.Core;
