@@ -145,5 +145,8 @@ public static partial class UserSettings
 
     [GeneratedUserSettingsProperty(DefaultValue = true)]
     public partial bool IsSidebarOpen { get; set; }
+
+    [GeneratedUserSettingsProperty(DefaultValue = "Default")]
+    public partial string AppThemeMode { get; set; }
 }
 ```
