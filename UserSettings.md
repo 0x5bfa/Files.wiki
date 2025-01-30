@@ -52,7 +52,8 @@ public static partial class UserSettings : IDisposable, INotifyPropertyChanged
             if (!_cache.TryAdd(key, defaultValue))
                 _cache[key] = defaultValue;
 
-            SaveJsonDeserialized(_cache);
+            if (SaveJsonDeserialized(_cache))
+                OnPropertyChanged(key);
 
             return defaultValue;
         }
@@ -76,8 +77,11 @@ public static partial class UserSettings : IDisposable, INotifyPropertyChanged
             _cache[key] = value;
         }
 
-        if (SaveJsonDeserialized(_cache))
-            OnPropertyChanged(key);
+        if (!SaveJsonDeserialized(_cache))
+            return false;
+
+        OnPropertyChanged(key);
+        return true;
     }
 
     private IDictionary<string, object?> GetJsonDeserialized()
@@ -97,7 +101,7 @@ public static partial class UserSettings : IDisposable, INotifyPropertyChanged
         return jsonFile is IWritableStorable writable ? writable.Write(jsonString) : false;
     }
 
-    protected void OnPropertyChanged([CallerMemberName] string key = "")
+    private void OnPropertyChanged([CallerMemberName] string key = "")
     {
         PropertyChanged?.Invoke(this, new(key));
     }
