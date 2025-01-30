@@ -21,7 +21,7 @@ public static partial class UserSettings : IDisposable, INotifyPropertyChanged
 
     // Methods
 
-    public async Task<bool> InitializeAsync()
+    public bool Initialize()
     {
         _jsonFile = new WindowsFile("...");
 
@@ -29,9 +29,18 @@ public static partial class UserSettings : IDisposable, INotifyPropertyChanged
             mutableFile.FileUpdated += ...;
     }
 
-    public async Task<bool> ImportJsonAsync() {}
+    public bool ImportJson(object? jsonObject)
+    {
+        if (jsonObject is not IDictionary<string, object?> json)
+            return false;
 
-    public async Task<bool> ExportJsonAsync() {}
+        SaveJsonDeserialized(json);
+    }
+
+    public bool ExportJsonAsync(out object? jsonObject)
+    {
+        jsonObject = GetJsonDeserialized();
+    }
 
     private TValue? Get<TValue>(TValue? defaultValue, [CallerMemberName] string key = "")
     {
