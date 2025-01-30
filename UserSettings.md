@@ -34,12 +34,14 @@ public static partial class UserSettings : IDisposable, INotifyPropertyChanged
         if (jsonObject is not IDictionary<string, object?> json)
             return false;
 
-        SaveJsonDeserialized(json);
+        return SaveJsonDeserialized(json);
     }
 
     public bool ExportJsonAsync(out object? jsonObject)
     {
         jsonObject = GetJsonDeserialized();
+
+        return true;
     }
 
     private TValue? Get<TValue>(TValue? defaultValue, [CallerMemberName] string key = "")
