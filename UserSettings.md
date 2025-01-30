@@ -5,7 +5,7 @@ using System.Text.Json;
 
 namespace Files.App.Helpers;
 
-public static partial class UserSettings : IDisposable
+public static partial class UserSettings : IDisposable, INotifyPropertyChanged
 {
     // Fields
 
@@ -16,6 +16,8 @@ public static partial class UserSettings : IDisposable
     // Events
 
     public event JsonSerializeFailed;
+
+    public event PropertyChangedEventHandler? PropertyChanged;
 
     // Methods
 
@@ -62,11 +64,7 @@ public static partial class UserSettings : IDisposable
 
         _cache ??= GetJsonDeserialized();
 
-        if (_settingsCache.TryAdd(key, value))
-        {
-            return SaveJsonDeserialized(_cache);
-        }
-        else
+        if (!_settingsCache.TryAdd(key, value))
         {
             bool isDifferent = _cache[key] is IEnumerable oldEnumerable && value is IEnumerable newEnumerable
                 ? !oldEnumerable.Cast<object>().SequenceEqual(newEnumerable.Cast<object>())
@@ -76,8 +74,10 @@ public static partial class UserSettings : IDisposable
                 return false;
 
             _cache[key] = value;
-            return SaveJsonDeserialized(_cache);
         }
+
+        if (SaveJsonDeserialized(_cache))
+            OnPropertyChanged(key);
     }
 
     private IDictionary<string, object?> GetJsonDeserialized()
@@ -95,6 +95,11 @@ public static partial class UserSettings : IDisposable
         var jsonString = JsonSerializer.Serialize(obj, new() { WriteIndented = true });
 
         return jsonFile is IWritableStorable writable ? writable.Write(jsonString) : false;
+    }
+
+    protected void OnPropertyChanged([CallerMemberName] string key = "")
+    {
+        PropertyChanged?.Invoke(this, new(key));
     }
 
     public async Task DisposeAsync() {}
