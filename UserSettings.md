@@ -136,7 +136,7 @@ public static partial class UserSettings : IDisposable, INotifyPropertyChanged
 ```c#
 using Files.Core;
 
-namespace Files.App.Services.UserSettings;
+namespace Files.App.Data.UserSettings;
 
 public static partial class UserSettings
 {
