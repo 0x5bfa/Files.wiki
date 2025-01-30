@@ -25,7 +25,7 @@ public static partial class UserSettings : IDisposable, INotifyPropertyChanged
     {
         _jsonFile = new WindowsFile("...");
 
-        if (_jsonFile is MutableStorable mutableFile)
+        if (_jsonFile is IMutableStorable mutableFile)
             mutableFile.FileUpdated += ...;
     }
 
