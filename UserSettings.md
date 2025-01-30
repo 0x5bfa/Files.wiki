@@ -140,7 +140,7 @@ namespace Files.App.Data.UserSettings;
 
 public static partial class UserSettings
 {
-    [GeneratedUserSettingsProperty(DefaultValue = Math.Min(Math.Max(Get(255d), Constants.UI.MinimumSidebarWidth), 500d))]
+    [GeneratedUserSettingsProperty(DefaultValue = 255d)]
     public partial double SidebarWidth { get; set; }
 
     [GeneratedUserSettingsProperty(DefaultValue = true)]
