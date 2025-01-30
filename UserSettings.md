@@ -1,4 +1,4 @@
-## UserSettings.Base.cs
+## BaseJsonSettings.cs
 
 <details>
 <summary>Code sample</summary>
@@ -8,7 +8,7 @@ using System.Text.Json;
 
 namespace Files.App.Helpers;
 
-public static partial class UserSettings : IDisposable, INotifyPropertyChanged
+public abstract class BaseJsonSettings : IDisposable, INotifyPropertyChanged
 {
     // Fields
 
