@@ -142,6 +142,23 @@ public abstract class BaseJsonSettings : IDisposable, INotifyPropertyChanged
 
 </details>
 
+### AppSettings.cs
+
+```c#
+using Files.Core;
+
+namespace Files.App.Data.UserSettings;
+
+public static partial class AppSettings : BaseJsonSettings
+{
+    [GeneratedSettingsProperty(DefaultValue = 0)]
+    public partial uint LaunchCount { get; set; }
+
+    [GeneratedSettingsProperty(DefaultValue = -1l)]
+    public partial long ActivePid { get; set; }
+}
+```
+
 ### UserSettings.Appearance.cs
 
 ```c#
