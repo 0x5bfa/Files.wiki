@@ -1,4 +1,14 @@
-## BaseJsonSettings.cs
+## Overview
+
+```c#
+public abstract class BaseJsonSettings : IDisposable, INotifyPropertyChanged
+
+public static partial class AppSettings : BaseJsonSettings {}
+
+public static partial class UserSettings : BaseJsonSettings {}
+```
+
+## BaseJsonSettings
 
 <details>
 <summary>Code sample</summary>
@@ -24,10 +34,9 @@ public abstract class BaseJsonSettings : IDisposable, INotifyPropertyChanged
 
     // Methods
 
-    public bool Initialize()
+    public bool Initialize(IFile jsonFile)
     {
-        _jsonFile = new WindowsFile("...");
-
+        _jsonFile = jsonFile
         if (_jsonFile is IMutableStorable mutableFile)
             mutableFile.FileUpdated += ...;
     }
