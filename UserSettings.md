@@ -138,7 +138,7 @@ using Files.Core;
 
 namespace Files.App.Data.UserSettings;
 
-public static partial class UserSettings
+public static partial class UserSettings : BaseJsonSettings
 {
     [GeneratedUserSettingsProperty(DefaultValue = 255d)]
     public partial double SidebarWidth { get; set; }
