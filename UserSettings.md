@@ -130,3 +130,20 @@ public static partial class UserSettings : IDisposable, INotifyPropertyChanged
 ```
 
 </details>
+
+## UserSettings.Appearance.cs
+
+```c#
+using Files.Core;
+
+namespace Files.App.Services.UserSettings;
+
+public static partial class UserSettings
+{
+    [GeneratedUserSettingsProperties(DefaultValue = Math.Min(Math.Max(Get(255d), Constants.UI.MinimumSidebarWidth), 500d))]
+    public partial double SidebarWidth { get; set; }
+
+    [GeneratedUserSettingsProperties(DefaultValue = true)]
+    public partial bool IsSidebarOpen { get; set; }
+}
+```
