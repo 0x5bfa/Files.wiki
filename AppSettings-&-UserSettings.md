@@ -18,7 +18,7 @@ public static partial class UserSettings : BaseJsonSettings {}
 ```c#
 using System.Text.Json;
 
-namespace Files.App.Helpers;
+namespace Files.App.Data.Settings;
 
 public abstract class BaseJsonSettings : IDisposable, INotifyPropertyChanged
 {
@@ -147,7 +147,7 @@ public abstract class BaseJsonSettings : IDisposable, INotifyPropertyChanged
 ```c#
 using Files.Core;
 
-namespace Files.App.Data.UserSettings;
+namespace Files.App.Data.Settings;
 
 public static partial class AppSettings : BaseJsonSettings
 {
@@ -164,7 +164,7 @@ public static partial class AppSettings : BaseJsonSettings
 ```c#
 using Files.Core;
 
-namespace Files.App.Data.UserSettings;
+namespace Files.App.Data.Settings;
 
 public static partial class UserSettings : BaseJsonSettings
 {
