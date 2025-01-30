@@ -106,6 +106,11 @@ public static partial class UserSettings : IDisposable, INotifyPropertyChanged
         PropertyChanged?.Invoke(this, new(key));
     }
 
-    public async Task DisposeAsync() {}
+    // Disposer
+
+    public async Task DisposeAsync()
+    {
+        _jsonFile.DisposeAsync();
+    }
 }
 ```
