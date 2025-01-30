@@ -151,13 +151,13 @@ namespace Files.App.Data.UserSettings;
 
 public static partial class UserSettings : BaseJsonSettings
 {
-    [GeneratedUserSettingsProperty(DefaultValue = 255d)]
+    [GeneratedSettingsProperty(DefaultValue = 255d)]
     public partial double SidebarWidth { get; set; }
 
-    [GeneratedUserSettingsProperty(DefaultValue = true)]
+    [GeneratedSettingsProperty(DefaultValue = true)]
     public partial bool IsSidebarOpen { get; set; }
 
-    [GeneratedUserSettingsProperty(DefaultValue = "Default")]
+    [GeneratedSettingsProperty(DefaultValue = "Default")]
     public partial string AppThemeMode { get; set; }
 }
 ```
