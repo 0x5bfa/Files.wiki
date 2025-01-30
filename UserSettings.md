@@ -1,5 +1,8 @@
 ## UserSettings.Base.cs
 
+<details>
+<summary>Code sample</summary>
+
 ```c#
 using System.Text.Json;
 
@@ -125,3 +128,5 @@ public static partial class UserSettings : IDisposable, INotifyPropertyChanged
     }
 }
 ```
+
+</details>
