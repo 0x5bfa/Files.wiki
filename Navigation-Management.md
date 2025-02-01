@@ -1,9 +1,16 @@
-## Window
+## Definitions
 
 ```c#
-// Get the current focused window
 [MethodImpl(MethodImplOptions.AggressiveInlining)]
-GetCurrentWindow();
+IWindow GetCurrentWindow();
+```
+```c#
+[MethodImpl(MethodImplOptions.AggressiveInlining)]
+ITab GetCurrentTab();
+```
+```c#
+[MethodImpl(MethodImplOptions.AggressiveInlining)]
+IPane GetCurrentPane();
 ```
 
 ## Tab
