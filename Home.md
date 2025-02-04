@@ -1,6 +1,9 @@
+> [!IMPORTANT]
+> This docs is not yet for public and after all specs mentioned get implemented, this wiki will be published onto our website.
+
 ## Preface
 
-We're explaining how we constructed architecture, so new contributors can easily participate in our community.
+We're explaining how we built current architecture, which enables new contributors to easily participate in our community.
 
 ## Basic architecture
 
