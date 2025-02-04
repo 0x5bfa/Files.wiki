@@ -1,1 +1,1 @@
-This documentation is not open for everyone. Do not copy.
+Copyright © 2025 0x5BFA. All rights reserved. **Do not copy or redistribute modified versions.**
