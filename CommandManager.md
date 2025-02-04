@@ -60,6 +60,9 @@ Some user controls would want to get the whole command manager (as in CurrentFol
     ... />
 ```
 
+![MainPage XAML Structure](https://github.com/user-attachments/assets/9f102ac7-f075-4478-a6d2-f9ae1a2df574)
+
+
 ### Executing command
 
 ```c#
