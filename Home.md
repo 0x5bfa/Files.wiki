@@ -1,5 +1,6 @@
 > [!IMPORTANT]
 > This docs is not yet for public and after all specs mentioned get implemented, this wiki will be published onto our website.
+> **Do not copy or redistribute modified versions.**
 
 ## Preface
 
