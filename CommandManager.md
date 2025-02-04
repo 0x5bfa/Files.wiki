@@ -34,19 +34,19 @@ public FolderBrowser CurrentFolderBrowser
 Using this for Omnibar, for example. But there's a fairly possibility that we'd wrap this into a user control for the sake of the simplicity of the MainPage XAML code.
 
 ```xml
-<controls:Omnibar>
-    <controls:Omnibar.Header>
-        <!--  Back button, for example  -->
-        <Button
-            Command="{x:Bind ViewModel.CurrentFolderBrowser.CommandManager.NavigateBack, Mode=OneWay}"
-            ... />
-    </controls:Omnibar.Header>
-</controls:Omnibar>
+<!--  Back button inside AddressBar, for example  -->
+<Button
+    Command="{x:Bind FolderBrowser.CommandManager.NavigateBack, Mode=OneWay}"
+    ... />
 ```
 
 Some user controls would want to get the whole command manager (as in CurrentFolderBrowser.CommandManager) as below:
 
 ```xml
+<uc:AddressBar
+    FolderBrowser="{x:Bind ViewModel.CurrentFolderBrowser, Mode=OneWay}"
+    ... />
+
 <uc:DetailsPane
     FolderBrowser="{x:Bind ViewModel.CurrentFolderBrowser, Mode=OneWay}"
     ... />
