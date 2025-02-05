@@ -15,3 +15,10 @@ Excluding `Sidebar`, all controls of them below are `UserControl`s to pass arbit
 
 ## Launch flow
 
+We define our own `Program` class in order to handle redirection of activation to an existing process.
+
+*Figure 2. Launch flow*
+```mermaid
+graph LR;
+Program --> App
+```
