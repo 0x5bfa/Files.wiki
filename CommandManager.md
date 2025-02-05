@@ -2,7 +2,7 @@
 
 ## Usage
 
-### Initializing an instance
+### Initialization
 
 ```c#
 // FolderBrowser would initialize 
@@ -11,24 +11,22 @@ CommandManager.Initialize(CommandExecutionContexts.Browser);
 // MainPageViewModel would initialize
 CommandManager.Initialize(CommandExecutionContexts.Sidebar);
 
-// [TEMPORARY] HomePageViewModel would initialize, ultimately, this would not be needed
-CommandManager.Initialize(CommandExecutionContexts.Home);
-
 // MainPageViewModel would initialize
 CommandManager.Initialize(CommandExecutionContexts.Tabs);
 ```
 
-### Using manager
+### Usage
 
 Here's an example for Browser contextual command manager.
 
 ```c#
-// Possibly in MainPageViewModel
-public FolderBrowser CurrentFolderBrowser
-{
-    get => field;
-    set => SetProperty(ref _CurrentFolderBrowser, value);
-}
+// MainPageViewModel
+[ObservableObject]
+[AlsoNotifyPropertyFor(nameof(CurrentFolderBrowser)]
+public partial ITab SelectedTab { get; set; }
+
+public FolderBrowser? CurrentFolderBrowser
+    => SelectedTab.SelectedPane as FolderBrowser;
 ```
 
 Using this for Omnibar, for example. But there's a fairly possibility that we'd wrap this into a user control for the sake of the simplicity of the MainPage XAML code.
