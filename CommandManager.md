@@ -76,7 +76,7 @@ if (CommandManager.NavigateBack.CanExecute(parameter))
 ### Creating command
 
 ```c#
-[RichCommand]
+[RichCommand(GearChange = [ nameof(PermanentlyDeleteAction) ])]
 internal class DeleteAction : IAction
 {
     // Only can executes with the Browser context
