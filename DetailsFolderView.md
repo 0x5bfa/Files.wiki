@@ -4,7 +4,11 @@
 
 ## Usage
 
-
+```xml
+<DetailsFolderView
+    VisibleColumns=""
+    AllColumns="" />
+```
 
 ## Implementation
 
