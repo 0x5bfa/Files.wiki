@@ -4,6 +4,8 @@ This user control contains multiple folder views and displays one of them at a t
 
 ## Usage
 
+**Display a folder view**
+
 ```c#
 // Instantiating with various types of folders
 var browser = FolderBrowser() { Folder = new HomeFolder() };
@@ -15,6 +17,18 @@ App.GetCurrentWindow().AddNewTab(browser, focus: true);
 
 // Add a new pane with a new browser instance
 App.GetCurrentWindow().GetCurrentTab().AddNewPane(browser, focus: true);
+```
+
+**Navigate back/forward/up**
+
+```c#
+var browser = App.GetCurrentWindow().GetCurrentTab().GetCurrentPane() as FolderBrowser;
+
+if (browser.CanNavigateBack())
+    browser.NavigateBack();
+
+if (browser.CanNavigateUp())
+    browser.NavigateUp();
 ```
 
 ## Implementation
