@@ -1,6 +1,6 @@
 ## Overview
 
-
+This user control contains multiple folder views and displays one of them at a time and manages backward/forward navigation stack.
 
 ## Usage
 
@@ -9,11 +9,12 @@
 var browser = FolderBrowser() { Folder = new HomeFolder() };
 browser =     FolderBrowser() { Folder = new WindowsFolder("Shell:ThisPC") }; // parse-able paths only
 browser =     FolderBrowser() { Folder = new TagsFolder(tagId) };
-MainPageViewModel.CurrentTabItem.AddPaneAt(browser, index: -1);
 
-// Changing folder from outside (i.e. SidebarView.ItemClicked)
-FolderBrowser browser = MainPageViewModel.CurrentTabItem.GetPaneAt(index: -1);
-browser.Folder = e.SelectedFolder;
+// Add a new tab with a new browser instance
+App.GetCurrentWindow.AddNewTab(browser, focus: true);
+
+// Add a new pane with a new browser instance
+App.GetCurrentWindow.GetCurrentTab().AddNewPane(browser, focus: true);
 ```
 
 ## Implementation
