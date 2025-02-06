@@ -1,24 +1,8 @@
-## Definition
+## Overview
 
-```c#
-public partial class FolderBrowser : Control {}
-```
-```c#
-[GDP] public /**/ RootFolder { get; set; }    // IFolder
-[GDP] public /**/ Items { get; }              // Getter only
-[GDP] public /**/ FolderViewSettings { get; } // Getter only
-[GDP] public /**/ ViewMode { get; set; }
-[GDP] public /**/ SelectedItems { get; set; }
-[GDP] public /**/ ThumbnailSize { get; set; }
-[GDP] public /**/ GroupById { get; set; }     // i.e. System.Audio.Format
-[GDP] public /**/ SortById { get; set; }      // i.e. System.Audio.Format
-[GDP] public /**/ SortDirection { get; set; } // i.e. Ascending
-[GDP] public /**/ ItemSpacing { get; set; }
-```
+
 
 ## Usage
-
-In Files, FolderBrowser is instantiated in MainPage and its instance is associated to TabBarItem.
 
 ```c#
 // Instantiating with various types of folders
