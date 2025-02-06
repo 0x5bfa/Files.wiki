@@ -7,7 +7,8 @@
 ```xml
 <DetailsFolderView
     VisibleColumns=""
-    AllColumns="" />
+    AlwaysShownColumns=""
+    AvailableColumns="" />
 ```
 
 ## Implementation
