@@ -11,10 +11,10 @@ browser =     FolderBrowser() { Folder = new WindowsFolder("Shell:ThisPC") }; //
 browser =     FolderBrowser() { Folder = new TagsFolder(tagId) };
 
 // Add a new tab with a new browser instance
-App.GetCurrentWindow.AddNewTab(browser, focus: true);
+App.GetCurrentWindow().AddNewTab(browser, focus: true);
 
 // Add a new pane with a new browser instance
-App.GetCurrentWindow.GetCurrentTab().AddNewPane(browser, focus: true);
+App.GetCurrentWindow().GetCurrentTab().AddNewPane(browser, focus: true);
 ```
 
 ## Implementation
