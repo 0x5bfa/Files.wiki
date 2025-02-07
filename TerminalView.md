@@ -8,5 +8,6 @@ public partial class TerminalView : Control {}
 
 ```xml
 <uc:TerminalView
-    Sessions="" />
+    CurrentSession="{x:Bind ViewModel.CurrentSession, Mode=TwoWay}"
+    Sessions="{x:Bind ViewModel.Sessions, Mode=OneWa}" />
 ```
