@@ -6,7 +6,7 @@ public partial class TerminalView : Control {}
 
 ## Usage
 
-```c#
+```xml
 <uc:TerminalView
     Sessions="" />
 ```
