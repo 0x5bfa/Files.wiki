@@ -51,6 +51,8 @@ public FolderBrowser()
 {
     DetailsFolderView.VisibleColumnsChanged +=
         DetailsFolderView_VisibleColumnsChanged;
+    TreeFolderView.FolderIsExpanding +=
+        TreeFolderView_FolderIsExpanding;
 }
 
 public void DetailsFolderView_VisibleColumnsChanged(object? sender, DetailsViewColumnsChangedEventArgs e)
