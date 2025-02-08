@@ -47,16 +47,13 @@ if (browser.CanNavigateUp())
 ## Using a specific view
 
 ```c#
-public DetailsFolderView DetailsFolderView
-    => DetailsView;
-
 public FolderBrowser()
 {
     DetailsFolderView.VisibleColumnsChanged +=
-        FolderBrowser_VisibleColumnsChanged;
+        DetailsFolderView_VisibleColumnsChanged;
 }
 
-public void FolderBrowser_VisibleColumnsChanged(object? sender, DetailsViewColumnsChangedEventArgs e)
+public void DetailsFolderView_VisibleColumnsChanged(object? sender, DetailsViewColumnsChangedEventArgs e)
 {
     if (e.AddColumn is null)
        return;
