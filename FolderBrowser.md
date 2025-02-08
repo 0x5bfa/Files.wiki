@@ -31,72 +31,22 @@ if (browser.CanNavigateUp())
     browser.NavigateUp();
 ```
 
-## Implementation
-
-```xml
-<toolkit:SwitchPresenter
-    TargetType="controls:FolderViewMode"
-    Value="{x:Bind ViewMode, Mode=TwoWay}">
-    <toolkit:Case Value="Tree">
-        <controls:TreeFolderView
-            RootFolder="{x:Bind RootFolder, Mode=TwoWay}"
-            Items="{x:Bind Items, Mode=TwoWay}"
-            SelectedItems="{x:Bind SelectedItems, Mode=TwoWay}"
-            ThumbnailSize="{x:ThumbnailSize, Mode=TwoWay}"
-            GroupById="{x:Bind GroupById, Mode=TwoWay}"
-            FolderViewSettings="{x:Bind ViewModel.FolderViewSettings, Mode=TwoWay}" ... />
-    </toolkit:Case>
-    <toolkit:Case Value="SideBySide">
-        <controls:SideBySideFolderView ... />
-    </toolkit:Case>
-    <toolkit:Case Value="Grid">
-        <controls:GridFolderView ... />
-    </toolkit:Case>
-    <toolkit:Case Value="List">
-        <controls:ListFolderView ... />
-    </toolkit:Case>
-    <toolkit:Case Value="Content">
-        <controls:ContentFolderView ... />
-    </toolkit:Case>
-    <toolkit:Case Value="Tiles">
-        <controls:TilesFolderView ... />
-    </toolkit:Case>
-    <toolkit:Case Value="Columns">
-        <controls:ColumnsFolderView ... />
-    </toolkit:Case>
-    <toolkit:Case Value="Details">
-        <controls:DetailsFolderView ... />
-    </toolkit:Case>
-    <toolkit:Case Value="Gallery">
-        <controls:GalleryFolderView ... />
-    </toolkit:Case>
-    <toolkit:Case Value="Home">
-        <controls:HomeFolderView ... />
-    </toolkit:Case>
-    <toolkit:Case Value="Tiles2">
-        <controls:Tiles2FolderView ... /> <!--  Used in Home  -->
-    </toolkit:Case>
-    <toolkit:Case Value="Content2">
-        <controls:Content2FolderView ... /> <!--  Used in Home  -->
-    </toolkit:Case>
-</toolkit:SwitchPresenter>
-```
-
-## `FolderViewMode`
-
-This is not a enum but a string struct that can compared between its instances since user of these controls can add their own view modes.
+## Using a specific view
 
 ```c#
-public readonly partial struct FolderViewMode : IEquatable<FolderViewMode>
+if (browser.ViewMode is not FolderViewMode.DetailsFolderView ||
+    browser.View is not DetailsFolderView view)
+    return false;
+
+view.VisibleColumnsChanged += FolderBrowser_VisibleColumnsChanged;
+```
+```c#
+public void FolderBrowser_VisibleColumnsChanged(object? sender, DetailsViewColumnsChangedEventArgs e)
 {
-    string _value;
+    if (e.AddColumn is null)
+       return;
 
-    public static FolderViewMode DetailsView = (FolderViewMode)"DetailsView";
-    public static FolderViewMode GridView = (FolderViewMode)"GridView";
-    public static FolderViewMode ListView = (FolderViewMode)"ListView";
-    public static FolderViewMode ContentView = (FolderViewMode)"ContentView";
-
-    // Operator overloads
+    // Save this change to database of either Windows or ours
 }
 ```
 
