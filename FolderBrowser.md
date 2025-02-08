@@ -49,10 +49,9 @@ if (browser.CanNavigateUp())
 ```c#
 public FolderBrowser()
 {
-    DetailsFolderView.VisibleColumnsChanged +=
-        DetailsFolderView_VisibleColumnsChanged;
-    TreeFolderView.FolderIsExpanding +=
-        TreeFolderView_FolderIsExpanding;
+    // Subscribe events from various views
+    DetailsFolderView.VisibleColumnsChanged += DetailsFolderView_VisibleColumnsChanged;
+    TreeFolderView.Loading += TreeFolderView_Loading;
 }
 
 public void DetailsFolderView_VisibleColumnsChanged(object? sender, DetailsViewColumnsChangedEventArgs e)
@@ -61,6 +60,21 @@ public void DetailsFolderView_VisibleColumnsChanged(object? sender, DetailsViewC
        return;
 
     // Save this change to database of either Windows or ours
+}
+
+public void TreeFolderView_Loading(object? sender, TreeViewFolderLoadingEventArgs e)
+{
+    if (e.RootFolder is null)
+        rerun;
+
+    // set bool value if folder should be expanded or not to each folder
+    foreach (var folder in e.Folders)
+    {
+        var expanded = ...();
+        e.Database[folder] = expanded;
+    }
+
+    e.Handled = true;
 }
 ```
 
