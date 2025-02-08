@@ -1,6 +1,6 @@
 ## Definition
 
-This user control contains multiple folder views and displays one of them at a time and manages backward/forward navigation stack. Since this is a *browsable* view within Files app, this control also inherits IAppBrowsable interface.
+This user control contains multiple folder views and displays one of them at a time and manages backward/forward navigation stack. Since this is a *browsable* view within Files app, this control also inherits IAppBrowsable interface to provide i.e. display path, thumbnail, etc.
 
 ```c#
 public sealed partial class FolderBrowser : UserControl, IAppBrowsable, IDisposable {}
