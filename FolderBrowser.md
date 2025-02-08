@@ -22,6 +22,15 @@ App.GetCurrentWindow().GetCurrentTab().AddNewPane(browser, focus: true);
 **Navigate back/forward/up**
 
 ```c#
+public record struct FolderBrowserNavigationStack(BitmapImage thumbnail, string displayPath, string parsablePath);
+
+// In FolderBrowser class
+public readonly ObservableCollection<FolderBrowserNavigationStack> BackwardNavigationStack { get; }
+public readonly ObservableCollection<FolderBrowserNavigationStack> ForwardNavigationStack { get; }
+public FolderBrowserNavigationStack CurrentNavigation { get; }
+```
+
+```c#
 var browser = App.GetCurrentWindow().GetCurrentTab().GetCurrentPane() as FolderBrowser;
 
 if (browser.CanNavigateBack())
