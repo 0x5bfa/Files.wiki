@@ -20,5 +20,10 @@ We define our own `Program` class in order to handle redirection of activation t
 *Figure 2. Launch flow*
 ```mermaid
 graph LR;
-Program --> App
+Launch["User launches files.exe"]
+ProgramMain["Program.Main()"]
+
+Launch --> ProgramMain
+ProgramMain --> App
+ProgramMain ["A"]--> App.Activated()
 ```
