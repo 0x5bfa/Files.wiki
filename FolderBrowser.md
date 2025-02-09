@@ -50,16 +50,21 @@ if (browser.CanNavigateUp())
 public FolderBrowser()
 {
     // Subscribe events from various views
-    DetailsFolderView.VisibleColumnsChanged += DetailsFolderView_VisibleColumnsChanged;
+    DetailsFolderView.Loading += DetailsFolderView_Loading;
     TreeFolderView.Loading += TreeFolderView_Loading;
 }
 
-public void DetailsFolderView_VisibleColumnsChanged(object? sender, DetailsViewColumnsChangedEventArgs e)
+public void DetailsFolderView_Loading(object? sender, DetailsViewLoadingEventArgs e)
 {
-    if (e.AddColumn is null)
-       return;
+    if (e.RootFolder is null)
+        rerun;
 
     // Save this change to database of either Windows or ours
+    foreach (var child in e.Children)
+    {
+        var rowData = ...();
+        e.Database[child] = rowData;
+    }
 }
 
 public void TreeFolderView_Loading(object? sender, TreeViewFolderLoadingEventArgs e)
@@ -67,7 +72,7 @@ public void TreeFolderView_Loading(object? sender, TreeViewFolderLoadingEventArg
     if (e.RootFolder is null)
         rerun;
 
-    // set bool value if folder should be expanded or not to each folder
+    // Set bool value if folder should be expanded or not to each folder
     foreach (var folder in e.Folders)
     {
         var expanded = ...();
