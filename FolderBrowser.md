@@ -44,7 +44,7 @@ if (browser.CanNavigateUp())
     browser.NavigateUp();
 ```
 
-## Using a specific view
+## Working with views
 
 ```c#
 public FolderBrowser()
