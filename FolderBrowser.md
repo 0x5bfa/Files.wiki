@@ -51,6 +51,7 @@ public FolderBrowser()
 {
     // Subscribe events from various views
     DetailsFolderView.Loading += DetailsFolderView_Loading;
+    DetailsFolderView.ColumnAdded += DetailsFolderView_ColumnAdded;
     TreeFolderView.Loading += TreeFolderView_Loading;
 }
 
@@ -59,12 +60,20 @@ public void DetailsFolderView_Loading(object? sender, DetailsViewLoadingEventArg
     if (e.RootFolder is null)
         rerun;
 
-    // Save this change to database of either Windows or ours
+    // Set row data to each storable
     foreach (var child in e.Children)
     {
         var rowData = ...();
         e.Database[child] = rowData;
     }
+}
+
+public void DetailsFolderView_ColumnAdded(object? sender, DetailsViewColumnAddedEventArgs e)
+{
+    if (e.RootFolder is null || e.ColumnAdded is not IDetailsFolderViewColumn newColumn)
+        return;
+
+    FolderSettingsHelper.AddNewColumnAt(e.RootFolder, newColumn.Id, newColumn.Index, newColumn.Width);
 }
 
 public void TreeFolderView_Loading(object? sender, TreeViewFolderLoadingEventArgs e)
