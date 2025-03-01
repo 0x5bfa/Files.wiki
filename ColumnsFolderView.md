@@ -34,8 +34,13 @@ public ColumnsFolderView()
 
 private void AddColumn(IFolder folder)
 {
+    if (ColumnsGrid.Children.Count != 0)
+    {
+        // Add a sizer
+    }
+
     columnFolderView = new ColumnFolderView(folder);
-    ColumnsGrid.ColumnDefinitions.Add();
+    ColumnsGrid.ColumnDefinitions.Add(new() { Width = new(...) });
     columnFolderView.SetValue(Grid.ColumnProperty, ColumnsGrid.ColumnDefinitions.Count - 1);
     ColumnsGrid.Children.Add(columnFolderView);
 }
