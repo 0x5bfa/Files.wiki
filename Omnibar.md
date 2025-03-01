@@ -10,73 +10,68 @@ public partial class OmnibarInputBox : Control {}
 ```xml
 <controls:Omnibar ActiveMode="{x:Bind ViewModel.CurrentActiveMode, Mode=OneWay}">
 
-    <controls:Omnibar.Modes>
+    <!--  Path  -->
+    <controls:OmnibarMode Text="{x:Bind ViewModel.PathText, Mode=TwoWay}">
 
-        <!--  Path  -->
-        <controls:OmnibarMode Text="{x:Bind ViewModel.PathText, Mode=TwoWay}">
+        <controls:OmnibarMode.IconOnActive>
+            <controls:ThemedIcon Style="{StaticResource App.ThemedIcons.Path}" IsFilled="True" />
+        </controls:OmnibarMode.IconOnActive>
+        <controls:OmnibarMode.IconOnInactive>
+            <controls:ThemedIcon Style="{StaticResource App.ThemedIcons.Path}" />
+        </controls:OmnibarMode.IconOnInactive>
+        <controls:OmnibarMode.SuggestionItemTemplate>
+            <DataTemplate x:DataType="item:OmnibarSuggestionItem">
+                ...
+            </DataTemplate>
+        </controls:OmnibarMode.SuggestionItemTemplate>
 
-            <controls:OmnibarMode.IconOnActive>
-                <controls:ThemedIcon Style="{StaticResource App.ThemedIcons.Path}" IsFilled="True" />
-            </controls:OmnibarMode.IconOnActive>
-            <controls:OmnibarMode.IconOnInactive>
-                <controls:ThemedIcon Style="{StaticResource App.ThemedIcons.Path}" />
-            </controls:OmnibarMode.IconOnInactive>
-            <controls:OmnibarMode.SuggestionItemTemplate>
-                <DataTemplate x:DataType="item:OmnibarSuggestionItem">
-                    ...
-                </DataTemplate>
-            </controls:OmnibarMode.SuggestionItemTemplate>
+    </controls:OmnibarMode>
 
-        </controls:OmnibarMode>
+    <!--  Palette  -->
+    <controls:OmnibarMode Text="{x:Bind ViewModel.PaletteText, Mode=TwoWay}">
 
-        <!--  Palette  -->
-        <controls:OmnibarMode Text="{x:Bind ViewModel.PaletteText, Mode=TwoWay}">
+        <controls:OmnibarMode.IconOnActive>
+            <controls:ThemedIcon Style="{StaticResource App.ThemedIcons.Palette}" IsFilled="True" />
+        </controls:OmnibarMode.IconOnActive>
+        <controls:OmnibarMode.IconOnInactive>
+            <controls:ThemedIcon Style="{StaticResource App.ThemedIcons.Palette}" />
+        </controls:OmnibarMode.IconOnInactive>
+        <controls:OmnibarMode.SuggestionItemTemplate>
+            <DataTemplate x:DataType="item:OmnibarSuggestionItem">
+                ...
+            </DataTemplate>
+        </controls:OmnibarMode.SuggestionItemTemplate>
 
-            <controls:OmnibarMode.IconOnActive>
-                <controls:ThemedIcon Style="{StaticResource App.ThemedIcons.Palette}" IsFilled="True" />
-            </controls:OmnibarMode.IconOnActive>
-            <controls:OmnibarMode.IconOnInactive>
-                <controls:ThemedIcon Style="{StaticResource App.ThemedIcons.Palette}" />
-            </controls:OmnibarMode.IconOnInactive>
-            <controls:OmnibarMode.SuggestionItemTemplate>
-                <DataTemplate x:DataType="item:OmnibarSuggestionItem">
-                    ...
-                </DataTemplate>
-            </controls:OmnibarMode.SuggestionItemTemplate>
+    </controls:OmnibarMode>
 
-        </controls:OmnibarMode>
+    <!--  Search  -->
+    <controls:OmnibarMode
+        KeepInactiveOnUnfocused="True"
+        Text="{x:Bind ViewModel.SearchText, Mode=TwoWay}"
+        Tokens="{x:Bind ViewModel.SearchTokens, Mode=TwoWay}">
 
-        <!--  Search  -->
-        <controls:OmnibarMode
-            KeepInactiveOnUnfocused="True"
-            Text="{x:Bind ViewModel.SearchText, Mode=TwoWay}"
-            Tokens="{x:Bind ViewModel.SearchTokens, Mode=TwoWay}">
+        <controls:OmnibarMode.IconOnActive>
+            <controls:ThemedIcon Style="{StaticResource App.ThemedIcons.Search}" IsFilled="True" />
+        </controls:OmnibarMode.IconOnActive>
+        <controls:OmnibarMode.IconOnInactive>
+            <controls:ThemedIcon Style="{StaticResource App.ThemedIcons.Search}" />
+        </controls:OmnibarMode.IconOnInactive>
+        <controls:OmnibarMode.SuggestionItemTemplate>
+            <DataTemplate x:DataType="item:OmnibarSuggestionItem">
+                ...
+            </DataTemplate>
+        </controls:OmnibarMode.SuggestionItemTemplate>
 
-            <controls:OmnibarMode.IconOnActive>
-                <controls:ThemedIcon Style="{StaticResource App.ThemedIcons.Search}" IsFilled="True" />
-            </controls:OmnibarMode.IconOnActive>
-            <controls:OmnibarMode.IconOnInactive>
-                <controls:ThemedIcon Style="{StaticResource App.ThemedIcons.Search}" />
-            </controls:OmnibarMode.IconOnInactive>
-            <controls:OmnibarMode.SuggestionItemTemplate>
-                <DataTemplate x:DataType="item:OmnibarSuggestionItem">
-                    ...
-                </DataTemplate>
-            </controls:OmnibarMode.SuggestionItemTemplate>
+        <controls:OmnibarMode.Footer>
+            <Button ... /> <!--  Search Options  -->
+        </controls:OmnibarMode.Footer>
 
-            <controls:OmnibarMode.Footer>
-                <Button ... /> <!--  Search Options  -->
-            </controls:OmnibarMode.Footer>
-
-        </controls:OmnibarMode>
-
-    </controls:Omnibar.Modes>
-
-    <controls:Omnibar.ContentOnInactive>
-        <controls:BreadcrumbBar ItemsSource="{x:Bind ViewModel.Breadcrumbs, Mode=TwoWay}" />
-    </controls:Omnibar.ContentOnInactive>
+    </controls:OmnibarMode>
 
 </controls:Omnibar>
+
+<controls:BreadcrumbBar
+    ItemsSource="{x:Bind ViewModel.Breadcrumbs, Mode=TwoWay}" />
 ```
 
 ## Implementation
