@@ -10,15 +10,6 @@ public partial class OmnibarInputBox : Control {}
 ```xml
 <controls:Omnibar ActiveMode="{x:Bind ViewModel.CurrentActiveMode, Mode=OneWay}">
 
-    <controls:Omnibar.Header>
-        <StackPanel>
-            <Button ... /> <!--  Backward  -->
-            <Button ... /> <!--  Forward  -->
-            <Button ... /> <!--  Up  -->
-            <Button ... /> <!--  Refresh  -->
-        </StackPanel>
-    </controls:Omnibar.Header>
-
     <controls:Omnibar.Modes>
 
         <!--  Path  -->
@@ -84,12 +75,6 @@ public partial class OmnibarInputBox : Control {}
     <controls:Omnibar.ContentOnInactive>
         <controls:BreadcrumbBar ItemsSource="{x:Bind ViewModel.Breadcrumbs, Mode=TwoWay}" />
     </controls:Omnibar.ContentOnInactive>
-
-    <controls:Omnibar.Footer>
-        <StackPanel>
-            <Button ... /> <!--  Status Center  -->
-        </StackPanel>
-    </controls:Omnibar.Footer>
 
 </controls:Omnibar>
 ```
