@@ -22,21 +22,21 @@ If the path you're having isn't obvious whether it's a file or a folder, you can
 
 ```c#
 // Shell namespace with known folder ID (you can prepend "Shell:" optionally)
-WindowsStorable.Parse(/* Guid */ PInvoke.FOLDERID_ComputerFolder);
-WindowsStorable.Parse(@"::{679F85CB-0220-4080-B29B-5540CC05AAB6}");
-WindowsStorable.Parse(@"::{031E4825-7B94-4DC3-B131-E946B44C8DD5}\Documents.library-ms");
+WindowsStorable.TryCreate(/* Guid */ PInvoke.FOLDERID_ComputerFolder);
+WindowsStorable.TryCreate(@"::{679F85CB-0220-4080-B29B-5540CC05AAB6}");
+WindowsStorable.TryCreate(@"::{031E4825-7B94-4DC3-B131-E946B44C8DD5}\Documents.library-ms");
 
 // Known folder names (if the former is input, it would be converted into canocical name first and then parsed)
-WindowsStorable.Parse(@"This PC");          // Display name of a known folder
-WindowsStorable.Parse(@"MyComputerFolder"); // Canonical name of a known folder
+WindowsStorable.TryCreate(@"This PC");          // Display name of a known folder
+WindowsStorable.TryCreate(@"MyComputerFolder"); // Canonical name of a known folder
 
 // LFS (local file system)
-WindowsStorable.Parse(@"C:\Windows");
-WindowsStorable.Parse(@"C:\Windows\notepad.exe");
+WindowsStorable.TryCreate(@"C:\Windows");
+WindowsStorable.TryCreate(@"C:\Windows\notepad.exe");
 
 // UNC
-WindowsStorable.Parse(@"\\?\C:\Window");
-WindowsStorable.Parse(@"\\?\C:\Windows\notepad.exe");
+WindowsStorable.TryCreate(@"\\?\C:\Window");
+WindowsStorable.TryCreate(@"\\?\C:\Windows\notepad.exe");
 ```
 
 ## Implementations
@@ -56,8 +56,7 @@ WindowsStorableHelper.GetDisplayName(storable, SHGDN.SHGDN_FORPARSING);
 This provides a pointer to unmanaged COM onjects, lifecycle of which must not be managed in any other places than IWindowsStorable.Dispose.
 
 ```c#
-INativeStorable storable = new NativeStorable(...);
-IShellItem* pShellItem = storable.GetDangerousPtr();
+ComPtr<IShellItem> pShellItem = file.GetUnmanagedRef();
 ```
 
 ### Children enumeration
@@ -65,7 +64,7 @@ IShellItem* pShellItem = storable.GetDangerousPtr();
 Utilizes IShellFolder::EnumObjects() and IAsyncEnumerable to yield an item for each.
 
 ```c#
-await (var item in storable.GetChildrenAsync())
+await (var child in folder.GetChildrenAsync())
 {
     // Do something
 }
