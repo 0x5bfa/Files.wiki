@@ -12,10 +12,20 @@
 
 ## Implementation
 
+```xml
+<UserControl ...>
+
+    <Grid x:Name="ColumnsGrid" />
+
+</UserControl>
+```
+
 ```c#
 // Properties
-public IReadonlyCollection<IColumnFolderView> Columns { get; set; }
+public IReadonlyCollection<IColumnFolderView> Columns { get; }
 
 // Events
 public event NewColumnAdded;
+
+// 
 ```
