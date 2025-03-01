@@ -46,7 +46,7 @@ WindowsStorable.TryCreate(@"\\?\C:\Windows\notepad.exe");
 What this returns can be parsed back through WindowsStorable.Parse and so can be used as a handy locatable object.
 
 ```c#
-WindowsStorableHelper.GetDisplayName(storable, SHGDN.SHGDN_FORPARSING);
+var pathStr = WindowsStorableHelper.GetDisplayName(storable, SHGDN.SHGDN_FORPARSING);
 ```
 
 **IShellItem instance**
@@ -83,69 +83,3 @@ public IAsyncOperationWithProgress<StorageOperationResult,uint> CopyAsync(
 ```
 
 For more detailed info, visit [the storage operations]()
-
-## Usage scenarios
-
-This sample shows usage in Windows Shell folder services, utilizing its helper.
-
-```c#
-// Enumerating shell objects
-
-IFolder folder = new WindowsFolder("::{679F85CB-0220-4080-B29B-5540CC05AAB6}");
-
-List<IStandardStorageItem> items = [];
-await foreach (var storable in folder.GetChildrenAsync())
-{
-    if (item is IFolder)
-        continue;
-
-    items.Add(new WidgetRecentItem(storable));
-}
-```
-```cs
-// Removing it from the shell folder
-
-public async Task<bool> RemoveAsync(INativeStorable storable)
-{
-    try
-    {
-        await WindowsStorableHelper.InvokeVerbAsync(storable, "unpinfromhome");
-        return true;
-    }
-    catch (COMException ex)
-    {
-        return false;
-    }
-}
-```
-```cs
-public WidgetRecentItem(INativeStorable storable)
-{
-    Storable = storable;
-    Path = WindowsStorableHelper.GetDisplayName(storable, SIGDN.SIGDN_DESKTOPABSOLUTEEDITING);
-    Name = WindowsStorableHelper.GetDisplayName(storable, SIGDN.SIGDN_NORMALDISPLAY);
-    LastModified = WindowsStorableHelper.GetPropertyValue<DateTime>(storable, "System.DateModified");
-}
-```
-
-## WindowsStorableHelper
-
-This provides a bunch of methods that supply the various requirements in NativeStorable without messing INativeStorables.
-
-Basic definition of the methods is as follows:
-
-```c#
-public string GetDisplayName(INativeStorable storable/*, ... */)
-{
-    try
-    {
-        // This returns IShellItem pointer and should not be disposed within this scope, just use pointer and leave as is.
-        var pShellItem = storable.GetDangerousInstance();
-
-        // TODO: Use this instance to get display name, for example.
-    }
-    catch (Exception ex)
-    {
-    }
-}
-```
