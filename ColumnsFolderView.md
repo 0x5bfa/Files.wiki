@@ -29,6 +29,14 @@ private void AddColumn(IFolder folder)
 
     // Add a column
 }
+
+private void ColumnFolderView_SelectionChanged(object? sender, SelectionChangedEventArgs e)
+{
+    if (...)
+        return;
+
+    AddColumn(...);
+}
 ```
 
 ## Manipulation in FolderBrowser
