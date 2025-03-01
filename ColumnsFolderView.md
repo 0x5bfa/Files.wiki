@@ -1,15 +1,3 @@
-## Definition
-
-```c#
-
-```
-
-## Usage
-
-```c#
-
-```
-
 ## Implementation
 
 ```xml
@@ -40,5 +28,15 @@ private void AddColumn(IFolder folder)
     }
 
     // Add a column
+}
+```
+
+## Manipulation
+
+```c#
+private void ColumnsFolderView_ColumnAdded(object? sender, ColumnsFolderViewColumnAddedEventArgs e)
+{
+    if (e.Column)
+    {}
 }
 ```
