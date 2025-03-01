@@ -31,12 +31,14 @@ private void AddColumn(IFolder folder)
 }
 ```
 
-## Manipulation
+## Manipulation in FolderBrowser
 
 ```c#
 private void ColumnsFolderView_ColumnAdded(object? sender, ColumnsFolderViewColumnAddedEventArgs e)
 {
-    if (e.Column)
-    {}
+    if (e.Column is {} column)
+    {
+        // Adjust width based on the user settings
+    }
 }
 ```
