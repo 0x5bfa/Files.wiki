@@ -1,7 +1,7 @@
 Represents storage objects that reside in NTFS, FAT32, ExFAT, UDF, ReFS, SMB, and CSVFS.
 Almost all of features are provided by Windows API.
 
-## Definition
+## Initialization
 
 ```c#
 public interface IWindowsStorable {} :  IStorable, IDisposable /* and some base abstraction layer interfaces */ {}
@@ -9,8 +9,6 @@ public abstract class WindowsStorable : IWindowsStorable {}
 public class WindowsFile :              WindowsStorable, IFile {}
 public class WindowsFolder :            WindowsStorable, IFolder {}
 ```
-
-## Initialization
 
 ```c#
 // See the next code block for what parameters to be input.
@@ -39,7 +37,7 @@ WindowsStorable.TryCreate(@"\\?\C:\Window");
 WindowsStorable.TryCreate(@"\\?\C:\Windows\notepad.exe");
 ```
 
-## Implementations
+## Usage
 
 ### Locatability
 
@@ -85,20 +83,6 @@ public IAsyncOperationWithProgress<StorageOperationResult,uint> CopyAsync(
 ```
 
 For more detailed info, visit [the storage operations]()
-
-### Disposal
-
-The storable retains a pointer object to IShellItem as a field as ahorementioned and it has to be released when it's no longer needed.
-
-```c#
-private ComPtr<IShellItem> _dengerousPtr;
-
-/// <inheritdoc/>
-public void IDisposable.Dispose()
-{
-    _dengerousPtr.Release();
-}
-````
 
 ## Usage scenarios
 
