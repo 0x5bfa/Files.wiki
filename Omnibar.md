@@ -11,7 +11,9 @@ public partial class OmnibarInputBox : Control {}
 <controls:Omnibar ActiveMode="{x:Bind ViewModel.CurrentActiveMode, Mode=OneWay}">
 
     <!--  Path  -->
-    <controls:OmnibarMode Text="{x:Bind ViewModel.PathText, Mode=TwoWay}">
+    <controls:OmnibarMode
+        HideContentOnInactive="True"
+        Text="{x:Bind ViewModel.PathText, Mode=TwoWay}">
 
         <controls:OmnibarMode.IconOnActive>
             <controls:ThemedIcon Style="{StaticResource App.ThemedIcons.Path}" IsFilled="True" />
@@ -28,7 +30,9 @@ public partial class OmnibarInputBox : Control {}
     </controls:OmnibarMode>
 
     <!--  Palette  -->
-    <controls:OmnibarMode Text="{x:Bind ViewModel.PaletteText, Mode=TwoWay}">
+    <controls:OmnibarMode
+        HideContentOnInactive="True"
+        Text="{x:Bind ViewModel.PaletteText, Mode=TwoWay}">
 
         <controls:OmnibarMode.IconOnActive>
             <controls:ThemedIcon Style="{StaticResource App.ThemedIcons.Palette}" IsFilled="True" />
@@ -46,7 +50,7 @@ public partial class OmnibarInputBox : Control {}
 
     <!--  Search  -->
     <controls:OmnibarMode
-        KeepInactiveOnUnfocused="True"
+        HideContentOnInactive="False"
         Text="{x:Bind ViewModel.SearchText, Mode=TwoWay}"
         Tokens="{x:Bind ViewModel.SearchTokens, Mode=TwoWay}">
 
