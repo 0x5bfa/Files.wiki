@@ -5,10 +5,10 @@ There're 5 ways to execute querying storage objects:
 Interface|Accessibility|Remarks
 ---|---|---
 `IDesktopSearch`|Windows XP onwards (WDS 2.x)|Deprecated.
-`ISearchQueryHelper` + OLE DB|Windows XP onwards (WDS 3.x)|Legacy.
-`ISearchQueryHelper` + ADO (ActiveX Data Objects)|Windows XP onwards (WDS 3.x)|Legacy.
-`ISearchFolderItemFactory`|Windows 7 onwards (Shell API)|Preferred.
-`Windows.Storage.Search`|Windows 10 (Build 10240) onwards (WinRT API)|Preferred.
+`ISearchQueryHelper` + OLE DB|Windows XP onwards (WDS 3.x)|
+`ISearchQueryHelper` + ADO (ActiveX Data Objects)|Windows XP onwards (WDS 3.x)|
+`ISearchFolderItemFactory`|Windows 7 onwards (Shell API)|Creates an IShellItem.
+`Windows.Storage.Search`|Windows 10 (Build 10240) onwards (WinRT API)|Uses WinRT Storage APIs.
 
 We're going to query storage objects with various query syntaxes in C# but more native-like using `ISearchFolderItemFactory`, like how File Explorer executes file search.
 
