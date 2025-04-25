@@ -5,8 +5,8 @@ There're 5 ways to execute querying storage objects:
 Interface|Accessibility|Remarks
 ---|---|---
 `IDesktopSearch`|Windows XP onwards (WDS 2.x)|Deprecated.
-`ISearchQueryHelper` + OLE DB|Windows XP onwards (WDS 3.x)|Deprecated.
-`ISearchQueryHelper` + ADO (ActiveX Data Objects)|Windows XP onwards (WDS 3.x)|Deprecated.
+`ISearchQueryHelper` + OLE DB|Windows XP onwards (WDS 3.x)|Legacy.
+`ISearchQueryHelper` + ADO (ActiveX Data Objects)|Windows XP onwards (WDS 3.x)|Legacy.
 `ISearchFolderItemFactory`|Windows 7 onwards (Shell API)|Preferred.
 `Windows.Storage.Search`|Windows 10 (Build 10240) onwards (WinRT API)|Preferred.
 
