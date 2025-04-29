@@ -1,7 +1,5 @@
 ## Overview
 
-## Usage
-
 ### Initialization
 
 ```c#
