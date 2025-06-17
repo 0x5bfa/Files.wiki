@@ -5,8 +5,8 @@
 ```C++
 class CPinToFrequentPlacesExecute :
     public IExecuteCommand,
-    public CObjectWithSite,
-    public IObjectWithAssociationElement {}
+    public IObjectWithSelection,
+    ... {}
 ```
 
 ## CLSID
