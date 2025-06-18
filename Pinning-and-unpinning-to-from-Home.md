@@ -56,4 +56,5 @@ public CUnPinFromFrequentPlacesExecute :
 
 Verb name|Command name (@shell32.dll)
 ---|---
-
+`PinnedFrequentPlace\unpinfromhome`|`#51605` `クイック アクセスからピン留めを外す(&Q)`
+`PinnedRecentDocument\unpinfromhome`|`#51603` `お気に入りから削除(&F)`
