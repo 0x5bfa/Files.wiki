@@ -83,4 +83,4 @@ public UnPinFromRecentExecute :
 
 Verb name|Command name (@shell32.dll)
 ---|---
-`PinnedRecentDocument\unpinfromhome`|`#51603` `お気に入りから削除(&F)`
+`PinnedRecentDocument\unpinfromhomefile`|`#51603` `お気に入りから削除(&F)`
