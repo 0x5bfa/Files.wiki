@@ -21,7 +21,7 @@ public class CPinToFrequentPlacesExecute :
 {}
 ```
 
-### References
+### Used by
 
 Verb name|Command name (@shell32.dll)
 ---|---
@@ -34,9 +34,23 @@ Verb name|Command name (@shell32.dll)
 
 ## UnPin From Frequent Command
 
-PinnedFrequentPlace
+### CLSID
 
-## 
+```
+EE20EEBA-DF64-4A4E-B7BB-2D1C6B2DFCC1
+```
+
+### Definition
+
+```C#
+public CUnPinFromFrequentPlacesExecute :
+    IObjectWithSelection,
+    IExplorerCommandState,
+    IObjectWithAssociationElement,
+    IObjectWithSite,
+    IUnknown
+{}
+```
 
 ---
 
