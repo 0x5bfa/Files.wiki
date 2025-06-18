@@ -57,7 +57,7 @@ public CPinToHomeCommand :
 
 Verb name|Command name (@shell32.dll)
 ---|---
-`Windows.PinToHome` (alias)|`#51601` `クイック アクセスにピン留めする(&Q)`
+`Windows.PinToHome` (alias)|`#51601` `クイック アクセスにピン留めする(&Q)`<br/>`#51383` `フォルダーを クイック アクセス にピン留めする`
 
 ## UnPin From Frequent Command
 
