@@ -33,7 +33,7 @@ Verb name|Command name (@shell32.dll)
 `{f874310e-b6b7-47dc-bc84-b9e6b38f5903}\pintohome` (new Home folder)|`#51388` `現在のフォルダーをクイック アクセスにピン留め`
 `Drive\pintohome`|`#51377` `クイック アクセスに​​ピン留めする`
 
-## 
+## Pin To Home Command
 
 ### CLSID
 
@@ -52,6 +52,12 @@ public CPinToHomeCommand :
     IUnknown
 {}
 ```
+
+### Used by
+
+Verb name|Command name (@shell32.dll)
+---|---
+`Windows.PinToHome` (alias)|`#51601` `クイック アクセスにピン留めする(&Q)`
 
 ## UnPin From Frequent Command
 
