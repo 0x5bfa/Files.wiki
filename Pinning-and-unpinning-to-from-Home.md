@@ -12,6 +12,7 @@ Verb name|Command name (@shell32.dll)
 `Network\pintohome`|`#51389` `お気に入りに追加`
 `{679f85cb-0220-4080-b29b-5540cc05aab6}\pintohome` (old Home folder)|`#51388` `現在のフォルダーをクイック アクセスにピン留め`
 `{f874310e-b6b7-47dc-bc84-b9e6b38f5903}\pintohome` (new Home folder)|`#51388` `現在のフォルダーをクイック アクセスにピン留め`
+`Drive\pintohome`|`#51377` `クイック アクセスに​​ピン留めする`
 
 ## 
 
