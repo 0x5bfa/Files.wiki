@@ -37,14 +37,14 @@ Verb name|Command name (@shell32.dll)
 
 ### CLSID
 
-```
+```C
 // CLSID_PinToHomeCommand
 70438D09-456A-4A6F-86FE-1C1A3AFC699E
 ```
 
 ### Definition
 
-```
+```C#
 public CPinToHomeCommand :
     IExplorerCommand,
     IExplorerCommand2,
