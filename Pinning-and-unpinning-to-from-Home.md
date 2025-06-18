@@ -57,4 +57,30 @@ public CUnPinFromFrequentPlacesExecute :
 Verb name|Command name (@shell32.dll)
 ---|---
 `PinnedFrequentPlace\unpinfromhome`|`#51605` `クイック アクセスからピン留めを外す(&Q)`
+
+## UnPin From Recent Command
+
+### CLSID
+
+```
+D1BBB611-641B-4B9C-9A7F-030E0CB6845E
+```
+
+### Definition
+
+```C#
+public UnPinFromRecentExecute :
+    IObjectWithSelection,
+    IExecuteCommand,
+    IExplorerCommandState,
+    IObjectWithAssociationElement,
+    IObjectWithSite,
+    IUnknown
+{}
+```
+
+### Used by
+
+Verb name|Command name (@shell32.dll)
+---|---
 `PinnedRecentDocument\unpinfromhome`|`#51603` `お気に入りから削除(&F)`
