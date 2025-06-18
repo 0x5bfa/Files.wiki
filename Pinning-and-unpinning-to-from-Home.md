@@ -2,8 +2,8 @@
 
 Verb name|CLSID|Impl|Command name
 ---|---|---|---
-`pintohomefile`|`B455F46E-E4AF-4035-B0A4-CF18D2F6F28E`|`CPinToFrequentPlacesExecute`|`#51608` `お気に入りに追加(&F)`
-
+`*\pintohomefile`|`B455F46E-E4AF-4035-B0A4-CF18D2F6F28E`|`CPinToFrequentPlacesExecute`|`#51608` `お気に入りに追加(&F)`
+`Folder\pintohome`|〃|〃|`#51601` `クイック アクセスにピン留めする(&Q)`
 ---
 
 # CPinToFrequentPlacesExecute
