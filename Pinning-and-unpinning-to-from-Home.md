@@ -1,9 +1,27 @@
-# Relevant shell verbs
+# Shell verbs
 
 ##  Pin to Frequent Command
 
-- CLSID: `B455F46E-E4AF-4035-B0A4-CF18D2F6F28E`
-- Class: `CPinToFrequentPlacesExecute`
+### CLSID
+
+```
+B455F46E-E4AF-4035-B0A4-CF18D2F6F28E
+```
+
+### Definition
+
+```C#
+public class CPinToFrequentPlacesExecute :
+    IObjectWithSelection,
+    IExecuteCommand,
+    IExplorerCommandState,
+    IObjectWithAssociationElement,
+    IObjectWithSite,
+    IUnknown
+{}
+```
+
+### References
 
 Verb name|Command name (@shell32.dll)
 ---|---
@@ -13,6 +31,10 @@ Verb name|Command name (@shell32.dll)
 `{679f85cb-0220-4080-b29b-5540cc05aab6}\pintohome` (old Home folder)|`#51388` `現在のフォルダーをクイック アクセスにピン留め`
 `{f874310e-b6b7-47dc-bc84-b9e6b38f5903}\pintohome` (new Home folder)|`#51388` `現在のフォルダーをクイック アクセスにピン留め`
 `Drive\pintohome`|`#51377` `クイック アクセスに​​ピン留めする`
+
+## UnPin From Frequent Command
+
+PinnedFrequentPlace
 
 ## 
 
