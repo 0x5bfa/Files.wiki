@@ -113,3 +113,7 @@ public UnPinFromRecentExecute :
 Verb name|Command name (@shell32.dll)
 ---|---
 `PinnedRecentDocument\unpinfromhomefile`|`#51603` `お気に入りから削除(&F)`
+
+# References
+
+- https://devblogs.microsoft.com/oldnewthing/20100312-01/?p=14623
