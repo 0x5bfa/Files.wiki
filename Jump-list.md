@@ -20,6 +20,10 @@ There're two kinds of registration systems of destinations, automatic destinatio
 
 ## API surface
 
+### IAutomaticDestinationsList
 
+### IApplicationDestinationsList
+
+### ICustomDestinationsList
 
 ## Integration to Windows Shell
