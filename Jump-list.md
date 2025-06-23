@@ -8,11 +8,15 @@ There're two kinds of registration systems of destinations, automatic destinatio
 
 ### Automatic destinations
 
-
+```
+%AppData%\Roaming\Microsoft\Windows\Recent\AutomaticDestinations
+```
 
 ### Custom destinations
 
-
+```
+%AppData%\Roaming\Microsoft\Windows\Recent\CustomDestinations
+```
 
 ## API surface
 
