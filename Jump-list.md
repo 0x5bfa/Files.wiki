@@ -6,3 +6,16 @@ There're two kinds of registration systems of destinations, automatic destinatio
 
 ## Physical data store locations
 
+### Automatic destinations
+
+
+
+### Custom destinations
+
+
+
+## API surface
+
+
+
+## Integration to Windows Shell
