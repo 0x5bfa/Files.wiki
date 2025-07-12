@@ -1,5 +1,7 @@
 # Overview
 
+## IFolderViewSettings
+
 ```cs
 public class IFolderViewSettings
 {
@@ -9,13 +11,16 @@ public class IFolderViewSettings
     public FolderViewSortDirection SortDirection { get; set; }
     public IStorageProperty SortedColumn { get; set; }
 
-    public bool IsGroupByEnabled { get; set; }
+    public bool IsGroupByEnabled { get; set; } // e.g., false in Home folder
     public IStorageProperty GroupByProperty { get; set; }
 }
 ```
 
-```
+
+```cs
+public interface IDetailsFolderViewSettings
+{
     public IEnumerable<DetailsFolderViewColumn> GetVisibleColumns();
     public IEnumerable<DetailsFolderViewColumn> GetAvailableColumns();
-    public 
+}
 ```
