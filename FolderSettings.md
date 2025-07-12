@@ -13,9 +13,12 @@ public class IFolderViewSettings
 
     public bool IsGroupByEnabled { get; set; } // e.g., false in Home folder
     public IStorageProperty GroupByProperty { get; set; }
+
+    public int IconSize { get; set; }
 }
 ```
 
+## IDetailsFolderViewSettings
 
 ```cs
 public interface IDetailsFolderViewSettings
