@@ -1,6 +1,6 @@
 # Overview
 
-```
+```cs
 public class IFolderViewSettings
 {
     public FolderViewLayoutMode LayoutMode { get; set; }
@@ -11,8 +11,6 @@ public class IFolderViewSettings
 
     public bool IsGroupByEnabled { get; set; }
     public IStorageProperty GroupByProperty { get; set; }
-
-
 }
 ```
 
