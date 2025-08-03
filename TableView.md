@@ -1,3 +1,12 @@
+## Requirements
+
+Our usecase makes the implementation very complicated and it has to be very flexible supporting normal usecases expected in other applications. First, wehave no idea how many columns and what columns have to be shown until actually it becomes at runtime. That means we don't have a specific item model to bind.
+
+- [ ] Hard-coded columns support
+- [ ] Dynamic columns support
+- [ ] Column double-click-to-fit support
+- [ ] Column resizing support
+
 ## Usage
 
 ```xml
@@ -26,7 +35,3 @@
     </local:TableView.View>
 </local:TableView>
 ```
-
-## Requirements
-
-- [ ] Double-click to fit the column
