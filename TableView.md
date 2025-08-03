@@ -26,3 +26,7 @@
     </local:TableView.View>
 </local:TableView>
 ```
+
+## Requirements
+
+- [ ] Double-click to fit the column
