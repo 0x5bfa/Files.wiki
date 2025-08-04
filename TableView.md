@@ -9,6 +9,8 @@ Our usecase makes the implementation very complicated and it has to be very flex
 
 ## Usage
 
+### 1. Hard-coded columns
+
 ```xml
 <local:TableView
     Grid.Row="1"
@@ -35,3 +37,6 @@ Our usecase makes the implementation very complicated and it has to be very flex
     </local:TableView.View>
 </local:TableView>
 ```
+
+### 2. Dynamic columns
+
